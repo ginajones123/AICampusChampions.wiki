@@ -1,1 +1,0 @@
-Write weekly reflections here.

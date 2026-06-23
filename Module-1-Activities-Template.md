@@ -119,8 +119,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 
 [My Concept Map](../images/ConceptMap_Week1_2026-06-17_GinaJones.png)
 
-
-## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
+### Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
 
 **Step-by-step instructions:**
 1. Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.

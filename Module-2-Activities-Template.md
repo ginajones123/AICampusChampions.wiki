@@ -190,15 +190,14 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 
 | V4 output quality (1–5): ___. What improved vs. V3: | 
 | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+| V4 output quality (1–5): 4 |
+| Improvements: The pre‑writing chain‑of‑thought makes the assumed audience, key point, and tone explicit, which clarifies the intent and makes the reasoning easier to review. The justification more clearly ties duties to the Principal Responsibilities (percent alignment, PCard and reconciliation examples), strengthening the evidence‑based mapping to the job description. |
+| Remaining Weakness: The model over‑confidently treats extensive experience as satisfying the education requirement; at the University of Arizona, experience cannot substitute for a missing required degree, so this part of the reasoning is policy‑misaligned.|
 
 | 150-word reflective note — which technique produced the biggest jump? What remains unresolved? | 
 | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+| In this lab, the biggest quality jump came from adding a few‑shot example. The role specification in Version 2 improved structure and audience alignment, but Version 3, which included my own MQ justification, made the output read like something I would actually file: it tightened tone, focused squarely on minimum qualifications, and quantified relevant experience against the 3‑year requirement in a way that matches my HR practice. The chain‑of‑thought instruction in Version 4 was most useful diagnostically rather than stylistically. It surfaced the model’s assumptions about audience, main point, and tone, and it strengthened the explicit mapping between duties and the Principal Responsibilities. However, it also exposed an unresolved weakness: the model still over‑generalizes from experience to satisfying education requirements, which is policy‑incorrect in my context. Overall, role + few‑shot is my best baseline, with CoT as a tool for inspecting reasoning rather than for polishing final wording.|
+
 
 
 ### Task 3: Hallucination Detection Audit [45 min]

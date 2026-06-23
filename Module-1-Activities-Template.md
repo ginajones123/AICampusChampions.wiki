@@ -1,5 +1,5 @@
 ##  Module 1
-![AI Foundations Guide](../images/AI_Foundations_Student_Revision_Guide.png)
+![AI Foundations Guide](./images/AI_Foundations_Student_Revision_Guide.png)
 
 **Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 

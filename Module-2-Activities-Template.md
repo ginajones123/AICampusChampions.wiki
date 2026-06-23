@@ -1,10 +1,7 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 2. 
+##  Module 2
+<img src="https://raw.githubusercontent.com/ginajones123/AICampusChampions/main/images/Generative_AI_Capabilities_and_Prompting.png" width="400" />
 
-**Please feel free to customize it.**
-images/Generative_AI_Capabilities_and_Prompting.png
-<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
-
-**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 
 ***
 

@@ -89,11 +89,11 @@ _In my professional context (academic memos, policy summaries, and minimum‑qua
 **Key terms — write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Hallucinations (NLG)** | |
-| **Intrinsic hallucination** | |
-| **Extrinsic hallucination** |  |
-| **Faithfulness** | |
-| **Factually grounding** | |
+| **Hallucinations (NLG)** |Hallucinations are pieces of generated text that look fluent and reasonable but are not faithful to the source input — they either contradict it or introduce content that can’t be checked against it. |
+| **Intrinsic hallucination** |An intrinsic hallucination is when the model generates text that directly contradicts the source — it says something that the input explicitly shows is false. |
+| **Extrinsic hallucination** |An extrinsic hallucination is when the model adds information that isn’t in the source and can’t be verified from it — it may be true or false in the real world, but it’s unsupported by the given input.  |
+| **Faithfulness** |Faithfulness means the generated text stays consistent with and truthful to the source input; maximizing faithfulness is essentially minimizing hallucinations relative to that source. |
+| **Factually grounding** |Factuality is about whether the generated text matches real‑world facts, which may come from world knowledge rather than the local source; factually grounding a system means tying its outputs to reliable external facts, not just the input string. |
 
 
 

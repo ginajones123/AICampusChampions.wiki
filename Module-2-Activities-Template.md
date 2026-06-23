@@ -151,16 +151,16 @@ My target task (describe specifically — not 'emails' but the specific type, au
 
 _Draft a short, structured justification explaining whether a candidate meets minimum qualifications (MQs) for a staff position, based on a job description and resume._
 
-| VERSION 1 — Zero-shot prompt (write verbatim):  | |
-| :-- | :-- |
+| VERSION 1 — Zero-shot prompt (write verbatim):  |
+| :-- | 
 |Using the job description and redacted resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
 | <br>    |
 | <br>     |
 | <br>     |
 
 
-| V1 output quality (1–5): ___. Two weaknesses I identified: | |
-| :-- | :-- |
+| V1 output quality (1–5): ___. Two weaknesses I identified: | 
+| :-- | 
 |  <br>    |
 |  <br>    |
 |  <br>    |
@@ -168,7 +168,7 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 
 
 |VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition): | 
-| :-- | :-- |
+| :-- | 
 |You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
 Using the job description and resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
 |  <br>    |
@@ -177,13 +177,14 @@ Using the job description and resume I provide, write a short justification expl
 
 
 | V2 output quality (1–5): ___. What improved vs. V1: | 
-| -- |
+|: -- |
 | <br> |
 |   <br>   |
 |  <br>    |
 
 
 | VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
+| :-- | 
 |You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
 Here is an example of the kind of justification I want:
 Example justification:
@@ -206,6 +207,7 @@ Using the job description and resume I provided write a short justification expl
 
 
 | VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
+| :-- | 
 |You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Here is an example of the kind of justification I want: 
 
 Example justification:   

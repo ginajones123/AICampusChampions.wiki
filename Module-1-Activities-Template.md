@@ -1,4 +1,6 @@
-##  Module 1. 
+##  Module 1
+
+images/AI_Foundations_Student_Revision_Guide.png
 
 ## Notes from Reading 1
 

@@ -1,5 +1,5 @@
-Notes from Readings can be found on the Annotation excel file
-Key terms can be found in the Key terms excel file
-Personal Concept Map can be found in the images folder on main page
-Structured LLM Exploration - Five Prompt Protocol can be found in the excel file
+Notes from Readings can be found on the [Annotation excel file](../docs/Annotation%20Table%20-%20Module%201.xlsx)
+Key terms can be found in the [Key terms excel file](../docs/Key%20Terms.xlsx).
+[Personal Concept Map](../img/ConceptMap_Week1_2026-06-17_GinaJones.png) can be found in the images folder on main page.
+[Structured LLM Exploration - Five Prompt Protocol](../docs/Structured%20LLM%20Exploration%20-%205%20prompt%20protocol.xlsx) can be found in the excel file
 Reflection Journal and notes can be found here in this wiki

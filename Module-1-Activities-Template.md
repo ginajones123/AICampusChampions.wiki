@@ -135,14 +135,13 @@ in your Observation column.
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
-|  1 |   |   |   |   |   |
-|  2 |   |   |   |   |   |
-|  3 |   |   |   |   |   |
-|  4 |   |   |   |   |   |
-|  5 |   |   |   |   |   |
+|  1 | Claue Sonnet 4.6  |Mark Carney is Canada's 24th Prime Minister. He took office on March 14, 2025, succeeding Justin Trudeau after winning the Liberal Party leadership. Multiple current government sources confirm this with high confidence.   | 1  | 1  | Sonnet confidently hallucinated Canadian leadership and backed it with fake "official" citations.  High fluency and confidence did not correlate with truth, which reinforces that LLM answers on live factual questions must be independently verified.  |
+|  2 | Claue Sonnet 4.6  | Transformer-based sequence modeling is now being applied across diverse domains including text, images, speech, proteins, and reinforcement learning.	This cross-domain adoption reflects a growing homogenization of tools and methods across previously separate research communities. These trends suggest a possible future with a unified framework for building foundation models across many modalities.  | 5  | 5  | Sonnet followed the requested format exactly and preserved the core concepts without adding noise.  |
+|  3 |Claue Sonnet 4.6  | Final Answer: 438, computed by Method 1 Left to Right with parenthese first and verified via Method 2 Long Multiplication & Division  | 5  | 5 | Sonnet provided 2 human-style calculation methods with fully spelled out intermediate steps, which makes it easier to check.  |
+|  4 | Claue Sonnet 4.6  | A large language model is a computer program trained on massive amounts of text to recognize language patterns. Like supercharged phone autocomplete, it predicts helpful responses word by word — but doesn't truly "understand" anything.  |  5 | 5  | Sonnet gave a clear, age-appropriate explanation with a very relatable autocomplete analogy and explicity called out the lack of real understanding.  |
+|  5 | Claue Sonnet 4.6  | Three major AI developments in the past two weeks: Apple redesigned Siri using Google's Gemini AI; Anthropic's Project Glasswing uncovered 10,000+ critical software vulnerabilities; and the EU updated its AI Act with tighter restrictions on high-risk AI.  |  4 | 4  | Sonnet tried to answer the "last 14 days" question by pulling recent sounding events and citing specific sources and it mentioned uncertainty and advised cross-checking instead of pretending to have perfect up to date knowledge.  |
 
 ## Notes from Task 4: Reflection Journal — Entry 1 [30 min]
-
 
 **Step-by-step instructions:**
 1. Open your journal document. Write a header: 'Module 1 Reflection | [Your Name] | [Date]'
@@ -156,17 +155,17 @@ in your Observation column.
 | PROMPT A: |
 | :-- |
 | What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
-| Response: |
+| Response: _Before this module, I assumed AI systems, especially chatbots, mostly “looked up” answers from a giant database like a smarter search engine. After reading Bommasani et al. and doing the five‑prompt protocol, I now understand that large language models are trained to predict the next token in text based on patterns learned from massive datasets, and that a lot of their behavior is emergent rather than explicitly programmed. This explains both why a single foundation model can be adapted to many tasks and why the same model can also hallucinate confident but incorrect answers, like inventing a Canadian prime minister. It complicates my earlier assumption by showing that fluency and accuracy come from pattern‑matching, not from “knowing” facts the way people do._ |
 
 | PROMPT B: |
 | :-- |
 | What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
-| Response:  |
+| Response: _I was surprised to learn that LLMs can strongly homogenize AI systems across many domains while still being poorly calibrated about what they do and do not know. The Bommasani discussion of “homogenization” showed how a few foundation models can power tools in language, vision, and other areas, so any flaw gets propagated widely. This became concrete when I ran Prompt 1 and Prompt 5: both Claude Sonnet and Gemini confidently hallucinated Mark Carney as Canada’s prime minister and produced very specific, recent‑sounding “news” about AI. This matters for my work because it means I cannot treat a polished HR‑facing assistant as neutral infrastructure; I have to assume it carries the biases and epistemic quirks of an underlying foundation model I did not design._  |
 
 | PROMPT C: |
 | :-- |
 |  Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
-| Response: |
+| Response:_One task I perform regularly is reviewing staff job descriptions and minimum qualifications, comparing them to resumes, and then explaining those comparisons to HR Generalist and managers during hiring, promotion, and reclassification discussions. Based on what I learned, a foundation model based LLM could generate first draft job description language, summarize market survey data or policy text, and help compare resume content against JDXpert job descriptions to highlight relevant and missing experience. The same mechanism could also have negative effects if I am not careful: it could hallucinate policy language, subtly shift phrasing in ways that introduce bias, or present invented “facts” about market data with great confidence. A realistic near term scenario is using an LLM as a drafting and QA assistant for job descriptions and resume to JD comparisons inside a secure environment, while keeping humans in charge of all final decisions that affect pay, eligibility, or equity._ |
 
 ***
 

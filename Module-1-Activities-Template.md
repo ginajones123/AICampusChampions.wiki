@@ -1,6 +1,7 @@
 ##  Module 1
+<p><img src="..//images/AI_Foundations_Student_Revision_Guide.png" width=800>
 
-images/AI_Foundations_Student_Revision_Guide.png
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 
 ## Notes from Reading 1
 

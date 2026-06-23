@@ -6,32 +6,32 @@
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
 
-Answer: 
+Answer: _A foundation model is trained on broad data with large‑scale self‑supervision and then adapted to many downstream tasks. The key properties are the self‑supervised pretraining and the wide range of tasks it can be adapted to._
 
 
 Q2: What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?
 
-Answer: 
+Answer: _Emergence means behaviors are induced by large‑scale training rather than explicitly programmed; capabilities like in‑context learning arise unexpectedly. Because many behaviors are not directly designed, creators cannot reliably predict everything the model will do, especially as it scales._
 
 
 Q3: The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?
 
-Answer: 
+Answer: _Homogenization is a double‑edged property: it offers leverage because one foundation model and stack can power many applications, but it also creates single points of failure where a model’s flaws or biases can propagate widely across systems._
 
 
 Q4: Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?
 
-Answer: 
+Answer: _The most relevant capability is large language models’ ability to perform many text tasks from natural language prompts (few‑shot/zero‑shot language modeling). This is directly applicable to my work drafting communications, summarizing reports, and creating initial versions of policy and training materials in a university context._
  
 
 **Key terms -- write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Foundational model**  | |
-| **Fine-tuning** | |
-| **In-context learning** | | 
-| **Emergence** | | 
-| **Homogenization** | | 
+| **Foundational model**  |A large neural network trained on very broad, mostly unlabeled data (often with self‑supervision) so that it becomes a general “base model” which can be adapted to many downstream tasks with fine‑tuning, prompts, or other techniques. |
+| **Fine-tuning** |Taking a pre‑trained foundation model and continuing training it on a smaller, task‑specific dataset so it specializes in one job (for example, an org’s documents or a particular domain) while reusing all the general knowledge it already learned. |
+| **In-context learning** |A behavior where the model can pick up a new task just from examples in the prompt, without updating its weights: you give a few input–output pairs, and the model infers the pattern and continues it within the same conversation. | 
+| **Emergence** |New capabilities that were not explicitly programmed or targeted but appear once models are large enough and trained at scale (for example, GPT‑3 suddenly being able to follow natural‑language instructions or learn in‑context). | 
+| **Homogenization** |The trend where a small set of architectures and foundation models (e.g., large Transformers) become the common substrate across many domains and applications, so lots of systems are built on the same tools and inherit the same strengths and weaknesses. | 
 
 ## Notes from Reading 2
 
@@ -45,18 +45,25 @@ Answer:
 **Guided reading questions (annotate answers as you go):**
 
 * Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
+ANSWER: _The biggest gains are on new frontier benchmarks MMMU, GPQA, and especially SWE‑bench, where AI systems jumped from solving 4.4% of coding tasks in 2023 to 71.7% in 2024 (plus +18.8 and +48.9 points on MMMU and GPQA)._
+
 * Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
+ANSWER:_Workplace use of generative AI increased dramatically: the share of organizations using any AI rose from 55% to 78%, and those using generative AI in at least one business function jumped from 33% to 71% year‑over‑year._
+
 * Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+ANSWER:_The Index reports that AI‑related education is expanding across levels: about two‑thirds of countries now offer or plan to offer K–12 CS, U.S. CS teachers largely want to include AI but less than half feel prepared to teach it, and U.S. AI master’s degrees nearly doubled from 2022 to 2023—pointing to rapid growth in formal AI programs but uneven readiness of educators._
+
 * Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
+ANSWER:_A key reason for caution is that reported AI incidents hit a record 233 in 2024—a 56.4% increase over 2023—even as responsible‑AI becomes a bigger topic; the Index also notes that many organizations recognize risks but have not fully addressed them, and that advanced LLMs still exhibit implicit racial and gender bias._
 
 **Key terms -- write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Benchmark** | |
-| **Frontier model** | |
-| **Reasoning benchmark (e.g., MMLU. GPQA)** | |
-| **AI adoption rate** | |
-| **Compute scaling** | |
+| **Benchmark** |A standardized test (usually a dataset plus a scoring protocol) used to measure how well AI systems perform on a particular skill, so different models can be compared over time. |
+| **Frontier model** |A very large, state‑of‑the‑art model at the cutting edge of capability and risk, typically developed by major labs and used as the reference point for performance, safety, and policy discussions. |
+| **Reasoning benchmark (e.g., MMLU. GPQA)** |Evaluation suites that test how well models handle multi‑step, knowledge‑rich reasoning: MMLU covers many academic subjects; GPQA asks graduate‑level science questions, including very hard “Diamond” problems.|
+| **AI adoption rate** |The speed and extent to which organizations, sectors, or countries are actually deploying AI systems in real workflows, rather than just experimenting or publishing research. |
+| **Compute scaling** |The pattern of training models with rapidly increasing amounts of computation (more FLOPs, bigger clusters, longer runs) over time, often growing faster than raw hardware improvements and driving both capability gains and energy concerns.|
 
 
 ## Notes from Task 1: Guided Reading with Active Annotation [60 min]
@@ -74,13 +81,16 @@ Answer:
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-|<br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-
+|Bommasani   et al., p.4|Foundation model = model trained on broad data with self‑supervision at scale that can be adapted to many tasks. |Examples like BERT, GPT‑3, CLIP; all trained on huge unlabeled corpora then reused via fine‑tuning or prompting. |If one model powers many HR tools, how do I know which biases came from base model vs. our local fine‑tuning? |
+|Bommasani et al., p.3-4 |Two key ideas for foundation models are “emergence” and “homogenization.”  |History sketch from ML → deep learning → foundation models; each step added more learned behavior and more shared methods/models across tasks. |In HR, is it safe to rely on same model for hiring support, policy Q&A, and analytics, or does that create single point of failure? |
+| Bommasani et al., p.4–5 |Homogenization gives huge leverage (one model helps many tasks) but also means all adapted systems inherit same flaws. |Most SOTA NLP models now adapted from a few families like BERT, RoBERTa, GPT; same Transformer‑style models used in text, images, speech, etc |If our HR AI uses one major vendor model, how should we audit so we don’t quietly import their systemic biases into our pay decisions?|
+|Bommasani et al., p.4–5|Homogenization gives huge leverage (one model helps many tasks) but also means all adapted systems inherit same flaws. |Most SOTA NLP models now adapted from a few families like BERT, RoBERTa, GPT; same Transformer‑style models used in text, images, speech, etc |If our HR AI uses one major vendor model, how should we audit so we don’t quietly import their systemic biases into our pay decisions?|
+| Bommasani et al., p.5–6|Some capabilities, like in‑context learning in GPT‑3, emerged only at large scale and were not explicitly trained for | GPT‑3 with 175B parameters shows prompt‑based learning on tasks it was never directly trained on; authors call this emergent|How do we test for weird emergent behaviors in HR use cases (e.g., invented policies) before exposing managers to the tool?|
+| Bommasani et al., p.7–8|Social impact depends on whole ecosystem (data creation → curation → training → adaptation → deployment), not only model weights |Figure 3 and discussion of how people appear at both ends of pipeline; many harms come from data and deployment decisions |Where is biggest risk: training data (job descriptions, resumes), prompt design, or how managers interpret outputs?|
+| AI Index 2025, Executive Summary |AI capabilities on complex reasoning and coding benchmarks jumped sharply in latest year. |Report notes big gains on benchmarks like MMMU, GPQA, SWE‑bench; some jumps are tens of percentage points in one year. |If models improving this fast, how often should we revisit any “this tool is not good enough yet” decisions in HR?|
+|AI Index 2025, Chapter 4 (Economy)|Many organizations see AI risks (cybersecurity, privacy, IP, fairness) as relevant but fewer actively mitigate them.|Survey charts: ~60–66% say cybersecurity/privacy relevant, but substantially fewer report mitigation; biggest gaps for IP infringement and reputation risk.|Does HR sit in “recognize risk but under‑mitigate,” and how could my project shift us toward real mitigation?|
+|AI Index 2025, Chapter 7 (Education)|AI use among students and faculty is high and growing, while policies and support structures lag|Index shows rising AI‑related courses and training plus survey data on heavy gen‑AI use in learning/teaching, alongside incomplete governance|For my HR role, how should I assume campus employees are already using AI in hiring and pay decisions, even before formal tools?|
+|Stanford HAI AI Index 2025, Chapter 3 “Responsible AI” preview and highlights, pp. 163–166.|Despite progress on “responsible AI,” AI‑related incidents and harms are rising and serious risks remain under‑controlled: reported AI incidents hit a record high, many organizations acknowledge risks but do not fully mitigate them, and large language models still exhibit implicit racial and gender bias even when explicitly trained to be “unbiased.”|The AI Incidents Database shows reported AI incidents increasing to 233 in 2024 (a 56.4% jump over 2023); a McKinsey survey finds sizable gaps between organizations’ recognition of risks (inaccuracy, regulatory, cybersecurity) and their actual mitigation actions; bias tests show advanced LLMs like GPT‑4 and Claude 3 Sonnet still disproportionately associate negative terms with Black individuals, link women with humanities rather than STEM, and favor men for leadership roles.|If incidents and encoded bias are increasing even as “responsible AI” gets more attention, how cautious should my university be about deploying LLM‑based tools in HR and student‑facing contexts, and what extra verification and governance steps should we require beyond what vendors claim in marketing materials?|
 
 ### Notes from Task 2: Personal Concept Map Construction [45 min]
 
@@ -103,6 +113,8 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Every node has a personal definition in your own words? | 
 | Every node has at least one concrete example? | 
 | One connection I am most uncertain about (write it here to discuss): |
+
+[My Concept Map] (..//aec9e5446b83b16ecb6f8e119496591203ddc293/images/ConceptMap_Week1_2026-06-17_GinaJones.png)
 
 ## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
 

@@ -187,7 +187,7 @@ In molecular biology, several smaller, focused models match or beat huge general
 ****Responsible‑AI concerns deepen, not disappear****
 2025 already stressed incidents, privacy, and bias; 2026 extends this by showing how scientific and agentic systems raise reliability, reproducibility, and governance questions as they move closer to real‑world impact.
 
-### Module 1:  
+### Learning Purpose:  
 
 Build a shared, accurate vocabulary for AI and situate the current moment within the field's history. By the end of this module you will be able to explain — without jargon — what a large language model is, how it differs from prior AI systems, and why the period 2017–2024 represents a qualitative shift.
 

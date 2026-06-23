@@ -131,7 +131,9 @@ where
 * Rel. = Relevance (rated 1–5; how well the output addresses the prompt)
 * Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
 
-## Comparative synthesis: Across these five tasks, Claude Sonnet 4.6 was slightly stronger on factual precision, especially on P1, where it avoided the extra hallucinated citations Gemini Flash included around the correct answer. At the same time, Gemini consistently produced well‑structured, highly readable outputs and matched Claude on summarization quality, code correctness, email tone, and balanced argument structure. Overall, I would lean toward Claude when factual grounding is critical (e.g., policy language or citations), but see Gemini as equally viable for drafting and explanation tasks where I will review the content anyway.
+## Comparative synthesis: 
+
+Across these five tasks, Claude Sonnet 4.6 was slightly stronger on factual precision, especially on P1, where it avoided the extra hallucinated citations Gemini Flash included around the correct answer. At the same time, Gemini consistently produced well‑structured, highly readable outputs and matched Claude on summarization quality, code correctness, email tone, and balanced argument structure. Overall, I would lean toward Claude when factual grounding is critical (e.g., policy language or citations), but see Gemini as equally viable for drafting and explanation tasks where I will review the content anyway.
 
 ### Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
 
@@ -171,7 +173,7 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 
 
 | V2 output quality (1–5): ___. What improved vs. V1: | 
-|: -- |
+|:-- |
 | V2 output quality (1–5): 4.5 |
 | Improvement: The output adopts a more formal HR memo structure (headings for Education, Experience, Conclusion) and explicitly restates the MQs with job code and context, which aligns better with how you’d document an MQ review. It also adds a clear operational recommendation (“HR should verify proof of high school diploma or equivalent”), which is an appropriate next step.|
 

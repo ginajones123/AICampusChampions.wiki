@@ -114,7 +114,8 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Every node has at least one concrete example? | 
 | One connection I am most uncertain about (write it here to discuss): |
 
-[My Concept Map] (..//aec9e5446b83b16ecb6f8e119496591203ddc293/images/ConceptMap_Week1_2026-06-17_GinaJones.png)
+[My Concept Map](../images/ConceptMap_Week1_2026-06-17_GinaJones.png)
+
 
 ## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
 

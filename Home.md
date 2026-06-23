@@ -1,12 +1,4 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 1. 
-
-**Please feel free to customize it.**
-
-<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
-
-**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
-
-***
+##  Module 1. 
 
 ## Notes from Reading 1
 

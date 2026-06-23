@@ -180,6 +180,7 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 
 
 | V3 output quality (1–5): 5|
+| :-- | 
 | Improvements: Adding the example tightened the tone and structure and produced a justification that mirrors how I quantify relevant experience against MQs in my own writing. It handled the education ambiguity more realistically for my context (“reasonable to infer” plus explicit reference to the “equivalent combination” clause) and directly quantifies relevant experience against the 3 year requirement, which is exactly how I wrote it.|
 
 

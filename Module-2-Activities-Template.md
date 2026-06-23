@@ -151,19 +151,16 @@ My target task (describe specifically — not 'emails' but the specific type, au
 
 _Draft a short, structured justification explaining whether a candidate meets minimum qualifications (MQs) for a staff position, based on a job description and resume._
 
-| VERSION 1 — Zero-shot prompt (write verbatim):  |
+| VERSION 1 — Zero-shot prompt (write verbatim):|
 | :-- | 
 |Using the job description and redacted resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
-| <br>    |
-| <br>     |
-| <br>     |
 
 
 | V1 output quality (1–5): ___. Two weaknesses I identified: | 
 | :-- | 
-|  <br>    |
-|  <br>    |
-|  <br>    |
+| V1 output quality (1–5): _4__. |
+| Weakness 1: The justification does not reference the “or equivalent combination of education and experience” language from the job description, so the reasoning about the missing high school credential is incomplete and a bit ambiguous.|
+|Weakness 2: The structure is more like a narrative summary than a formal MQ review; it lacks clear headings or an explicit statement that “the candidate has X years of relevant experience vs. the 3 year minimum,” which would make it harder to use in HR documentation.|
 
 
 

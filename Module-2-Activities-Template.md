@@ -131,6 +131,7 @@ where
 * Rel. = Relevance (rated 1–5; how well the output addresses the prompt)
 * Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
 
+## Comparative synthesis: Across these five tasks, Claude Sonnet 4.6 was slightly stronger on factual precision, especially on P1, where it avoided the extra hallucinated citations Gemini Flash included around the correct answer. At the same time, Gemini consistently produced well‑structured, highly readable outputs and matched Claude on summarization quality, code correctness, email tone, and balanced argument structure. Overall, I would lean toward Claude when factual grounding is critical (e.g., policy language or citations), but see Gemini as equally viable for drafting and explanation tasks where I will review the content anyway.
 
 ### Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
 

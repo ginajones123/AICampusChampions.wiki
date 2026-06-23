@@ -168,6 +168,22 @@ in your Observation column.
 | Response:_One task I perform regularly is reviewing staff job descriptions and minimum qualifications, comparing them to resumes, and then explaining those comparisons to HR Generalist and managers during hiring, promotion, and reclassification discussions. Based on what I learned, a foundation model based LLM could generate first draft job description language, summarize market survey data or policy text, and help compare resume content against JDXpert job descriptions to highlight relevant and missing experience. The same mechanism could also have negative effects if I am not careful: it could hallucinate policy language, subtly shift phrasing in ways that introduce bias, or present invented “facts” about market data with great confidence. A realistic near term scenario is using an LLM as a drafting and QA assistant for job descriptions and resume to JD comparisons inside a secure environment, while keeping humans in charge of all final decisions that affect pay, eligibility, or equity._ |
 
 ***
+## What changed from AI Index 2025 to 2026?
+****AI in science scaled up****
+2026 highlights big growth of AI‑for‑science: more AI papers across natural sciences, a surge in domain‑specific datasets and benchmarks (e.g., ChemBench, GravityBench, BioML‑bench, AstaBench, PaperArena), and many new scientific foundation models (e.g., GPhyT, Evo 2, AlphaEarth).
+
+****Agents and multi‑agent systems became central****
+The 2026 report emphasizes AI agents and multi‑agent “co‑scientist” systems that chain tools, run code, and attempt full research workflows, but still fall short of expert performance on end‑to‑end tasks.
+
+****Trend: strong narrow skills, weak full workflows****
+Across physics, biology, Earth science, and medicine, frontier models look strong on isolated benchmarks but struggle with complete, real‑world workflows, especially where tool use, data handling, and experimental validation are required.
+
+****Smaller and specialized sometimes beat bigger****
+In molecular biology, several smaller, focused models match or beat huge general models (e.g., MSAPairformer and GPN‑Star outperform much larger systems), reinforcing that smarter architecture and data can trump raw size.
+
+****Responsible‑AI concerns deepen, not disappear****
+2025 already stressed incidents, privacy, and bias; 2026 extends this by showing how scientific and agentic systems raise reliability, reproducibility, and governance questions as they move closer to real‑world impact.
+
 
 Created: 06/17/2926
 Updated: 06/17/2026

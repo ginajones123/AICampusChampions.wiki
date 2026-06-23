@@ -28,18 +28,25 @@ into the 'helps' category?
 
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
+ANSWER:  _To make a chain‑of‑thought prompt, we augment each few‑shot exemplar so it becomes an input–chain‑of‑thought–output triple. Instead of just “Question → Answer,” each example shows the intermediate natural‑language reasoning steps (the chain of thought) that lead from the question to the final answer._
+
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
+ANSWER:  _CoT benefits are “emergent”: they only appear in sufficiently large models (around 100B+ parameters). For smaller or older LLMs, chain‑of‑thought prompting may not help and can actually hurt, because these models tend to generate fluent but illogical reasoning steps, reducing overall accuracy. Practitioners using small models should not assume CoT will improve performance._
+
 * **Q3:** The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
+ANSWER:  _Of the three task types Wei et al. study, the one most analogous to my professional Task 2 is symbolic reasoning. In this task, I ask the model to apply explicit rules (minimum degree requirement and required years of relevant experience) to structured information in the job description and resume and then generate a short, rule‑based justification. That looks more like applying formal criteria and manipulating ‘symbols’ (degree level, years, relevance) than like open‑ended commonsense or arithmetic word‑problem solving._
+
 * **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case? 
+ANSWER:  _Wei et al. note that few‑shot chain‑of‑thought prompting depends on a small number of manually written exemplars with detailed reasoning, which are costly to create and may not generalize well across different tasks or domains; performance is therefore sensitive to the quality of these exemplar chains of thought rather than being robust ‘out of the box.’ For my Task 2 (writing structured MQ justifications about degree and years of experience), this limitation does apply: to get reliable CoT behavior, I would need to craft good example justifications that consistently apply the MQ rules. Poorly designed exemplars could lead the model to produce confident‑sounding but inconsistent or policy‑misaligned MQ decisions, which is risky in a hiring context._
 
 **Key terms — write your own definition after reading:**<br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Chain-of-thought prompting** | |
-| **Zero-shot prompting** | |
-| **Few-shot prompting** | |
-| **Reasoning chain** | |
-| **Emergent ability** | | 
+| **Chain-of-thought prompting** |Adding examples where the model sees input + step‑by‑step natural‑language reasoning + final answer in the prompt, so it learns to generate similar reasoning chains before giving its answer.|
+| **Zero-shot prompting** |Asking the model to do a task with no explicit examples in the prompt — just instructions or the question — relying only on its pre‑training.|
+| **Few-shot prompting** |Showing the model a small set of input–output examples in the prompt (and, for CoT, input–reasoning–output triples) so it can infer the pattern and apply it to a new case in the same context window.|
+| **Reasoning chain** |The actual sequence of intermediate natural‑language steps the model writes out to get from the question to the answer — the “internal” chain of thought that CoT prompting tries to elicit. |
+| **Emergent ability** |A capability that does not show up in small models, but suddenly appears and improves rapidly once the model is large enough (around 100B parameters for CoT), even though it wasn’t directly trained for.| 
 
 ### Reading 2: [Survey of Hallucination in Natural Language Generation](https://dl.acm.org/doi/full/10.1145/3571730) (Ji et al., 2023)
 

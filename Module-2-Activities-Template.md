@@ -166,63 +166,26 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 
 |VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition): | 
 | :-- | 
-|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
-Using the job description and resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Using the job description and resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:|
 
 
 | V2 output quality (1–5): ___. What improved vs. V1: | 
 |: -- |
-| <br> |
-|   <br>   |
-|  <br>    |
-
+| V2 output quality (1–5): 4.5 |
+| Improvement: The output adopts a more formal HR memo structure (headings for Education, Experience, Conclusion) and explicitly restates the MQs with job code and context, which aligns better with how you’d document an MQ review. It also adds a clear operational recommendation (“HR should verify proof of high school diploma or equivalent”), which is an appropriate next step.|
 
 | VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
 | :-- | 
-|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
-Here is an example of the kind of justification I want:
-Example justification:
-For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs.
- 
-Now do the task on a new case:
-Using the job description and resume I provided write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example:-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Here is an example of the kind of justification I want: Example justification: For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs. Now do the task on a new case: Using the job description and resume I provided write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example:|
 
 
-
-| V3 output quality (1–5): ___. What improved vs. V2: | 
-| :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
-
+| V3 output quality (1–5): 5|
+| Improvements: Adding the example tightened the tone and structure and produced a justification that mirrors how I quantify relevant experience against MQs in my own writing. It handled the education ambiguity more realistically for my context (“reasonable to infer” plus explicit reference to the “equivalent combination” clause) and directly quantifies relevant experience against the 3 year requirement, which is exactly how I wrote it.|
 
 
 | VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
 | :-- | 
-|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Here is an example of the kind of justification I want: 
-
-Example justification:   
-
-For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs. 
-
-Now do the task on a new case:   
-
-Using the job description and resume I provide next, write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example.  
-
-Before writing, think step by step through: 
-(1) Who is the audience?
-(2) What is the single most important point?
-(3) What tone is appropriate? Then produce the output:-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
-
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Here is an example of the kind of justification I want: Example justification: For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs. Now do the task on a new case: Using the job description and resume I provide next, write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example. Before writing, think step by step through: (1) Who is the audience? (2) What is the single most important point? (3) What tone is appropriate? Then produce the output|
 
 
 | V4 output quality (1–5): ___. What improved vs. V3: | 

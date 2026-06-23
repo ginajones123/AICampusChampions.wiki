@@ -147,16 +147,12 @@ where
 
 **Prompt Engineering Iteration Log:** <br>
 
-| My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
-| :-- |
-|  <br>  |
-|  <br>   |
-|  <br>    |
+My target task (describe specifically — not 'emails' but the specific type, audience, and purpose):
 
-
+_Draft a short, structured justification explaining whether a candidate meets minimum qualifications (MQs) for a staff position, based on a job description and resume._
 
 | VERSION 1 — Zero-shot prompt (write verbatim):  | 
-| :-- |
+|Using the job description and redacted resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
 | <br>    |
 | <br>     |
 | <br>     |
@@ -171,21 +167,28 @@ where
 
 
 |VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition): | 
-| :-- |
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
+Using the job description and resume I provide, write a short justification explaining whether the candidate meets the minimum qualifications for the position:-- |
 |  <br>    |
 |  <br>    |
 |  <br>    |
 
 
 | V2 output quality (1–5): ___. What improved vs. V1: | 
-| :-- |
-|   <br>   |
+| -- |
+| <br> |
 |   <br>   |
 |  <br>    |
 
 
 | VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
-| :-- |
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only.
+Here is an example of the kind of justification I want:
+Example justification:
+For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs.
+ 
+Now do the task on a new case:
+Using the job description and resume I provided write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example:-- |
 |  <br>    |
 |  <br>    |
 |  <br>    |
@@ -201,7 +204,20 @@ where
 
 
 | VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
-| :-- |
+|You are a senior HR analyst at a large public university who specializes in evaluating staff minimum qualifications using official job descriptions and documented experience only. Here is an example of the kind of justification I want: 
+
+Example justification:   
+
+For the Administrative Associate position, the MQs require a high school diploma and a minimum of 3 years of relevant experience, or equivalent combination of education and work experience. The candidate’s resume shows she has a high school diploma and the work description provided for Zane's Law is approximately 75% relevant to the Principal Responsibilities for the Job indicated in the Job Description. Based on this relevant experience and education, the candidate clearly meets the MQs. 
+
+Now do the task on a new case:   
+
+Using the job description and resume I provide next, write a short justification explaining whether the candidate meets the minimum qualifications for the position in a similar style and level of specificity as the example.  
+
+Before writing, think step by step through: 
+(1) Who is the audience?
+(2) What is the single most important point?
+(3) What tone is appropriate? Then produce the output:-- |
 |   <br>   |
 |  <br>    |
 |  <br>    |

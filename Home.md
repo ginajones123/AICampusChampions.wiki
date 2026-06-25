@@ -1,24 +1,18 @@
-<p>Please click on the Module Below to see my progress:</p>
-
-[Module 1 Activities](./Module-1-Activities-Template)<br>
-[Module 2 Activities](./Module-2-Activities-Template)
-
-
-Thank you, Carlos, for making the templates.
 ## Welcome to my U of A AI Campus Champions wiki!
-
-<p><img src="https://images.unsplash.com/photo-1590265683984-7be9bcfd8aaf?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800/>
-
 
 ### About me
 
-Hi, my name is Carlos Lizárraga, I'm a Data Scientist working at the [Arizona Institute for Artificial Intelligence and Society](https://responsibleai.arizona.edu/ai2s), from the [Office or Responsible AI](https://responsibleai.arizona.edu/), at the University of Arizona.
+Hi everyone, I’m Gina Jones, a Compensation Analyst in the Division of Human Resources. My work focuses on compensation for University staff, including market pricing, job architecture, minimum qualifications, restructuring, reclassification, and, of course, a variety of compensation-related decisions (merit, additional duties, equity, etc.) across the University.
 
-My personal interests are learning about new technological innovations in Ai and their applications to Higher Education.
+I’ve started exploring ways AI can support HR work, such as summarizing policies, drafting communications, and organizing complex Excel data. While these experiences have shown me some of AI’s potential, I’m interested in developing a more thoughtful and responsible approach that aligns with U of A's governance, policies, and values.
+
+Through this cohort, I hope to strengthen my understanding of AI so I can better support and communicate with non-technical HR colleagues, explore opportunities for a small, practical pilot where human judgment remains central to the process, and learn from the experiences of others across campus. I’m especially interested in how HR can contribute to and benefit from broader AI initiatives at the University through collaboration and shared learning.
+
+I’m looking forward to learning alongside all of you.
 
 ***
 
-Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
+Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/ginajones123/AICampusChampions/wiki).
 
 ### Module 1: AI Foundations
 
@@ -26,9 +20,13 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Concept Map](https://github.com/clizarraga-UAD7/AICampusChampions/blob/main/images/ConceptMap-Expanded.png). We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
-* [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-1-Activities-Log)
+*[My Concept Map](https://github.com/ginajones123/AICampusChampions/blob/aec9e5446b83b16ecb6f8e119496591203ddc293/images/ConceptMap_Week1_2026-06-17_GinaJones.png)  We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
+
+I started with AI as the broadest node and placed Machine Learning and Deep Learning as nested subsets, then connected Neural Networks and LLMs as the concrete architectures that make current systems work. I treated Foundation Models and Generative AI as cross‑cutting: FMs describe the training paradigm and often take the form of LLMs, while Generative AI describes the type of output, so those nodes sit as overlapping, not simple subsets. The connection I was least certain about was how directly to link Foundation Models to Generative AI versus to traditional discriminative tasks, so I highlighted that as something I expect to revise after later modules. The node definition that was hardest to write in my own words was Foundation Model because I had to keep straight that it describes the training paradigm (a big, self‑supervised base model adapted to many tasks) rather than a particular application like Generative AI.
+
+* [Tasks: Notes and Answers](./Module-1-Activities-Template)
 * [Reflection on what I learned]()
+
 
 ### Module 2: Generative AI
 
@@ -36,7 +34,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/clizarraga-UAD7/AICampusChampions/wiki/Module-2-Activities-Log)
+* [Tasks: Notes and Answers](./Module-2-Activities-Template)
 
 ****
 

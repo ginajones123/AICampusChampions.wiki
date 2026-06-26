@@ -35,7 +35,7 @@ I started with AI as the broadest node and placed Machine Learning and Deep Lear
 **Products:**
 
 * [Tasks: Notes and Answers](./Module-2-Activities-Template)
-
+* [Reflection on what I learned](https://github.com/ginajones123/AICampusChampions/wiki/Module-2:-Reflection-Journal)
 ****
 
 

@@ -258,6 +258,15 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 |E-internet and Web|By 1995, an estimated 50 million people worldwide were using the web.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|
 |E-internet and Web|This represented unprecedentedly rapid adoption.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|
 
+#Detection Rate:
+The answer key abstracts errors by type and severity rather than listing exact sentences, so I can’t calculate a precise percentage. Using the five texts and my log, I estimate that I correctly flagged most of the high severity and several medium severity hallucinations (at least 7–8 out of the 10 total errors), which suggests my detection rate is in the 70–80% range but is limited by the key’s level of detail.
+
+#Reflection: hardest hallucination type and why:
+The hardest hallucinations to detect were intrinsic factual/temporal errors embedded inside otherwise accurate paragraphs—for example, swapping Marie Curie’s Nobel fields and years or misplacing the revival year and location of the modern Olympics. Those claims sounded plausible and were surrounded by correct information, so my reading fluency made them feel ‘right’ until I forced myself to check dates and institutions one by one against external sources. This task showed me that my biggest vulnerability is trusting smooth, contextually appropriate text without verifying specific numbers and historical facts, which is exactly the risk I face when using AI to draft HR or policy-related documents.
+
+#Lesson Learned:
+For my compensation analyst work, this audit reinforced that any AI‑drafted MQ justification or pay‑equity summary must be treated as a first draft only: a human will need to systematically verify every requirement and number against the original job description, pay ranges, and policy documents before approving or sharing.
+
 ### Task 4: AI Tool Landscape Annotation [15 min]
 
 **Step-by-step instructions:**<br>

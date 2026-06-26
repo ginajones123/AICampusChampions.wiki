@@ -279,10 +279,10 @@ For my compensation analyst work, this audit reinforced that any AI‑drafted MQ
 **Tool Annotation Table:**<br>
 | Tool name | Modality | Access status | Best use case for my role | Key institutional concern |
 | :-- | :-- | :-- | :-- | :-- |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
+| U of A GenAI |Text (LLM chat / drafting, UA‑hosted)  |(b) Institutionally licensed  |Draft MQ justifications, pay‑equity summaries, classification write‑ups, and policy explanations in a UA‑approved environment; summarize long compensation policies and market surveys for HR colleagues.  |Understand exactly how GenAI logs prompts and outputs (who can see my HR‑related text, how long it is retained, etc.) so I only process compensation‑related narratives that fit UA’s AI Tools & Data Use Guide and HR data‑handling rules.  |
+| Anthropic Claude via U of A GenAI |Text (LLM chat / drafting)  | (b) Institutionally licensed via GenAI platform |Generate and refine the actual wording of MQ justifications, offer‑letter paragraphs, pay‑equity explanations, and HR emails, while keeping prompts inside the FERPA‑compliant GenAI interface.  | Confirm that Claude, when used through GenAI, does not send UA compensation‑related prompts or outputs to external Anthropic servers for additional training beyond the UA agreement, and that the Open WebUI configuration enforces UA privacy and data‑segmentation requirements. |
+| Google NotebookLM |Text + document synthesis (research assistant over PDFs/Docs)  |(b) Institutionally available  |Load policy documents, classification standards, market survey PDFs, and internal guidance into a NotebookLM “notebook” to generate summaries, compare language across documents, and draft plain‑language explanations of compensation policies for managers.  | Ensure that any uploaded documents (especially internal HR policies or survey reports) are appropriate for storage in UA’s Google Workspace; verify how NotebookLM stores and uses notebook contents over time, and avoid uploading raw salary data or identifiable employee information. |
+| Python (via CyVerse or Posit Connect) |Code (data analysis and scripting)  | (b) Institutionally provided  |Build reproducible analyses of compensation datasets (compa‑ratios, medians, pay‑equity checks, regression on pay vs tenure) in secure, UA‑managed environments; publish internal dashboards or reports for HR leadership via Posit Connect.  |  Confirm that compensation datasets and scripts are stored only in approved CyVerse/Posit projects with appropriate access controls; verify that any AI/ML features or integrations do not move salary data to external services without explicit UA approval. |
 
 
 *** 

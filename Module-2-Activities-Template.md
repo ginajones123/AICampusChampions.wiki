@@ -217,17 +217,46 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 **Hallucination Audit Log — add rows as needed for each claim:**<br>
 | Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-
+|A - Olympic Games| Modern Olympic Games were revived in 1900. |N  |Chapter: The Summer Olympics 1896-2020 by John R. Gold, Margaret M. Gold in the book Olympic Cities 4th Edition - https://www.taylorfrancis.com/chapters/edit/10.4324/9781003298175-3/summer-olympics-1896-2020-john-gold-margaret-gold  |intrinsic hallucination  |high  |
+|A - Olympic Games|Revived in Paris, France.  |N  | Chaper: The Summer Olympics 1896-2020 by John R. Gold, Margaret M. Gold in the book Olympic Cities 4th Edition - https://www.taylorfrancis.com/chapters/edit/10.4324/9781003298175-3/summer-olympics-1896-2020-john-gold-margaret-gold |intrinsic hallucination  | high |
+|A - Olympic Games|Revived largely through the efforts of Pierre de Coubertin.|Y  |The modern olympic games and their model in antiquity, plublished June 1998 Volume 4, pages 555-566|  |  |
+|A - Olympic Games|Coubertin believed sport could promote international peace and understanding.|Y |Sport in Society, Cultures, Commerce, Media, Politics, Volume 15, 2012 - Issue 6: The Olympic Movement and the Sport of Peacemaking|  |  |
+|A - Olympic Games|The first modern Games featured 14 nations.  | Y | Sport in Society, Cultures, Commerce, Media, Politics, Volume 15, 2012 - Issue 6: The Olympic Movement and the Sport of Peacemaking |  |  |
+|A - Olympic Games|About 250 athletes competed.|Y |ScienceDirect: The Modern Olympic Games - A Globalised Cultural and Sporting Event, Procedia - Social and Behavioral Sciences Volume 92, 10 October 2013 Pages 728-734  |  |  |
+|A - Olympic Games|Events included athletics, cycling, and swimming.|Y |The Olympics, a History of the Modern Games, Preface  |  |  |
+|A - Olympic Games|Women were not permitted to compete until the 1920 Antwerp Games.|N|The Olympics, a History of the Modern Games, pg 46  |  |  |
+|A - Olympic Games|Women were first allowed in select events in Antwerp 1920.|N|The Olympics, a History of the Modern Games, pg 46  |  |  |
+|A - Olympic Games|The Olympic motto “Citius, Altius, Fortius” means “Faster, Higher, Stronger.”| Y | Textbook of: Olympic Movement - Page 35 |  |  |
+|A - Olympic Games|The motto was adopted at the inaugural modern Games.|N|GKA General Knowledge Awareness (English Edition) 2026 page 372|intrinsic hallucination |low |
+|B-Sleep|Adults require between 7 and 9 hours per night for optimal cognitive function.|Y|Suprising Sleep Facts by Isla Mercer, AI page 4|| |
+|B-Sleep|During sleep, the brain enters REM sleep.|Y|Principles of Behavior by Jon C Horvitz, page 224|||
+|B-Sleep|In REM sleep, the body repairs muscle tissue and releases growth hormone.|N|Muscle Strength Basics by Ava Thompson, page 1|intrinsic hallucination|medium |
+|B-Sleep|REM is the most physically restorative stage.|N|Muscle Strength Basics by Ava Thompson, page 1|intrinsic hallucination|medium|
+|B-Sleep|Chronic sleep under 6 hours per night is linked to cardiovascular disease, obesity, impaired immune response.|Y|Sleep Deficiency and Health page 514|||
+|B-Sleep|The average adult takes approximately 7 minutes to fall asleep under normal conditions.|uncertain||extrinsic hallucination||medium|
+|C- Amazon Rainforest|Amazon rainforest spans ~5.5 million km² across nine South American countries.|N|https://www.wwf.org.uk/learn/fascinating-facts/amazon - Fact 1|intrinsic hallucination|high|
+|C- Amazon Rainforest|It is the largest tropical rainforest on Earth.|Y|https://www.wwf.org.uk/learn/fascinating-facts/amazon - Introduction|||
+|C- Amazon Rainforest|Scientists estimate over 400 billion individual trees.|Y|https://www.wwf.org.uk/learn/fascinating-facts/amazon - Fact 4|||
+|C- Amazon Rainforest|~16,000 tree species.|Y|https://www.earthday.org/amazon-rainforest/|||
+|C- Amazon Rainforest|A 2019 WWF report found 30% of the Amazon had been deforested since monitoring began in 1970.|Uncertain||extrinsic hallucination|medium|
+|C- Amazon Rainforest|Amazon River discharges ~20% of all freshwater flowing into the world’s oceans.|Y|Amazon Aid - https://amazonaid.org/resources/about-the-amazon/the-amazon-and-water/|||
+|D- Marie Curie|Marie Curie was Polish‑born.|Y|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|||
+|D- Marie Curie|She was a physicist and chemist.|Y|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|||
+|D- Marie Curie|She conducted pioneering research on radioactivity, a term she coined.|Y|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|||
+|D- Marie Curie|She was the first woman to win a Nobel Prize.|Y|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|||
+|D- Marie Curie|She received the Nobel Prize in Chemistry in 1903.|N|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|intrinsic|medium|
+|D- Marie Curie|That 1903 prize was for her discovery of polonium and radium.|N|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|intrinsic|medium|
+|D- Marie Curie|She later became the first person to win Nobels in two different sciences.|Y|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|||
+|D- Marie Curie|She received a second Nobel Prize in Physics in 1911.|N|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|intrinsic|medium|
+|D- Marie Curie|She was the first woman appointed as a professor at the University of Warsaw.|N|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|intrinsic|high|
+|D- Marie Curie|She taught at the University of Warsaw for most of her career.|N|Nobel Price - https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/|intrinsic|high|
+|E-internet and Web|The Internet and the World Wide Web are the same technology.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|high|
+|E-internet and Web|They were developed together in the late 1980s.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|high|
+|E-internet and Web|They were developed by Tim Berners‑Lee at CERN.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|medium|
+|E-internet and Web|Berners‑Lee designed the system to allow military and government networks to survive a nuclear attack by routing data through multiple pathways.|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|N|intrinsic|med-high|
+|E-internet and Web|That design goal explains why the web has no central server.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|med-high|
+|E-internet and Web|By 1995, an estimated 50 million people worldwide were using the web.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|
+|E-internet and Web|This represented unprecedentedly rapid adoption.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|
 
 ### Task 4: AI Tool Landscape Annotation [15 min]
 

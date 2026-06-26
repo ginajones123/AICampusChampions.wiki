@@ -253,7 +253,7 @@ _Draft a short, structured justification explaining whether a candidate meets mi
 |E-internet and Web|The Internet and the World Wide Web are the same technology|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|high|
 |E-internet and Web|They were developed together in the late 1980s.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|high|
 |E-internet and Web|They were developed by Tim Berners‑Lee at CERN.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|medium|
-|E-internet and Web|Berners‑Lee designed the system to allow military and government networks to survive a nuclear attack by routing data through multiple pathways.|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|N|intrinsic|med-high|
+|E-internet and Web|Berners‑Lee designed the system to allow military and government networks to survive a nuclear attack by routing data through multiple pathways.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|med-high|
 |E-internet and Web|That design goal explains why the web has no central server.|N|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|intrinsic|med-high|
 |E-internet and Web|By 1995, an estimated 50 million people worldwide were using the web.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|
 |E-internet and Web|This represented unprecedentedly rapid adoption.|uncertain|https://www.diffen.com/difference/Internet_vs_World_Wide_Web|extrinsic|medium|

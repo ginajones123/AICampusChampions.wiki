@@ -25,7 +25,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 I started with AI as the broadest node and placed Machine Learning and Deep Learning as nested subsets, then connected Neural Networks and LLMs as the concrete architectures that make current systems work. I treated Foundation Models and Generative AI as cross‑cutting: FMs describe the training paradigm and often take the form of LLMs, while Generative AI describes the type of output, so those nodes sit as overlapping, not simple subsets. The connection I was least certain about was how directly to link Foundation Models to Generative AI versus to traditional discriminative tasks, so I highlighted that as something I expect to revise after later modules. The node definition that was hardest to write in my own words was Foundation Model because I had to keep straight that it describes the training paradigm (a big, self‑supervised base model adapted to many tasks) rather than a particular application like Generative AI.
 
 * [Tasks: Notes and Answers](./Module-1-Activities-Template)
-* [Reflection on what I learned](https://github.com/ginajones123/AICampusChampions/wiki/Module-1-Activities-Template#notes-from-task-4-reflection-journal--entry-1-30-min)
+* [Reflection on what I learned](https://github.com/ginajones123/AICampusChampions/wiki/Module-1:-Reflection-Journal)
 
 
 ### Module 2: Generative AI

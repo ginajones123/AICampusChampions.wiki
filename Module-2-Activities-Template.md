@@ -68,7 +68,7 @@ _Wei et al. note that few‑shot chain‑of‑thought prompting depends on a sma
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
 
-**ANSWER: ** 
+**ANSWER:** 
 _Ji et al. define hallucination as generated text that is nonsensical or unfaithful to the source input. In their framework, faithfulness means consistency with the given source, while factuality refers to consistency with external world facts; a model output can be faithful but not factually correct (if the source itself is wrong), or factually correct but unfaithful (if it adds true information not present in the source)._
 
 *  **Q2:** What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document.

@@ -5,20 +5,7 @@
 
 ***
 
-## AI for Productivity. 
-
-**Please feel free to customize it.**
-
-<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
-
-**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
-
-***
-
-
 ## AI for Productivity — Practical Integration in Academic Work
-
-
 
 ***
 
@@ -43,6 +30,9 @@
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What type of tasks were used in the Noy & Zhang experiment? Are these tasks
 representative of the most cognitively demanding work in your professional role?
+
+ANSWER:  
+
 * **Q2:** The study found that AI 'compressed' the skill distribution — lower-skilled workers
 improved more. What are the institutional implications of this finding for how AI tools are
 deployed in higher education staff contexts?

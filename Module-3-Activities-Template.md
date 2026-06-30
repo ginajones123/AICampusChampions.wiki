@@ -1,0 +1,249 @@
+## A template to be copied to your Github wiki and filled out along your activities of Module 3. 
+
+**Please feel free to customize it.**
+
+<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
+
+**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
+
+***
+
+
+## AI for Productivity — Practical Integration in Academic Work
+
+
+
+***
+
+### Before You Begin — Pre-Module Checklist
+* Identify your target real work task for Task 2 before the session — a low-to-medium- stakes document or communication task.
+* Confirm your [institution's current AI use guidance](https://responsibleai.arizona.edu/ai-arizona/ai-guidelines-principles) — have the URL or document title ready.
+* Download or bookmark a diagramming tool for Task 4's workflow sketch (same tools as Module 1).
+* Have the Module 3 [Scenario Set from the course platform](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md) — four scenarios for Task 3.
+
+***
+
+## Reading Guide 
+
+### Reading 1: [Experimental Evidence on the Productivity Effects of Generative AI](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf) (Noy & Zhang, 2023)
+
+**What to look for as you read:** <br>
+* The experimental design: who were the participants, what tasks did they perform, how was 'quality' measured?
+* The 37% time reduction and quality improvement findings — but also WHICH workers benefited most and why.
+* The finding that lower-skilled workers benefited MORE from AI access than higher-skilled workers — what does this suggest about the distributional effects of AI?
+* The limitations the authors themselves acknowledge — what can and cannot be generalized from this study to your work context?
+
+**Guided reading questions (annotate answers as you go):** <br>
+* **Q1:** What type of tasks were used in the Noy & Zhang experiment? Are these tasks
+representative of the most cognitively demanding work in your professional role?
+* **Q2:** The study found that AI 'compressed' the skill distribution — lower-skilled workers
+improved more. What are the institutional implications of this finding for how AI tools are
+deployed in higher education staff contexts?
+* **Q3:** The paper found quality improvements in addition to time savings. What metric was
+used to assess 'quality,' and is that metric applicable to the documents you produce?
+* **Q4:** What is one methodological limitation of this study that would affect your confidence
+in applying its findings to your specific work context?
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (In your own words) |
+| :-- | :-- |
+| **Randomized controlled trial (RCT)** | |
+| **Treatment effect** | |
+| **Skill compression** | |
+| **Task completion time** | |
+| **Output quality assessment** | |
+
+### Reading 2: [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321) (Dell'Acqua et al., 2023)
+
+
+**What to look for as you read:** <br>
+* The 'jagged frontier' definition: AI performs well on tasks INSIDE its frontier, poorly on
+tasks OUTSIDE — but the boundary is irregular and non-obvious.
+* The 'centaur' vs. 'cyborg' collaboration styles identified in Section 5 — which best
+describes how you used AI in your Module 2 tasks?
+* The inside-the-frontier vs. outside-the-frontier performance differences — what tasks in
+YOUR professional context sit inside vs. outside?
+* The authors' discussion of over-reliance: why did consultants who used AI on outside-
+frontier tasks perform WORSE than those who didn't use AI?
+
+**Guided reading questions (annotate answers as you go):** <br>
+* **Q1:** What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
+* **Q2:** How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+* **Q3:** What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
+*  **Q4:** The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (In your own words) |
+| :-- | :-- |
+| **Jagged technological frontier** | |
+| **Centaur collaboration** | |
+| **Cyborg collaboration** | |
+| **Over-reliance** |   |
+| **Inside-frontier task** |  |
+| **Outside-frontier task** |  |
+
+
+***
+
+## Self-Paced Tasks
+
+### Task 1: Professional Task Workflow Audit Matrix [30 min]
+
+**Step-by-step instructions:** <br>
+1. In the table below, list five tasks you perform at least monthly in your current role.
+2. Rate each task on four dimensions (1–5 scale): (a) Time per instance, (b) Cognitive
+demand required, (c) AI integration potential (based on Module 2 knowledge), (d) Data
+sensitivity (1=Low, 5=High — reverse scored for integration).
+3. For each task, rate Data Sensitivity: 1=No personal/confidential data; 3=Aggregated/de-
+identified data; 5=Student PII, FERPA, HIPAA, or proprietary research data.
+4. Using the scores, identify your top two candidates (highest integration potential + lowest data sensitivity).
+5. Write 2–3 sentences per selected candidate explaining your selection reasoning, referencing at least one Dell'Acqua et al. concept (jagged frontier, centaur/cyborg).
+
+
+**Workflow Audit Matrix:** <br>
+| Task name | Frequency | Time/Instance | Cognitive demand (1-5) | AI integration potential (1-5) | Data sensitivity (1-5) | Top candidate? Y/N |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+| <br> |  |  |  |  |  |  |
+
+
+
+### Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
+
+**Step-by-step instructions:** <br>
+1. Select one of your top candidates from Task 1. Confirm data sensitivity is Low or Medium — if High, choose a different task.
+2. Record your normal (unassisted) completion time for this task type from memory.
+3. Complete the task using your chosen AI tool. Document EVERY prompt in sequence in the log below.
+4. For each prompt, record the output (summarized) and the edits you made — specifically WHAT you changed and WHY.
+5. After completion, record actual time spent and rate output quality vs. your typical unassisted quality (1–5).
+6. Complete the Disclosure Decision box: Would you disclose AI use in this output? To whom? How? Reference your institution's policy by name.
+7. Save both the raw AI output and your final edited version as separate documents.
+
+**Task Completion Log:** <br>
+| Task description (specific — not 'email' but the exact type, audience, and purpose): |
+| :-- |
+|  <br>   |
+|  <br>   |
+
+| Tool(s) used. Data sensitivity confirmed: Low / Medium: |
+| :-- |
+|  <br>   |
+
+
+| Normal time for this task (from memory): ___. Actual time this session: ___ |
+| :-- |
+|  <br>   |
+
+| PROMPT SEQUENCE — add rows for each prompt used: |
+| :-- |
+|  <br>   |
+
+
+### Task 3: Academic Integrity Scenario Analysis [30 min]
+
+**Step-by-step instructions:** <br>
+1.  Open the [four scenarios from the Module 3 course platform resource](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md).
+2. For each scenario, write your verdict in the form below BEFORE discussing with peers.
+3. Reference at least one named policy source per verdict (your institution's policy, or [IEEE/ACM ethical use guidelines](https://www.acm.org/code-of-ethics)).
+4. Note where your institution's policy is silent on the scenario — gaps are important findings for AI Champions.
+
+**Scenario Verdict Form:** <br>
+| Scenario | Appropriate? Y/N/Depends | Disclose? Y/N | To whom | Policy cited | 1-sentence reasoning |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+
+
+
+
+### Task 4: Personal AI Workflow Sketch [30 min]
+
+
+**Step-by-step instructions:** <br>
+1. Using your Task 2 documentation as source material, complete the seven-box workflow canvas below.
+2. Each box represents one decision point in your workflow. Be specific — name the tool, the data type, the check.
+3. Identify at least ONE step where human verification is non-negotiable, regardless of AI output quality.
+4. Add a brief note on the 'centaur vs. cyborg' style (Dell'Acqua et al.) that best describes your workflow.
+
+
+**AI Workflow Canvas — complete all seven boxes:** <br>
+| BOX 1 — Task entry point: What triggers this workflow? What is the desired output? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High): |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 6 — Human verification step (REQUIRED): What human action confirms quality before the output is used? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any): |
+| :-- |
+| <br> |
+| <br> | 
+
+
+***
+
+## Peer Participation Guide & Self-Assessment Rubric
+
+
+### Peer Participation Guide
+
+**What to post in the course forum:**<br>
+Post one concrete finding from your Task 2 Completion Log: what did AI do well, what did it get
+wrong, and what specific edit you made to correct or improve it. Do not include the full
+document — one specific example is enough.
+
+**How to respond to peers:**<br>
+Read your peer's finding and respond with one sentence that connects their experience to either
+Noy & Zhang (2023) or Dell'Acqua et al. (2023). For example: 'Your experience with [specific
+finding] illustrates the jagged frontier concept — [specific connection].'
+
+**Discussion prompts to deepen the conversation:** <br>
+* Looking at your Workflow Audit matrix: did your highest data-sensitivity tasks also have
+high AI integration potential? What does that tension mean for your institution?
+* Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'
+(Dell'Acqua et al.)? Which style do you think is more appropriate for your professional
+context — and why?
+*In your Scenario Analysis, did you find any scenario where your institution's current
+policy was clearly silent? What would you need a policy to say to make that scenario
+navigable?
+
+**Forum etiquette for this module:**<br>
+* Do not share full documents from Task 2 in the forum — they may contain institutional or
+sensitive content. Share specific, anonymized examples only.
+* When connecting a peer's experience to a paper's finding, cite the paper specifically
+(author, year, concept name) rather than paraphrasing vaguely. This models the
+reference practice AI Champions use.
+
+
+
+***
+
+Created: 06/10/2026 

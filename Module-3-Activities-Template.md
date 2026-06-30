@@ -31,24 +31,32 @@
 * **Q1:** What type of tasks were used in the Noy & Zhang experiment? Are these tasks
 representative of the most cognitively demanding work in your professional role?
 
-ANSWER:  
+**ANSWER: ** _The experiment used occupation‑specific mid‑level professional writing tasks such as press releases, short reports, analysis plans, and delicate emails for marketers, grant writers, consultants, data analysts, HR professionals, and managers. These tasks are partly representative of my work, since I also produce structured explanations, rationales, and emails, but my most cognitively demanding work involves complex judgment about job architecture, equivalencies, and pay decisions, which goes beyond standalone writing tasks._
 
 * **Q2:** The study found that AI 'compressed' the skill distribution — lower-skilled workers
 improved more. What are the institutional implications of this finding for how AI tools are
 deployed in higher education staff contexts?
+
+**ANSWER:** Noy & Zhang find that access to ChatGPT compresses the productivity/skill distribution: lower‑ability workers’ quality and speed improve more, while higher‑ability workers mostly gain time savings. In higher‑education staff contexts, this implies that AI tools could reduce performance gaps among staff, enabling more people to produce “good enough” written work. Institutions should think carefully about training and access, because widespread deployment might change how supervisors assess writing as a differentiator and could shift value toward higher‑level judgment, data stewardship, and relationship work. Governance and evaluation systems may need to distinguish between “AI‑assisted” outputs and underlying human competencies (e.g., policy interpretation, ethical judgment, and domain knowledge), especially in HR and administrative roles.
+
 * **Q3:** The paper found quality improvements in addition to time savings. What metric was
 used to assess 'quality,' and is that metric applicable to the documents you produce?
+
+**ANSWER:**  The study measured quality using grades assigned by blinded, experienced professionals in the same occupations, who evaluated overall quality plus separate scores for writing quality, content quality, and originality on a 1–7 scale. That metric is partly applicable to my documents (e.g., policy explanations, rationales, emails), because clarity, content accuracy, and writing quality matter, but my work also requires additional dimensions—such as compliance with university policy, fairness and equity considerations, and consistency with compensation structures—that are not fully captured by generic “writing quality” scores.
+
 * **Q4:** What is one methodological limitation of this study that would affect your confidence
 in applying its findings to your specific work context?
+
+**ANSWER:** One key limitation is that the tasks are short, self‑contained writing assignments with relatively little context‑specific organizational knowledge, compared to the complex, context‑rich work many staff do. In my HR compensation context, decisions depend on detailed institutional rules, historical pay practices, equity concerns, and confidential employee information, so I’m cautious about directly applying the study’s productivity gains; AI may help with drafting, but the hardest parts of my job involve nuanced judgment that the experiment does not model.
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
 | :-- | :-- |
-| **Randomized controlled trial (RCT)** | |
-| **Treatment effect** | |
-| **Skill compression** | |
-| **Task completion time** | |
-| **Output quality assessment** | |
+| **Randomized controlled trial (RCT)** |A study design where participants are randomly assigned to treatment and control groups so that any outcome differences can be causally attributed to the intervention. |
+| **Treatment effect** |The difference in average outcomes between the treatment and control groups, often expressed in standard deviations or percentages, showing the impact of the intervention. |
+| **Skill compression** |A pattern where performance differences between high‑ and low‑skilled workers shrink because the technology helps lower‑skilled workers more, making the skill distribution more equal.  |
+| **Task completion time** |The amount of time workers take to finish the assigned task; here measured by self‑reported minutes and objective activity snapshots. |
+| **Output quality assessment** |A structured evaluation of the work produced, using a rubric (1–7 scale) and multiple blinded graders rating writing, content, and originality. |
 
 ### Reading 2: [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321) (Dell'Acqua et al., 2023)
 

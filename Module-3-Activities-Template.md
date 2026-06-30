@@ -1,4 +1,11 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 3. 
+##  Module 3
+<img src="https://raw.githubusercontent.com/ginajones123/AICampusChampions/main/images/AI_Productivity_Technology_Guilde.png" width="400" />
+
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
+
+***
+
+## AI for Productivity. 
 
 **Please feel free to customize it.**
 

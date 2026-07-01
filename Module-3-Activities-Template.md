@@ -232,8 +232,8 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 
 | BOX 6 — Human verification step (REQUIRED): What human action confirms quality before the output is used? |
 | :-- |
-| Verification action: HR reviewer runs a short checklist against the AI output and source documents before using the summary. |
-| Verification action: HR reviewer runs a [long checklist] (https://github.com/ginajones123/AICampusChampions/blob/main/docs/Human%20Verification%20Checklist.docx) against the AI output and source documents before using the summary during pilot or when changing prompts/models.<br> | 
+| Verification action: HR reviewer runs a [short checklist](https://github.com/ginajones123/AICampusChampions/blob/main/docs/MQ%20checklist%20-%20short.docx) against the AI output and source documents before using the summary. |
+| Verification action: HR reviewer runs a [long checklist](https://github.com/ginajones123/AICampusChampions/blob/main/docs/Human%20Verification%20Checklist.docx) against the AI output and source documents before using the summary during pilot or when changing prompts/models.<br> | 
 
 | BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any): |
 | :-- |

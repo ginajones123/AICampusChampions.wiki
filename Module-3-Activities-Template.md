@@ -21,6 +21,9 @@
 
 ### Reading 1: [Experimental Evidence on the Productivity Effects of Generative AI](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf) (Noy & Zhang, 2023)
 
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/AI_Productivity_Study_Summary_Notes - 1.png" width="400" />
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
+
 **What to look for as you read:** <br>
 * The experimental design: who were the participants, what tasks did they perform, how was 'quality' measured?
 * The 37% time reduction and quality improvement findings — but also WHICH workers benefited most and why.
@@ -59,7 +62,8 @@ in applying its findings to your specific work context?
 | **Output quality assessment** |A structured evaluation of the work produced, using a rubric (1–7 scale) and multiple blinded graders rating writing, content, and originality. |
 
 ### Reading 2: [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321) (Dell'Acqua et al., 2023)
-
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/Navigating_the_Jagged_AI_Frontier - 2.png" width="400" />
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 
 **What to look for as you read:** <br>
 * The 'jagged frontier' definition: AI performs well on tasks INSIDE its frontier, poorly on
@@ -74,25 +78,33 @@ frontier tasks perform WORSE than those who didn't use AI?
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
 
-**ANSWER:**  
+**ANSWER:**  The “jagged technological frontier” is the uneven boundary between tasks where AI assistance improves performance and tasks where it harms or adds little value. It is “jagged” because tasks that feel equally difficult to humans can fall on opposite sides of this boundary: AI helps on some, degrades performance on others, even within the same workflow. This jaggedness reflects systematic mismatches between human intuitions about difficulty and where current LLM capabilities actually lie, and the frontier shifts as models rapidly change.
 
-* **Q2:** How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+* **Q2:** _How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?_
 
-
+**ANSWER:** _Dell’Acqua et al. ran a field experiment with knowledge workers assigned real‑world tasks that experts had designed and evaluated to resemble genuine work in consulting and related domains. Tasks were classified as “inside” the frontier when AI assistance significantly improved quality and/or productivity, and as “outside” when AI assistance degraded human performance relative to control workers without AI. For practitioners who cannot run experiments, this implies: (1) You cannot safely assume “AI helps a bit everywhere”; you need deliberate testing and measurement on representative tasks. (2) Proxy signals (e.g., “this seems like writing, so AI must be good at it”) can be misleading, because what matters is whether the specific sub‑tasks align with current AI strengths. (3) Pilots, A/B tests, and small‑scale evaluations become crucial for mapping your own jagged frontier instead of relying on generic capability claims._
 
 * **Q3:** What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
+
+**ANSWER:**  _In this paper, a “centaur” style means humans and AI handle different sub‑tasks in parallel or sequentially: workers consciously delegate some parts to the model and do other parts themselves, keeping a clear division of labor. A “cyborg” style means humans and AI are tightly intertwined at the token/step level, with workers continuously editing, prompting, and co‑creating with the model inside a single unified workflow. For my Task 2 (HR MQ & Relevant Experience Helper / compensation review) a centaur style is more appropriate. I want the model to draft structured summaries, matrices, and rationales, while Compensation staff make independent MQ/equivalency judgments, validate outputs against policy, and decide pay recommendations. A fully cyborg style (continuous co‑authoring with the AI) would blur the line between model suggestions and human judgment in an area where accountability, equity, and policy compliance are critical._
+
 *  **Q4:** The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
+
+ANSWER:  The authors find that on outside‑frontier tasks, AI assistance can worsen human performance. They argue a key cognitive mechanism is over‑reliance and miscalibrated trust: workers treat plausible but wrong AI outputs as authoritative, reduce their own critical effort, and fail to detect subtle but important errors, especially when they cannot easily judge correctness. I find this explanation convincing for my context because in Compensation, outputs often look linguistically fluent even when they misapply MQ rules or equivalency logic, which makes it easy to “go with” the AI and under‑scrutinize details. The idea that people conserve effort when they think a powerful tool is “handling it” matches my own experience; it reinforces the need for explicit review steps, checklists, and limits on where AI is allowed to contribute in HR decision support.
+
+For Task 2, this pushes me toward a design where AI is clearly bounded to support tasks that are likely “inside” the frontier (summarization, organization, drafting) and humans retain full responsibility for “outside” tasks (policy interpretation, equity judgments, final decisions).
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
 | :-- | :-- |
-| **Jagged technological frontier** | |
-| **Centaur collaboration** | |
-| **Cyborg collaboration** | |
-| **Over-reliance** |   |
-| **Inside-frontier task** |  |
-| **Outside-frontier task** |  |
+| **Jagged technological frontier** |The uneven boundary between tasks where AI actually helps people do better work and tasks where AI tends to mislead or hurt performance, even when those tasks feel similarly hard to humans. |
+| **Centaur collaboration** |A way of working where humans and AI split the job into parts: the AI handles certain sub‑tasks, the human handles others, and the person decides when and how to use the tool. |
+| **Cyborg collaboration** |A tightly blended way of working where humans and AI are constantly co‑authoring the same output, with the person editing, prompting, and steering the AI in one continuous loop. |
+| **Over-reliance** | Trusting AI output more than you should, so you stop checking it carefully, accept plausible‑sounding answers, and reduce your own critical thinking and effort. |
+| **Inside-frontier task** | A task where current AI systems tend to be accurate and helpful, so using AI significantly improves quality and/or speed compared with doing it alone. |
+| **Outside-frontier task** | A task where current AI is weak or unreliable, so using AI tends to introduce errors or confusion and can actually make human performance worse. |
 
+In my MQ & Relevant Experience Helper workflow, inside‑frontier tasks include things like summarizing job descriptions, extracting timelines, and drafting rationale text, whereas outside‑frontier tasks include interpreting MQ policy, judging equivalencies, and making final pay or qualification decisions, which must stay with human Compensation staff.
 
 ***
 

@@ -126,13 +126,19 @@ identified data; 5=Student PII, FERPA, HIPAA, or proprietary research data.
 **Workflow Audit Matrix:** <br>
 | Task name | Frequency | Time/Instance | Cognitive demand (1-5) | AI integration potential (1-5) | Data sensitivity (1-5) | Top candidate? Y/N |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
-| <br> |  |  |  |  |  |  |
+| Review position descriptions and iterate with HR GAs/departments|Daily|4|4|4|1|Y|
+| Screen resumes vs JDs for MQs and relevant experience; draft MQ/experience justifications|Daily|4|4|5|3|Y|
+| Build Excel spreadsheets and dashboards for units (pay, ranges, etc.)|Monthly|4|4|3|5|N|
+| Research position duties, market pay, and qualifications|Monthly|3|3|2|1|N|
+| Create new job functions/families/jobs and promotion pathways|Monthly|4|4|3|1|N|
 
+****Candidate 1 (explained but not chosen)****
+****Task:**** Review position descriptions and iterate with HR GAs/departments.
+This task has strong AI potential: generative models can help clarify responsibilities, align PD text with job architecture, and suggest alternative wording, which makes it a good cyborg pattern (human PD review augmented by AI drafting and editing). However, I am not choosing it as a formal integration candidate for this cohort, because we are finishing a major PD project that should substantially reduce the time and effort required for this workflow going forward; once that project lands, the pain point will no longer be as acute.
 
+****Candidate 2  (selected)****
+****Task:**** Screen resumes vs JDs for MQs and relevant experience; draft MQ/experience justifications.
+I selected this as my top AI‑integration candidate because it is time‑intensive, cognitively demanding, and sits on the “strong” side of the jagged frontier: LLMs are very good at reading messy text, aligning duties with principal responsibilities, and producing structured relevance matrices and rationales. In Dell’Acqua’s terms, it’s a natural centaur task: AI does the first‑pass comparison and scoring, while humans remain in charge of judgment, bias checks, and final MQ determinations, which is exactly the pattern I’m building into the HR MQ Helper. To address data sensitivity and governance concerns from NIST and UNESCO, I will use UA GenAI in a secure environment and work with de‑identified or redacted resumes during pilots.
 
 ### Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
 

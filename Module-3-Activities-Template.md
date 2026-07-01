@@ -263,6 +263,8 @@ finding] illustrates the jagged frontier concept — [specific connection].'
 **Discussion prompts to deepen the conversation:** <br>
 * Looking at your Workflow Audit matrix: did your highest data-sensitivity tasks also have
 high AI integration potential? What does that tension mean for your institution?
+[Discussion post](https://github.com/UA-AI2S/AI-Champions/discussions/16)
+
 * Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'
 (Dell'Acqua et al.)? Which style do you think is more appropriate for your professional
 context — and why?

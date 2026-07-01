@@ -205,39 +205,42 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 **AI Workflow Canvas — complete all seven boxes:** <br>
 | BOX 1 — Task entry point: What triggers this workflow? What is the desired output? |
 | :-- |
-| <br> |
-| <br> | 
+|Trigger: Compensation staff member wants a structured screening summary for a candidate against a specific UA job description to verify they meet the MQ for the role (e.g., Skilled Trades, Research/Scientist, Executive Chef, Admin Assistant). |
+|Desired output: A consistent, AI‑drafted HR review that maps the candidate’s experience and education to the target job code and highlights key strengths, gaps, and flags for human decision‑making. | 
 
-| BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High): |
-| :-- |
-| <br> |
-| <br> | 
+| BOX 2 — Data inputs: What information goes in?| Data sensitivity classification (Low/Med/High): |
+| :-- |:-- |
+|Candidate's resume in a text-readable format| High (Restricted:  personally identifiable, employment history, etc.)|
+|JDXpert Job Description in Word format|Low (public HR content)|
+|System prompt specifying structure and policies| Medium (internal guidance, not public, but not as sensitive as personal data)|
 
 | BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved? |
 | :-- |
-| <br> |
-| <br> | 
+| Tool: U of A GenAI (Open WebUI) using Claude Sonnet 4.6 |
+| Rationale: Institutionally approved environment, aligned with UA policy and privacy requirements. Sonnet 4.6 provides relatively fast structured analyses and follows my system prompt and flags missing information, etc., while remaining usable for everyday screening. | 
 
 | BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification? |
 | :-- |
-| <br> |
-| <br> | 
+|Role‑specified system prompt plus a concise user prompt with candidate resume and JDXpert Job Description attached. |
+|Effectively few‑shot / structured: the system prompt defines sections, flags, and policy rules; each run applies that template to a new candidate/job description. | 
 
-| BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness? |
-| :-- |
-| <br> |
-| <br> | 
+| BOX 5 — AI output review checkpoint: What specifically do you check? | For accuracy? Tone? Bias? Completeness? |
+| :-- |:-- |
+|Education and minimum qualifications: verify any claims about diplomas or required credentials against the resume text; look for assumptions | Accuracy|
+|Dates and timelines: review employment start/end dates, gaps, and “future dated” flags to ensure they align with the actual current year | Accuracy| 
+|Tone and bias: scan for inappropriate language or unfair value judgments; ensure the output sticks to evidence‑based statements and avoids speculation. Bias |
 
 | BOX 6 — Human verification step (REQUIRED): What human action confirms quality before the output is used? |
 | :-- |
-| <br> |
-| <br> | 
+| Verification action: HR reviewer runs a short checklist against the AI output and source documents before using the summary. |
+| Verification action: HR reviewer runs a long checklist against the AI output and source documents before using the summary during pilot or when changing prompts/models.<br> | 
 
 | BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any): |
 | :-- |
-| <br> |
-| <br> | 
+|Output format and destination: Verified AI summary saved as a PDF with completed verification checklist. Key findings shared with HR Generalist referencing the underlying AI‑assisted document. |
+|Internal disclosure: “This screening summary was drafted with approved U of A GenAI (Sonnet 4.6) and verified by Compensation before use." | 
 
+This workflow can be described as centaur-style.  AI handles frontier-inside steps: reading resumes, mapping to job descriptions, drafting structured reviews, and flagging potential issues.  Compensation Analysts retain responsibility for frontier-outside steps: verifying dates and credentials, interpreting Compensation policy correctly, and making or supporting final MQ and Relevant Experience decisions.  The human verification checklist in Box 6 is the core centaur element.
 
 ***
 

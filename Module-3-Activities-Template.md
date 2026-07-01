@@ -1,5 +1,5 @@
 ##  Module 3
-<img src="https://raw.githubusercontent.com/ginajones123/AICampusChampions/main/images/AI_Productivity_Technology_Guilde.png" width="400" />
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/AI_Productivity_Technology_Guide.png" width="400" />
 
 **Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 
@@ -37,17 +37,17 @@ representative of the most cognitively demanding work in your professional role?
 improved more. What are the institutional implications of this finding for how AI tools are
 deployed in higher education staff contexts?
 
-**ANSWER:** Noy & Zhang find that access to ChatGPT compresses the productivity/skill distribution: lower‑ability workers’ quality and speed improve more, while higher‑ability workers mostly gain time savings. In higher‑education staff contexts, this implies that AI tools could reduce performance gaps among staff, enabling more people to produce “good enough” written work. Institutions should think carefully about training and access, because widespread deployment might change how supervisors assess writing as a differentiator and could shift value toward higher‑level judgment, data stewardship, and relationship work. Governance and evaluation systems may need to distinguish between “AI‑assisted” outputs and underlying human competencies (e.g., policy interpretation, ethical judgment, and domain knowledge), especially in HR and administrative roles.
+**ANSWER:** _Noy & Zhang find that access to ChatGPT compresses the productivity/skill distribution: lower‑ability workers’ quality and speed improve more, while higher‑ability workers mostly gain time savings. In higher‑education staff contexts, this implies that AI tools could reduce performance gaps among staff, enabling more people to produce “good enough” written work. Institutions should think carefully about training and access, because widespread deployment might change how supervisors assess writing as a differentiator and could shift value toward higher‑level judgment, data stewardship, and relationship work. Governance and evaluation systems may need to distinguish between “AI‑assisted” outputs and underlying human competencies (e.g., policy interpretation, ethical judgment, and domain knowledge), especially in HR and administrative roles._
 
 * **Q3:** The paper found quality improvements in addition to time savings. What metric was
 used to assess 'quality,' and is that metric applicable to the documents you produce?
 
-**ANSWER:**  The study measured quality using grades assigned by blinded, experienced professionals in the same occupations, who evaluated overall quality plus separate scores for writing quality, content quality, and originality on a 1–7 scale. That metric is partly applicable to my documents (e.g., policy explanations, rationales, emails), because clarity, content accuracy, and writing quality matter, but my work also requires additional dimensions—such as compliance with university policy, fairness and equity considerations, and consistency with compensation structures—that are not fully captured by generic “writing quality” scores.
+**ANSWER:**  _The study measured quality using grades assigned by blinded, experienced professionals in the same occupations, who evaluated overall quality plus separate scores for writing quality, content quality, and originality on a 1–7 scale. That metric is partly applicable to my documents (e.g., policy explanations, rationales, emails), because clarity, content accuracy, and writing quality matter, but my work also requires additional dimensions—such as compliance with university policy, fairness and equity considerations, and consistency with compensation structures—that are not fully captured by generic “writing quality” scores._
 
 * **Q4:** What is one methodological limitation of this study that would affect your confidence
 in applying its findings to your specific work context?
 
-**ANSWER:** One key limitation is that the tasks are short, self‑contained writing assignments with relatively little context‑specific organizational knowledge, compared to the complex, context‑rich work many staff do. In my HR compensation context, decisions depend on detailed institutional rules, historical pay practices, equity concerns, and confidential employee information, so I’m cautious about directly applying the study’s productivity gains; AI may help with drafting, but the hardest parts of my job involve nuanced judgment that the experiment does not model.
+**ANSWER:** _One key limitation is that the tasks are short, self‑contained writing assignments with relatively little context‑specific organizational knowledge, compared to the complex, context‑rich work many staff do. In my HR compensation context, decisions depend on detailed institutional rules, historical pay practices, equity concerns, and confidential employee information, so I’m cautious about directly applying the study’s productivity gains; AI may help with drafting, but the hardest parts of my job involve nuanced judgment that the experiment does not model._
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
@@ -73,7 +73,13 @@ frontier tasks perform WORSE than those who didn't use AI?
 
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
+
+**ANSWER:**  
+
 * **Q2:** How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+
+
+
 * **Q3:** What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
 *  **Q4:** The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
 

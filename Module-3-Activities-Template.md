@@ -268,6 +268,8 @@ high AI integration potential? What does that tension mean for your institution?
 * Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'
 (Dell'Acqua et al.)? Which style do you think is more appropriate for your professional
 context — and why?
+[Discussion post](https://github.com/UA-AI2S/AI-Champions/discussions/17)
+
 *In your Scenario Analysis, did you find any scenario where your institution's current
 policy was clearly silent? What would you need a policy to say to make that scenario
 navigable?

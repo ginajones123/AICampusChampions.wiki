@@ -273,6 +273,7 @@ context — and why?
 *In your Scenario Analysis, did you find any scenario where your institution's current
 policy was clearly silent? What would you need a policy to say to make that scenario
 navigable?
+[Discussion post](https://github.com/UA-AI2S/AI-Champions/discussions/18)
 
 **Forum etiquette for this module:**<br>
 * Do not share full documents from Task 2 in the forum — they may contain institutional or

@@ -253,6 +253,7 @@ This workflow can be described as centaur-style.  AI handles frontier-inside ste
 Post one concrete finding from your Task 2 Completion Log: what did AI do well, what did it get
 wrong, and what specific edit you made to correct or improve it. Do not include the full
 document — one specific example is enough.
+[Discussion post](https://github.com/UA-AI2S/AI-Champions/discussions/15)
 
 **How to respond to peers:**<br>
 Read your peer's finding and respond with one sentence that connects their experience to either

@@ -164,11 +164,12 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 |Edits made: No edits were necessary; I validated job lookup, chronology, relevancy scoring, equivalency calculation, and MQ status against my manual rules, and they matched. I would use this output as-is for HR review, with the full detailed artifact saved as backup.|
 |Output quality vs typical: Time/productivity 20 minutes vs 45 minutes (large gain). Output quality (1-5): 4 to 5 as the structure and documentation are better than a typical manual write-up, with the caveat that it still needs a human quick-scan.
 
-**Disclosure Decision:**  
-**Would I disclose AI use?  Yes
-**To whom? ** HR leadership, any auditors, and the hiring unit if they ask about the process.
-**How? ** This analysis was assisted by the UArizona HR MQ & Relevant Experience Helper in U of A GenAI. I reviewed and confirmed all job architecture, equivalency, and relevance calculations, and the final MQ status reflects my HR judgment.
-**Policy reference: ** No current institutional HR‑specific AI policy exists; this use follows the U of A GenAI guidance on responsible administrative workflows and my division’s draft unit AI Acceptable Use Guideline
+|Disclosure Decision:|
+| :-- |
+|Would I disclose AI use?  Yes|
+|To whom? HR leadership, any auditors, and the hiring unit if they ask about the process.|
+|How? This analysis was assisted by the UArizona HR MQ & Relevant Experience Helper in U of A GenAI. I reviewed and confirmed all job architecture, equivalency, and relevance calculations, and the final MQ status reflects my HR judgment.|
+|Policy reference: No current institutional HR‑specific AI policy exists; this use follows the U of A GenAI guidance on responsible administrative workflows and my division’s draft unit AI Acceptable Use Guideline.|
 
 Raw AI output is my Final edited version except for added disclosure line; no content changes because I agreed with the AI analysis.
 

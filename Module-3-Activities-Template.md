@@ -159,7 +159,7 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 | PROMPT SEQUENCE — add rows for each prompt used: |
 | :-- |
 |[System Prompt](https://github.com/ginajones123/AICampusChampions/blob/main/docs/HR%20MQ%20Helper%20System%20Prompt%20v9.docx) too large to put here|
-|Input prompt:  Job Code: U01271. Detail Mode: BOTH. Resume file attached: MF-resume_Redacted.|
+|Input prompt:  Run the analysis. Resume file attached: MF-resume_Redacted.Job Description file attached: Researcher_Scientist III|
 |Output Summary: The helper correctly found the Researcher/Scientist III row in architecture.xlsx and pulled job code, title, level, minimum education (Bachelor's), minimum years experience (5), and principal responsibilities.  Used dimensions.xlsx to describe the Job Level work dimensions (scope/complexity/independence). Extracted MF's chronology and duties, assigned relevance percentages per role, and computed a weighted total verified relevant experience. Applied the updated equivalency rules, including treating the PhD as 8 years of equivalent experience and rounding up fractional relevant experience years per our rounding rule.  Produced sections 1-6 plus the summary table and tracker row, concluding that MF meets MQ via education & experience equivalency with rounded relevant experience meeting/exceeding the threshold.|
 |Edits made: No edits were necessary; I validated job lookup, chronology, relevancy scoring, equivalency calculation, and MQ status against my manual rules, and they matched. I would use this output as-is for HR review, with the full detailed artifact saved as backup.|
 |Output quality vs typical: Time/productivity 20 minutes vs 45 minutes (large gain). Output quality (1-5): 4 to 5 as the structure and documentation are better than a typical manual write-up, with the caveat that it still needs a human quick-scan.
@@ -171,7 +171,7 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 |How? This analysis was assisted by the UArizona HR MQ & Relevant Experience Helper in U of A GenAI. I reviewed and confirmed all job architecture, equivalency, and relevance calculations, and the final MQ status reflects my HR judgment.|
 |Policy reference: No current institutional HR‑specific AI policy exists; this use follows the U of A GenAI guidance on responsible administrative workflows and my division’s draft unit AI Acceptable Use Guideline.|
 
-Raw AI output is my Final edited version except for added disclosure line; no content changes because I agreed with the AI analysis.
+[Raw AI output](https://github.com/ginajones123/AICampusChampions/blob/main/docs/chat-🎓%20HR%20Resume%20MQ%20Analysis-1.pdf) is my Final unedited version; no content changes because I agreed with the AI analysis.
 
 ### Task 3: Academic Integrity Scenario Analysis [30 min]
 

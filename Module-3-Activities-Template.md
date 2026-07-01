@@ -152,7 +152,7 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 7. Save both the raw AI output and your final edited version as separate documents.
 
 **Task Completion Log:** <br>
-| Task description (specific — not 'email' but the exact type, audience, and purpose)| Tool(s) used. Data sensitivity confirmed: Low / Medium|Normal time for this task (from memory) and Actual time this session.|
+| Task description|Tool(s) used.| Data sensitivity confirmed: Low / Medium |Normal time for this task (from memory) and Actual time this session.|
 | :-- |:-- |:-- |:-- |
 |Screen one Researcher/Scientist III candidate’s resume (MF) against Job Code U01271 (Research/Scientist III) using the HR MQ Helper to determine MQ and relevant experience and generate a structured rationale for HR review.||Tool(s): U of A GenAI (Open WebUI workspace “HR MQ & Relevant Experience Helper”) using Claude Sonnet 4.6 with architecture.xlsx, dimensions.xlsx, and the University Staff Educational & Experience Equivalencies document in the folder. Data sensitivity: Medium — de‑identified resume and internal JD, with no live PII or pay data.|Normal time for this task (from memory): about 45 minutes and Actual time this session: 15 minutes to redact resume and 5 minutes for AI analysis = 20 minutes|
 

@@ -90,7 +90,7 @@ frontier tasks perform WORSE than those who didn't use AI?
 
 *  **Q4:** The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
 
-ANSWER:  The authors find that on outside‑frontier tasks, AI assistance can worsen human performance. They argue a key cognitive mechanism is over‑reliance and miscalibrated trust: workers treat plausible but wrong AI outputs as authoritative, reduce their own critical effort, and fail to detect subtle but important errors, especially when they cannot easily judge correctness. I find this explanation convincing for my context because in Compensation, outputs often look linguistically fluent even when they misapply MQ rules or equivalency logic, which makes it easy to “go with” the AI and under‑scrutinize details. The idea that people conserve effort when they think a powerful tool is “handling it” matches my own experience; it reinforces the need for explicit review steps, checklists, and limits on where AI is allowed to contribute in HR decision support.
+**ANSWER:**  _The authors find that on outside‑frontier tasks, AI assistance can worsen human performance. They argue a key cognitive mechanism is over‑reliance and miscalibrated trust: workers treat plausible but wrong AI outputs as authoritative, reduce their own critical effort, and fail to detect subtle but important errors, especially when they cannot easily judge correctness. I find this explanation convincing for my context because in Compensation, outputs often look linguistically fluent even when they misapply MQ rules or equivalency logic, which makes it easy to “go with” the AI and under‑scrutinize details. The idea that people conserve effort when they think a powerful tool is “handling it” matches my own experience; it reinforces the need for explicit review steps, checklists, and limits on where AI is allowed to contribute in HR decision support._
 
 For Task 2, this pushes me toward a design where AI is clearly bounded to support tasks that are likely “inside” the frontier (summarization, organization, drafting) and humans retain full responsibility for “outside” tasks (policy interpretation, equity judgments, final decisions).
 
@@ -152,19 +152,9 @@ I selected this as my top AI‑integration candidate because it is time‑intens
 7. Save both the raw AI output and your final edited version as separate documents.
 
 **Task Completion Log:** <br>
-| Task description (specific — not 'email' but the exact type, audience, and purpose): |
-| :-- |
-|  Screen one Researcher/Scientist III candidate’s resume (MF) against Job Code U01271 (Research/Scientist III) using the HR MQ Helper to determine MQ and relevant experience and generate a structured rationale for HR review. |
-
-| Tool(s) used. Data sensitivity confirmed: Low / Medium: |
-| :-- |
-|Tool(s): U of A GenAI (Open WebUI workspace “HR MQ & Relevant Experience Helper”) using Claude Sonnet 4.6 with architecture.xlsx, dimensions.xlsx, and the University Staff Educational & Experience Equivalencies document in the folder. |
-|Data sensitivity: Medium — de‑identified resume and internal JD, with no live PII or pay data.|
-
-|Normal time for this task (from memory) and Actual time this session.|
-| :-- |
-|Normal time for this task (from memory): about 45 minutes|
-|Actual time this session: 15 minutes to redact resume and 5 minutes for AI analysis = 20 minutes|
+| Task description (specific — not 'email' but the exact type, audience, and purpose)| Tool(s) used. Data sensitivity confirmed: Low / Medium|Normal time for this task (from memory) and Actual time this session.|
+| :-- |:-- |:-- |:-- |
+|Screen one Researcher/Scientist III candidate’s resume (MF) against Job Code U01271 (Research/Scientist III) using the HR MQ Helper to determine MQ and relevant experience and generate a structured rationale for HR review.||Tool(s): U of A GenAI (Open WebUI workspace “HR MQ & Relevant Experience Helper”) using Claude Sonnet 4.6 with architecture.xlsx, dimensions.xlsx, and the University Staff Educational & Experience Equivalencies document in the folder. Data sensitivity: Medium — de‑identified resume and internal JD, with no live PII or pay data.|Normal time for this task (from memory): about 45 minutes and Actual time this session: 15 minutes to redact resume and 5 minutes for AI analysis = 20 minutes|
 
 | PROMPT SEQUENCE — add rows for each prompt used: |
 | :-- |

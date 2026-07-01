@@ -38,7 +38,15 @@ I started with AI as the broadest node and placed Machine Learning and Deep Lear
 * [Reflection on what I learned](https://github.com/ginajones123/AICampusChampions/wiki/Module-2:-Reflection-Journal)
 ****
 
+### Module 3: AI for Productivity
 
+[**Module 3 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-AI-for-Productivity)
+
+**Products:**
+
+* [Tasks: Notes and Answers](./Module-2-Activities-Template)
+* [Reflection on what I learned](https://github.com/ginajones123/AICampusChampions/wiki/Module-2:-Reflection-Journal)
+****
 ## Useful links
 
 * [Summer 2026 AI Campus Champions Participants' Page](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026)

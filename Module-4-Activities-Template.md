@@ -1,33 +1,11 @@
 ##  Module 4
-<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/AI_Productivity_Technology_Guide.png" width="400" />
+<https://github.com/ginajones123/AICampusChampions/blob/main/images/Critical_Thinking_About_AI_Bias.png" width="400" />
 
 **Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 
 ***
 
-## AI for Productivity — Practical Integration in Academic Work
-
-***## A template to be copied to your Github wiki and filled out along your activities of Module 4. 
-
-**Please feel free to customize it.**
-
-<p><img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
-
-**Image credit:** [Kelly Sikkema](https://unsplash.com/@kellysikkema). Unsplash.com.
-
-***
-
-**Copy the code below**
-
-<details>
-<summary>Open to see the code</summary>
-
-
-```
-
-
-## Critical Thinking About AI — Bias, Fairness, and Epistemic Limits
-
+## Critical Thinking About AI - Bias, Fairness, and Epistemic Limits
 
 **Learning Objectives for This Module** <br>
 1. Analyze two landmark bias cases using a structured four-section form, tracing each bias to its origin in data, design, or deployment.

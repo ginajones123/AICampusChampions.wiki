@@ -1,4 +1,13 @@
-## A template to be copied to your Github wiki and filled out along your activities of Module 4. 
+##  Module 4
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/AI_Productivity_Technology_Guide.png" width="400" />
+
+**Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
+
+***
+
+## AI for Productivity — Practical Integration in Academic Work
+
+***## A template to be copied to your Github wiki and filled out along your activities of Module 4. 
 
 **Please feel free to customize it.**
 

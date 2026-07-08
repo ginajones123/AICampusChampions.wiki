@@ -41,19 +41,39 @@ your annotations feed directly into the task templates below.
 
 **Guided reading questions — annotate answers as you go:**<br>
 * **Q1:** Buolamwini & Gebru use the Fitzpatrick skin type scale as a measurement instrument. What are its limitations for this study? How does measurement instrument choice become a source of bias in the study itself — and what does that imply for how we interpret the findings?
+**ANSWER:** 
+Buolamwini & Gebru use the Fitzpatrick skin type scale, which was originally designed to classify sun‑reactive skin response rather than facial appearance, and it is more granular for lighter skin (Types I–III) than for darker skin (Types IV–VI), making the darker “sepia spectrum” relatively coarse. In their study, they also had to estimate skin types from images instead of using a spectrophotometer, then aggregate the six categories into “lighter” and “darker” bins to absorb off‑by‑one labeling error, further reducing nuance. This measurement choice itself becomes a source of bias: it embeds a historically Eurocentric dermatology standard that represents lighter skin more precisely, collapses meaningful variation within darker tones, and interacts with camera calibration that often favors lighter skin, which together mean that even their carefully reported subgroup findings (e.g., high errors for darker‑skinned women) must be interpreted as minimum estimates of disparity rather than a complete picture, and vendors’ fairness claims need to be evaluated in light of these imperfect, instrument‑shaped boundaries.
+
+If the measurement tools we use to define “groups” (skin tone bins, demographic categories, job families) are themselves crude or misaligned with lived experience, how should I interpret even well‑designed bias audits, and what additional local data or consultation would I need before trusting a vendor’s fairness claims?
+
 * **Q2:** The study found that DARKER-SKINNED FEMALES showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern?
+
+**ANSWER:**
+
+The pattern comes from representation bias in the data plus measurement bias in the skin-type instrument, both of which hit darker‑skinned women hardest. Training data overrepresent lighter skin and men. Benchmarks like IJB‑A and Adience are dominated by lighter‑skinned subjects, with darker‑skinned women making up only a small fraction, so models see fewer examples of their faces, expressions, and gender presentations. Camera and sensor calibration favor lighter skin. Default camera settings historically expose lighter skin better than darker skin, which can lead to underexposed or low‑detail images for darker‑skinned subjects and give models poorer input for this group from the start. The Fitzpatrick scale is more precise for lighter skin than for darker skin. It offers three relatively fine‑grained categories for lighter skin (Types I–III) but only three coarse categories for darker tones (Types IV–VI), and in practice these often get collapsed into “lighter” vs “darker,” masking nuance within the “darker” group. At the intersection, darker‑skinned women are both least represented and most coarsely measured. That combination means the systems have relatively little well‑captured training data for this subgroup and a blunt measurement instrument to describe them, which together produce much higher error rates and lower confidence for darker‑skinned females than for lighter males, who sit at the “default” of both representation and measurement.
+
+
 * **Q3:** The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by
 researchers including the ACLU in 2018 and 2019 found continued disparities.)
+
+The paper identifies clear root causes and proposes remediation ideas, but later audits suggest the companies’ steps did not fully fix those underlying problems. Buolamwini & Gebru show that the main issues were representation bias (training/benchmark datasets dominated by lighter‑skinned, male faces, with darker‑skinned women severely underrepresented) and measurement/transparency bias (no disclosure of dataset composition and no subgroup performance reporting, allowing high aggregate accuracy to hide large subgroup errors). They recommend structural remediation: balanced benchmarks like the Pilot Parliaments Benchmark, subgroup accuracy reporting and explicit fairness gaps, and documentation frameworks such as model cards and datasheets to force transparency about data and use contexts. Although IBM, Microsoft, and Face++ did release technical updates and more diverse datasets after being notified, subsequent audits (including ACLU work in 2018–2019) still found disparities in real‑world applications, suggesting that while these steps improved some metrics, they did not fully address the deeper, systemic issues around data composition, documentation debt, and “value‑locked” models that the later Stochastic Parrots paper warns about.
+
+o	If a campus vendor claims “race‑neutral” or “bias‑mitigated” AI, what type of independent evaluation or third‑party audit should I require before using it in any HR or student‑facing context?
+
 * **Q4:** If a university deployed a facial recognition system for building access management, what populations would be most at risk based on the Gender Shades findings? What governance steps would be required before such a deployment?
+
+**ANSWER:** Before using any “race‑neutral” or “bias‑mitigated” AI in HR or student‑facing contexts, you should require an independent, subgroup‑level audit, not just a vendor brochure. Concretely that means, third-party testing that reports accuracy and error rates broken down by demographic and phenotypic subgroups (e.g., darker‑skinned women vs lighter‑skinned men), rather than a single aggregate score. Transparent documentation (datasets/model cards) showing who the system was trained to “see” and under what conditions, including camera/lighting assumptions. And stakeholder review with people from marginalized groups, plus clear redress mechanisms if the system misclassifies or harms someone (e.g., an immediate human override path).  Without this kind of independent, intersectional audit, "race-neutral" and "bias-mitigated" are marketing claims, not evidence.
+
+If my university ever proposed facial recognition for building access, what governance steps (impact assessment, equity review, opt‑out alternatives, independent bias testing on our own population, policy for appeal and override) would be non‑negotiable before I could recommend or accept such a system?
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words |
 | :-- |  :-- |
-| **Intersectional bias** |  |
-| **Fitzpatrick skin type scale** |   |
-| **Representation bias** |  |
-| **Benchmark dataset bias** |  |
-| **Accuracy disparaty** | |
+| **Intersectional bias** | Bias that appears at the intersection of attributes (e.g., gender × skin tone) rather than along a single axis, leading to especially poor performance for groups like darker‑skinned women even when single‑axis metrics look acceptable. |
+| **Fitzpatrick skin type scale** | A six‑category scale (I–VI) originally created to classify skin by tanning/burning response; later repurposed as a coarse skin‑tone measure but criticized for poorly capturing the diversity of darker skin tones.  |
+| **Representation bias** |Systematic skew in who or what appears in the training data or benchmarks (e.g., mostly lighter‑skinned men), causing models to perform better on those over‑represented groups.|
+| **Benchmark dataset bias** | Bias that arises because the standard datasets used to measure progress (like IJB‑A, Adience) are themselves unbalanced, so models can look “state‑of‑the‑art” while still failing badly on under‑represented groups. |
+| **Accuracy disparaty** |A systematic gap in error rates or accuracy between demographic groups, such as a ~34‑point difference between lighter‑skinned men and darker‑skinned women.|
 
      
 ### Reading 2: [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/pdf/10.1145/3442188.3445922) (Bender et al., 2021)

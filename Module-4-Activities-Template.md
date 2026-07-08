@@ -238,35 +238,19 @@ extreme' — name a specific counter-argument.
 
 | ANNOTATION 1 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
+|In Section 1 and 5, Bender et al. argue that it is not okay to use big language models that are trained on data we can’t see or don’t have documented, because then we don’t know what went in, whose voices are included or missing, or what harms the model might repeat |(A) Documentation argument: This makes sense to me because you can’t hold a system accountable if you don’t know what data it was trained on. If the training data isn’t documented, nobody can really check for bias, consent, or policy problems, and tools like model cards and datasheets only work if the inputs are actually recorded.|
 
 | ANNOTATION 2 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-
+| In Section 5, the paper argues that large language models pick up and magnify the social biases in their training data, so harmful stereotypes and uneven representation can show up at scale whenever people use these models. |(C) Bias encoding argument: This seems reasonable because other studies already showed that models trained on big text datasets reproduce human‑like bias (for example, linking certain jobs or names to certain groups), and audits like Gender Shades and Obermeyer show biased data leading to unequal performance and harm. It helps me see bias as baked into the training process, not something you can just “toggle off” later.  |
 
 | ANNOTATION 3 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-
-
+| In Sections 5–6, Bender et al. say the compute, energy, and hardware costs for huge language models are not evenly shared, and that chasing “bigger models” without asking who pays and who benefits raises questions about fairness and power.| (B) Environmental argument, with (E) labor/power elements: I like this claim because it reminds me that AI isn’t just text on a screen; it depends on real resources and real workers. It pushes the conversation beyond accuracy and cool features to ask which communities see the environmental impact, who funds the infrastructure, and whose research priorities end up driving these big systems.|
 
 | ANNOTATION 4 — CHALLENGE Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically challenging (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-
+| In Sections 6.7–6.8, Bender et al. call large language models “stochastic parrots” and say they only shuffle around word patterns without real access to meaning, so they don’t truly understand or reason—they just predict likely next words. |(D) Understanding/comprehension argument: Wei et al. (2022) show that when you use chain‑of‑thought prompting, big models can solve multi‑step problems they used to fail, and can handle longer reasoning chains than the examples they were shown, which looks like more than simple pattern‑copying. I agree these models don’t “understand” the world like humans do, but the evidence that they can carry out and generalize multi‑step reasoning makes me think “stochastic parrot” is too flat; it’s more accurate to say they do a kind of non‑human, statistical reasoning that we need to study carefully rather than assume it’s empty of meaning.|
 
 ### Task 4: Fairness Framework Application — Analyzing a Prior AI Output [30 min]
 

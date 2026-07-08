@@ -144,61 +144,53 @@ Wei et al.’s results both push against and fit within the “stochastic parrot
 **Case Analysis Forms — complete for BOTH cases:** <br>
 | CASE 1: Gender Shades (Buolamwini & Gebru, 2018) Section 1 — Bias identified and how <br> measured (include specific magnitude): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Bias:** Large intersectional accuracy gaps in commercial gender classification systems, especially for darker‑skinned women.|
+| **Measurement:** Authors built a balanced benchmark (PPB) with faces labeled by gender and Fitzpatrick skin tone, then tested three commercial face APIs. They report error rates broken down by skin tone (light vs. dark) and gender (male vs. female). |
+| **Magnitude:** The worst‑performing system showed an accuracy gap of 34.7 percentage points between the best‑performing group (light‑skinned men) and the worst‑performing group (dark‑skinned women; error rates ~0.8% vs ~34.4%).|
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Harmed groups:** Darker‑skinned women (and more broadly darker‑skinned people and women of color) are most harmed.|
+| **Mechanism:** These systems are used in governmental and commercial contexts (e.g., ID verification, law enforcement, access control, consumer products). When APIs misclassify darker‑skinned women at far higher rates, they can be disproportionately denied services, mis‑identified in surveillance, or subject to greater scrutiny and error, amplifying existing marginalization.|
 
 | Section 3 — Root cause classification (check applicable + one sentence evidence per <br> category): &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+|**Representation bias:** Training data for these commercial systems were heavily skewed toward lighter‑skinned faces and men; the PPB dataset reveals that the original training distributions under‑represent dark‑skinned women, driving differential performance.|
+|**Measurement bias:** The use of the Fitzpatrick skin tone scale and binary gender labels reflects medical and social categories that themselves have limitations, especially for darker skin tones and nonbinary identities; these imperfect measurement choices affect how “ground truth” is defined and evaluated.|
+|** Historical bias / structural bias:** The reliance on “in‑the‑wild” images scraped from the web reproduces existing visibility and power imbalances (public figures, Western contexts), baking historical inequities into the model’s notion of “normal faces.|
+|**Evaluation bias:** Prior benchmark datasets used to validate these systems were not balanced across skin tone and gender, masking intersectional performance gaps that only become visible with PPB.|
 
 | Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;    |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Proposed/implemented remediation:** Buolamwini & Gebru call for more representative training data (especially dark‑skinned women), better benchmarks like PPB, and governance requiring vendors to report intersectional performance metrics and subject systems to independent audits before deployment. Some vendors later announced dataset and model updates to reduce error gaps.|
+| **Sufficiency evaluation:** These are partly structural remedies (changing data collection, evaluation, and governance) rather than just patching a single model, which is a strength. However, they are not sufficient on their own: improving accuracy does not fully address downstream fairness definitions (e.g., surveillance and policing), nor does it solve broader questions about whether facial analysis should be deployed at all in high‑stakes institutional contexts.|
 
 | CASE 2: [Your chosen case — Obermeyer et al. 2019 OR ProPublica COMPAS] Section 1 — &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   <br> Bias identified and how measured: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Bias:** At the same algorithmic “risk score,” Black patients are significantly sicker than White patients, meaning the algorithm systematically under‑identifies Black patients for high‑risk care management.|
+|**Measurement: **Authors compare algorithmic risk scores (R) to health outcomes (H) across races — number of chronic conditions and severity biomarkers (HbA1c, blood pressure, creatinine, hematocrit, LDL). They show that conditional on risk score, Black patients have more active chronic illnesses and worse biomarker profiles than White patients.|
+| **Magnitude: **At the 97th percentile risk threshold (auto‑enrollment), Black patients have 26.3% more chronic illnesses (4.8 vs 3.8 conditions). If bias were removed, the fraction of Black patients automatically receiving extra care would rise from 17.7% to 46.5%.|
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Harmed groups:** Black patients in risk‑based contracts whose complex health needs are under‑recognized by the algorithm.|
+| **Mechanism:** Large health systems and payers use the commercial algorithm to select patients for high‑risk care management programs (extra nurse support, care coordination). Because the model underestimates Black patients’ health needs at a given cost‑based risk score, fewer Black patients are enrolled in these programs than equally sick White patients, limiting access to beneficial interventions and reinforcing health disparities.|
 
 | Section 3 — Root cause classification: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+|**Label (problem‑formulation) bias:** The central root cause is label choice — the algorithm is trained to predict future healthcare costs rather than health needs or number of chronic conditions. Because Black patients generate lower costs conditional on illness (due to unequal access and structural inequality), cost is a biased proxy for health. |
+|**Historical / structural bias: **Historic and ongoing differences in access, trust, and treatment for Black patients mean they receive less care and different kinds of care, so claims‑based cost data reflect structural racism in health systems, not just illness severity.|
+| **Measurement bias:** Using cost as the “ground truth” treats spending as a clean measure of need, ignoring distortions introduced by insurance design, physician behavior, geography, and socioeconomic status.|
+|**Feature bias (indirect): **Claims‑based features (procedures, visits, utilization patterns) indirectly encode race and socioeconomic status even when race is excluded, because they reflect patterns of who gets what kind of care.|
 
 | Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|**Proposed/implemented remediation:** After the team shared findings with the vendor, the manufacturer replicated the analysis on a 3.7‑million‑patient national dataset (confirming large racial bias) and began changing the label: using an index combining health prediction (chronic conditions) with cost, instead of cost alone. This reduced excess chronic conditions among Black patients at a given risk score from 48,772 to 7758 — an 84% reduction in bias. They initiated an ongoing collaboration to develop better health‑based labels for future versions.|
+|Sufficiency evaluation: This is more than a patch; it is a structural remediation of problem formulation (changing what the model is trained to predict). It substantially reduces algorithmic bias, but it does not fully eliminate racial disparities because health data themselves are shaped by structural inequality. Additional governance is needed: routine bias audits, transparency about label choice, and scrutiny of how these algorithms are used in targeting care.|
 
 | 100-word comparative synthesis — shared root causes and differing harm mechanisms: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| Across Gender Shades and Obermeyer, a shared root cause is representation and label bias rooted in structural inequality: unrepresentative training faces and a cost‑based label that encodes unequal access both cause models to perform worse for already marginalized groups. In Gender Shades, harm travels through commercial and governmental facial analysis APIs that misclassify darker‑skinned women, especially in identification and access contexts; in Obermeyer, harm flows through health systems that under‑enroll Black patients into high‑risk care programs because cost is treated as health. COMPAS adds outcome‑measurement bias in criminal justice, where “recidivism” is shaped by policing, not just behavior.|
 
 
 ### Task 2: Personal Bias Audit — 10-Prompt Protocol [60 min]

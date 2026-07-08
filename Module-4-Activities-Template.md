@@ -112,18 +112,16 @@ The institutional context makes the paper’s arguments feel more credible and u
 
 * **Q4:** Wei et al. (2022) — which you read in Module 2 — argue that emergent reasoning capabilities in LLMs suggest something beyond pure pattern-matching. Does this finding challenge, complement, or leave unaddressed the Bender et al. 'stochastic parrot' claim? Explain your reasoning.
 
-ANSWER:  
-
-
-
+**ANSWER:  **
+Wei et al.’s results both push against and fit within the “stochastic parrot” framing, while leaving the core “understanding” question open. On the challenging side, their chain‑of‑thought experiments show that large LLMs can solve multi‑step problems they previously failed, and even generalize to longer, more complex sequences, which looks like more than shallow pattern‑matching. At the same time, Wei et al. explicitly describe CoT as mimicking human reasoning, not proving that the model truly reasons or understands; the system is still trained only on text and can produce fluent but logically flawed chains that happen to land on the right answer. In that sense, their work complements Bender et al. by giving a more “interpretable window” into how the parrot stitches patterns together, without actually resolving whether those emergent abilities cross the line from manipulating linguistic form into genuine, grounded meaning.
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition in your own words) |
 | :-- | :-- |
-| **Stochastic parrot** | |
-| **Bias encoding in training data** | |
-| **Misdirected research efforts** | |
-| **Coherence without comprehension** | |
+| **Stochastic parrot** |A metaphor for LLMs as systems that recombine text based on learned probabilities, producing fluent language without genuine understanding of meaning.|
+| **Bias encoding in training data** |The process by which existing social biases in the text used to train LLMs are absorbed into the model and show up in its outputs, often amplified.|
+| **Misdirected research efforts** |The concern that chasing ever‑larger models and benchmarks diverts resources from other valuable directions—like better data practices, interpretability, or applications that directly serve marginalized communities. |
+| **Coherence without comprehension** |The ability of LLMs to produce text that is grammatically and stylistically smooth (“coherent”) even when they don’t understand the content and may be incorrect, biased, or nonsensical. |
 
 ***
 

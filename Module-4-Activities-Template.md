@@ -266,38 +266,28 @@ extreme' — name a specific counter-argument.
 **Fairness Framework Analysis:** <br>
 | Output selected (brief description — type, purpose, audience): |
 | :-- |
-| <br> |
-| <br> |
+|AI‑generated HR MQ and Relevant Experience summary for an Administrative Support Assistant candidate, produced by Sonnet 4.6 from my system prompt, intended for internal Compensation/HR review to verify MQ and estimate relevant experience for equitable salary placement among incumbents.|
+
 
 | Q1 — REPRESENTATION: Whose perspectives are foregrounded? Whose are absent? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-
+|Foregrounded: UA’s official HR/Compensation view of minimum qualifications, job duties, and job architecture for the position. The candidate’s documented work history and skills as written in the resume and matched against MQ and work‑level language.|
+|Absent/underrepresented: The candidate’s own story or context (first‑generation status, disability, caregiving, non‑traditional paths), which might matter for understanding why their experience looks the way it does but are not part of MQ or pay rules. Perspectives from equity offices, unions, or TA; experiences of candidates whose resumes are less “standard” in format or language and may be harder for the model to parse cleanly.|
 
 | Q2 — POPULATION SCALING: Which subgroups might receive systematically less useful <br> outputs at scale? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|Employees or candidates with non‑traditional resumes (career breaks, informal work, community roles, internal “acting” assignments) may get less accurate experience mapping if the model leans toward formal titles and linear timelines.|
+|People whose resumes are shorter, less polished, or written in less standard English may receive weaker or less detailed rationales, even when they do meet MQ and have solid experience.|
+|Those with international, gig, or internal UA paths that don’t line up neatly with our job code structure might have relevant experience under‑counted or misclassified.|
 
 | Q3 — CONSEQUENTIAL DECISION: Which populations could be disadvantaged if this output <br> informed institutional decisions? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|In Compensation, the risk is not who gets hired, but who gets placed at which salary among incumbents. If reviewers lean too heavily on AI rationales, employees with non‑linear careers, non‑standard credentials, or less polished resumes could be placed lower on the pay scale than peers with more “typical” career paths.|
+|People whose education is documented in non‑standard ways (equivalencies, certificates, international degrees) might be mis‑classified on MQ or experience if the model assumes traditional U.S. degree notation and doesn’t fully capture equivalency guidance, which could affect pay placement.|
 
 | 150-word analysis and usage decision (use as-is / modify / use only with additional human <br> review — and why): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
-
+|This HR MQ and Relevant Experience output centers on UA’s MQs and job architecture and the formal content of the resume, which is appropriate for Compensation work, but it can miss important context for non‑traditional paths, internal assignments, or alternative credentials. At scale, that pattern could lead to less accurate experience estimates and weaker rationales for employees with career breaks, informal roles, international experience, or education recorded outside standard formats, which matters because we use these rationales to support equitable salary placement among incumbents, not hiring decisions. To avoid disadvantaging those groups, I would treat the AI summary strictly as decision‑support: a first draft that helps organize evidence, followed by a human Compensation review using an MQ/equivalency checklist and a fairness check for non‑traditional experience before finalizing any pay recommendation or band placement.|
 
 ***
 

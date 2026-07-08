@@ -95,10 +95,27 @@ If my university ever proposed facial recognition for building access, what gove
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1**: What is the 'stochastic parrot' metaphor and what precise claim does it make about the relationship between LLM-generated text and meaning or understanding? Do you find this framing accurate, overstated, or understated?
+
+**ANSWER:**
+The “stochastic parrot” metaphor describes LLMs as systems that fluently recombine word patterns from massive training data without genuine understanding of what those words mean. Bender, Gebru, and colleagues argue that LLMs are trained only on form (predicting the next token), not on grounded meaning, so any apparent understanding is in the eye of the human reader rather than in the model itself: it has no intentions, no world-model, and no grasp of semantics beyond statistical association. They claim that good benchmark performance often reflects exploitation of superficial cues rather than deep comprehension, and that treating these models as “understanding” agents invites hype, automation bias, and unexamined repetition of training-data biases. In the context of HR and university work, this framing is a useful corrective: it reminds me to treat LLMs as powerful text tools, not as colleagues who “understand” policy, fairness, or people.
+
 * **Q2:** Section 6.2 argues that LLM training on internet text encodes and amplifies existing social biases because internet text over-represents certain demographics and viewpoints. How does this argument connect to the Gender Shades findings from Reading 1?
+
+**ANSWER:**
+Section 6.2’s argument and Gender Shades tell the same story: when AI is trained on skewed data, it doesn’t just mirror social bias, it amplifies it into measurable harm. Stochastic Parrots shows that internet text over‑represents certain groups and viewpoints (for example, younger men in wealthy countries), so LLMs learn a “hegemonic default” rather than a balanced picture of the world. Gender Shades finds the same pattern in computer vision benchmarks: facial datasets are dominated by lighter‑skinned, male faces, and systems therefore work best for lighter males while failing badly on darker‑skinned women. In both cases, aggregate accuracy numbers hide these failures until someone audits performance by subgroup, and both papers argue that responsible AI requires transparency about who is represented in the data and accountability at the subgroup level, not just bigger models trained on more of the same biased sources.
+
 * **Q3:** The paper was published at FAccT 2021 and generated significant controversy, partly because it led to a researcher's departure from Google. Does the paper's institutional context (two of its four authors were at Google; one was asked to retract or
 remove her name) affect how you read its arguments? Why or why not?
+
+**ANSWER:**
+The institutional context makes the paper’s arguments feel more credible and urgent, not less. Knowing that two authors were at Google, that one was asked to remove her name, and that the controversy contributed to a researcher’s departure turns the paper into a real‑world example of the “systems of power” it critiques: it shows that calls for transparency, documentation, and limits on scale are not just abstract ideals, but can conflict directly with corporate incentives around bigger models and hype. That doesn’t change the technical logic about form vs. meaning, or biased training data, but it does reinforce the ethical claims: if a major AI lab feels threatened enough to suppress or reshape this critique, it suggests the risks and accountability gaps the authors describe are serious and institutionally uncomfortable, which makes me read their warnings about documentation debt, subgroup harms, and hype with more weight rather than less.
+
 * **Q4:** Wei et al. (2022) — which you read in Module 2 — argue that emergent reasoning capabilities in LLMs suggest something beyond pure pattern-matching. Does this finding challenge, complement, or leave unaddressed the Bender et al. 'stochastic parrot' claim? Explain your reasoning.
+
+ANSWER:  
+
+
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition in your own words) |

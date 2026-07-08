@@ -144,7 +144,7 @@ Wei et al.’s results both push against and fit within the “stochastic parrot
 **Case Analysis Forms — complete for BOTH cases:** <br>
 | CASE 1: Gender Shades (Buolamwini & Gebru, 2018) Section 1 — Bias identified and how <br> measured (include specific magnitude): |
 | :-- |
-| **Bias:** Large intersectional accuracy gaps in commercial gender classification systems, especially for darker‑skinned women.|
+| Bias: Large intersectional accuracy gaps in commercial gender classification systems, especially for darker‑skinned women.|
 | **Measurement:** Authors built a balanced benchmark (PPB) with faces labeled by gender and Fitzpatrick skin tone, then tested three commercial face APIs. They report error rates broken down by skin tone (light vs. dark) and gender (male vs. female). |
 | **Magnitude:** The worst‑performing system showed an accuracy gap of 34.7 percentage points between the best‑performing group (light‑skinned men) and the worst‑performing group (dark‑skinned women; error rates ~0.8% vs ~34.4%).|
 

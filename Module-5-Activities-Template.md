@@ -1,5 +1,5 @@
 ##  Module 5
-<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/Critical_Thinking_About_AI_Bias.png" width="400" />
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/AI_Governance_Student_Revision_Notes.png" width="400" />
 
 **Image credit:** [Carlos Lizárraga-Celaya](https://github.com/clizarraga-UAD7). 
 

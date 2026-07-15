@@ -49,7 +49,7 @@ your annotations feed directly into the task templates below.
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
 
-ANSWER:  
+### ANSWER:  
 **GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.<br><br>
 **MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).<br><br>
 **MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.<br><br>
@@ -61,7 +61,7 @@ If an organization only implements GOVERN:
 
 * **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
 
-ANSWER:
+### ANSWER:
 NIST’s seven properties: valid/reliable, safe, secure/resilient, accountable/transparent, explainable/interpretable, privacy-enhanced, fair with harmful bias managed.
 
 For student-facing services, the three I’d highlight:
@@ -78,7 +78,7 @@ For student-facing services, the three I’d highlight:
 
 * Privacy‑enhanced design (data minimization, clear data types, secure GenAI environments) is crucial so students are not forced to trade away privacy for access to support.
 
-** Accountable and transparent**
+**Accountable and transparent**
 
 * Students and instructors need to know when AI is in the loop, what it does, and who is responsible when it goes wrong; otherwise trust collapses or blame shifts to “the system.
 * Transparency and human accountability align with UA’s emphasis on clear syllabus language, disclosure of AI use, and treating AI as a tool under human oversight, not an autonomous decision-maker.Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
@@ -86,39 +86,40 @@ For student-facing services, the three I’d highlight:
 Valid/reliable and safe also matter, but the three above appear to be where student-facing harm would show up fastest.
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
-Ways NIST AI RMF could become effectively required for research universities:
 
-Accreditation and program review
+### Ways NIST AI RMF could become effectively required for research universities:
+
+**Accreditation and program review**
 * Regional accreditors or specialized bodies (e.g., engineering, business, health) could start asking for **documented AI risk-management practices** consistent with NIST (governance structures, inventories of AI uses, TEVV evidence).
 * Universities that can’t demonstrate this may face conditions on accreditation or reputational pressure to catch up.
 
-Federal grants and contracts
+**Federal grants and contracts**
 * Agencies (NSF, NIH, DOE, etc.) can add requirements that proposals involving AI include **risk and trustworthiness plans aligned with NIST**, or require RMF-style controls in institutional assurances.
 * Once major grant programs expect NIST‑style documentation, research universities adopt the framework to remain competitive, even without a statute.
 
-Litigation and insurance
+**Litigation and insurance**
 * As AI incidents accumulate (bias, privacy breaches, safety failures), courts and insurers will look to NIST RMF as a **reasonable‑care benchmark**.
 * Universities that can’t show they governed, mapped, measured, and managed risks may face higher liability, settlements, or premiums, creating strong financial incentives to adopt NIST in practice.
 
-Peer and rankings pressure
+**Peer and rankings pressure**
 * Leading institutions adopting NIST‑aligned governance and publishing model cards/tool inventories can set a **norm**; rankings or public scorecards on AI governance could then reward compliance.
 
 
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 
-ANSWER:  
-NIST’s AI risk framing:
+### ANSWER:  
+**NIST’s AI risk framing:**
 * Includes **technical, social, and systemic harms** across the AI lifecycle: training data, deployment context, human–AI interaction, affected communities, and long‑term impacts.
 * Explicitly treats AI as **socio‑technical**, with risks like bias, privacy violations, safety/security, environmental impact, and power imbalances.
 
-UA's information:
+**UA's information:**
 * Addressed risk categories (at least):
 * Academic integrity (misrepresentation of authorship, cheating, plagiarism).
 * Data classification and privacy (which tools can be used with public/internal/restricted data; FERPA considerations).
 * Research integrity and disclosure (appropriate use of GenAI in research, citation, avoiding misconduct).
 * Pedagogical and ethical concerns in teaching (clear syllabus policies, expectations, responsible use in assignments).
 
-What’s largely missing or less visible compared to NIST:
+**What’s largely missing or less visible compared to NIST:**
 * A campus‑wide **MAP function**: a clear inventory of where AI is actually embedded in student systems, HR, finance, or operations; current communications focus more on classroom use and individual tool guidance than on mapping institutional deployments.
 * Systematic **MEASURE and MANAGE**: public evidence of TEVV‑style testing, subgroup performance audits, bias assessments, or documented risk responses for institutionally provided AI tools (e.g., U of A GenAI, Copilot, Gemini in student workflows) is limited in the outward‑facing materials.
 * Broader socio‑technical risks: long‑term equity, labor impacts, environmental/resource costs, and systemic governance issues appear less in the student‑facing guidance than in NIST’s taxonomy; UA communications emphasize integrity and privacy more than, say, environmental, economic, or democratic harms.
@@ -157,19 +158,35 @@ institution's current AI guidance?
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The UNESCO Recommendation is legally non-binding but was adopted unanimously by 193 member states. What does this status imply for its authority relative to the EU AI Act (legally binding) and the NIST AI RMF (voluntary U.S. framework)?
+
+### ANSWER:
+The UNESCO Recommendation has moral and political authority but not legal force, meaning countries agree in principle but are not legally compelled to follow it. The EU AI Act, by contrast, is binding law in EU member states, with enforceable obligations and penalties for non-compliance. NIST’s AI RMF sits in between: it is voluntary, but designed to become a de facto standard for “good practice” in the U.S., shaping procurement, litigation expectations, and risk management norms. In practice, UNESCO can guide values and human-rights baselines globally, the EU AI Act can mandate concrete controls regionally, and NIST can structure how U.S. institutions implement risk processes without direct legal compulsion.
+
 * **Q2:** UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?
+
+### ANSWER:
+By grounding AI ethics in human rights law, UNESCO shifts the main question from “is the system technically safe and accurate?” to “does this system respect and protect students’ fundamental rights?” across its lifecycle. For student advising, a university must ask whether AI use might undermine rights to non-discrimination, privacy, education, autonomy, and participation—such as profiling students unfairly, exposing sensitive data, or nudging choices in ways that restrict opportunities. This framing requires impact assessments that explicitly consider vulnerable and marginalized students, ensure access to human remedy, and prevent AI from becoming a gatekeeper that quietly limits students’ rights or reproduces structural inequalitieS.
+
 * **Q3:** Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?
+
+### ANSWER:
+UNESCO’s core values include human dignity, human rights and fundamental freedoms, environmental sustainability, diversity and inclusion, social and economic justice, and solidarity. NIST’s trustworthiness properties focus more on system qualities: validity and reliability, safety, security and resilience, accountability and transparency, explainability, privacy enhancement, and fairness with harmful bias managed. UNESCO explicitly addresses broader social goals—like cultural diversity, gender equality, ecological impacts, and equitable benefit distribution—that NIST mostly treats indirectly as risk dimensions rather than named values. NIST, on the other hand, foregrounds technical and operational aspects such as robustness, security, measurement, and TEVV processes, which UNESCO generally implies under ethical governance and impact assessment but does not break down into detailed technical properties.
+
 * **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
+
+### ANSWER:
+Meaningful human oversight in a university context means humans are genuinely able to understand, question, and override AI, not just click “approve” on AI outputs. It requires mechanisms like clear disclosure that AI is involved, trained staff who review AI recommendations against student context, documented authority to change or reject AI decisions, and routes for students to contest or appeal AI-influenced outcomes. Oversight becomes more than a formality when advisors have time, training, and data access to verify outputs; when there are logs and audits of how AI advice shapes decisions; and when students can get human-only judgments if they prefer—especially in high-stakes areas like progression, financial aid, or discipline.
+
 
 **Key terms — write your own definition after reading:** <br>
 
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Multi-stakeholder governance** | |
-| **Human rights-based AI governance** | |
-| **Right to privacy (UNESCO framing)**| |
-| **Meaningful human oversight** | |
-| **Equity in AI benefit distribution** |  |
+| **Multi-stakeholder governance** |Multi-stakeholder governance means decisions about AI are made with input from many affected groups, not just technical experts or administrators. It brings together students, faculty, staff, communities, industry, and regulators to share responsibility and voice in how AI is designed, deployed, and monitored. |
+| **Human rights-based AI governance** |Human rights-based AI governance means running AI systems in ways that protect and promote people’s fundamental rights, such as equality, privacy, freedom of expression, and access to education. It treats rights as hard limits and guiding principles for every stage of the AI lifecycle, from data collection to deployment and oversight. |
+| **Right to privacy (UNESCO framing)**|In UNESCO’s framing, the right to privacy means people have control over their personal data and are protected from unwanted surveillance, profiling, or disclosure by AI systems. It requires clear limits on data use, strong safeguards against misuse, and respect for confidentiality, especially for vulnerable groups. |
+| **Meaningful human oversight** |Meaningful human oversight means that people supervising AI systems can understand what the system is doing, spot problems, and change or stop its decisions when needed. It implies training, authority, and tools for humans to intervene, instead of simply rubber‑stamping whatever the AI suggests. |
+| **Equity in AI benefit distribution** | Equity in AI benefit distribution means the advantages of AI—like improved services or access to information—are shared fairly across different groups, not concentrated among already privileged people. It also means monitoring and correcting situations where AI tools give better outcomes to some communities and worse or no outcomes to others. |
 
 
 ***

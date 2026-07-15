@@ -78,15 +78,51 @@ For student-facing services, the three I’d highlight:
 
 * * Privacy‑enhanced design (data minimization, clear data types, secure GenAI environments) is crucial so students are not forced to trade away privacy for access to support.
 
-*** Accountable and transparent**
+* ** Accountable and transparent**
 
 * * Students and instructors need to know when AI is in the loop, what it does, and who is responsible when it goes wrong; otherwise trust collapses or blame shifts to “the system.
 * * Transparency and human accountability align with UA’s emphasis on clear syllabus language, disclosure of AI use, and treating AI as a tool under human oversight, not an autonomous decision-maker.Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
 
-Valid/reliable and safe also matter, but the three above are where student-facing harm tends to show up fastest.
+Valid/reliable and safe also matter, but the three above appear to be where student-facing harm would show up fastest.
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
+Ways NIST AI RMF could become effectively required for research universities:
+
+* Accreditation and program review
+* * Regional accreditors or specialized bodies (e.g., engineering, business, health) could start asking for **documented AI risk-management practices** consistent with NIST (governance structures, inventories of AI uses, TEVV evidence).
+* * Universities that can’t demonstrate this may face conditions on accreditation or reputational pressure to catch up.
+
+* Federal grants and contracts
+* * Agencies (NSF, NIH, DOE, etc.) can add requirements that proposals involving AI include **risk and trustworthiness plans aligned with NIST**, or require RMF-style controls in institutional assurances.
+* * Once major grant programs expect NIST‑style documentation, research universities adopt the framework to remain competitive, even without a statute.
+
+* Litigation and insurance
+* * As AI incidents accumulate (bias, privacy breaches, safety failures), courts and insurers will look to NIST RMF as a **reasonable‑care benchmark**.
+* * Universities that can’t show they governed, mapped, measured, and managed risks may face higher liability, settlements, or premiums, creating strong financial incentives to adopt NIST in practice.
+
+* Peer and rankings pressure
+* * Leading institutions adopting NIST‑aligned governance and publishing model cards/tool inventories can set a **norm**; rankings or public scorecards on AI governance could then reward compliance.
+
+
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
+
+ANSWER:  
+NIST’s AI risk framing:
+* Includes **technical, social, and systemic harms** across the AI lifecycle: training data, deployment context, human–AI interaction, affected communities, and long‑term impacts.
+* Explicitly treats AI as **socio‑technical**, with risks like bias, privacy violations, safety/security, environmental impact, and power imbalances.
+UA's information:
+* Addressed risk categories (at least):
+* Academic integrity (misrepresentation of authorship, cheating, plagiarism).
+* Data classification and privacy (which tools can be used with public/internal/restricted data; FERPA considerations).
+* Research integrity and disclosure (appropriate use of GenAI in research, citation, avoiding misconduct).
+* Pedagogical and ethical concerns in teaching (clear syllabus policies, expectations, responsible use in assignments).
+
+What’s largely missing or less visible compared to NIST:
+* A campus‑wide **MAP function**: a clear inventory of where AI is actually embedded in student systems, HR, finance, or operations; current communications focus more on classroom use and individual tool guidance than on mapping institutional deployments.
+* Systematic **MEASURE and MANAGE**: public evidence of TEVV‑style testing, subgroup performance audits, bias assessments, or documented risk responses for institutionally provided AI tools (e.g., U of A GenAI, Copilot, Gemini in student workflows) is limited in the outward‑facing materials.
+* Broader socio‑technical risks: long‑term equity, labor impacts, environmental/resource costs, and systemic governance issues appear less in the student‑facing guidance than in NIST’s taxonomy; UA communications emphasize integrity and privacy more than, say, environmental, economic, or democratic harms.
+
+UA is strong on GOVERN for academic integrity and data use, emerging on MANAGE for classroom practices, but has not yet made its MAP and MEASURE work visible in public communications.
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |

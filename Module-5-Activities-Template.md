@@ -450,7 +450,7 @@ with your supervisor or committee.</td>
 | * Write for your actual audience. A guideline for a research lab using sensitive data has very different requirements from one for a writing-intensive course or a student services office. Resist the temptation to write a general-purpose document — specificity is what makes a guideline actionable. |
 
 **Best practice: ** Share your draft guideline with one trusted colleague outside the workshop before finalizing. Their first question ('What does this mean for [specific scenario]?') will reveal where your language is insufficiently clear.
-<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/Screenshot 2026-07-15 124826.png, width="600" />
+<img src="https://github.com/ginajones123/AICampusChampions/blob/main/images/Screenshot 2026-07-15 124826.png width="600" />
 
 ***
 

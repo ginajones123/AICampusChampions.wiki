@@ -50,10 +50,10 @@ your annotations feed directly into the task templates below.
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
 
 ANSWER:  
-**GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.<br>
-**MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).<br>
-**MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.<br>
-**MANAGE:** Decides and executes **risk responses** (mitigate, recalibrate, restrict, or retire systems), plus incident handling, escalation, and continuous improvement.<br>
+**GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.<br><br>
+**MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).<br><br>
+**MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.<br><br>
+**MANAGE:** Decides and executes **risk responses** (mitigate, recalibrate, restrict, or retire systems), plus incident handling, escalation, and continuous improvement.<br><br>
 
 If an organization only implements GOVERN:
 * Policies exist on paper, but nobody has a **current inventory of AI uses (MAP)** or systematic evidence about system behavior (MEASURE).
@@ -66,42 +66,42 @@ NIST’s seven properties: valid/reliable, safe, secure/resilient, accountable/t
 
 For student-facing services, the three I’d highlight:
 
-* **Fair with harmful bias managed**
+**Fair with harmful bias managed**
 
-* * Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
+* Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
 
-* * Managing harmful bias is central to avoiding disparate impact on first‑gen students, minoritized groups, disabled students, etc., especially in systems that influence opportunities or interventions.
+* Managing harmful bias is central to avoiding disparate impact on first‑gen students, minoritized groups, disabled students, etc., especially in systems that influence opportunities or interventions.
 
-* **Privacy‑enhanced**
+**Privacy‑enhanced**
 
-* * These tools inevitably touch education records, grades, advising notes, and possibly disability or financial information, which raises FERPA, confidentiality, and dignity concerns.
+* These tools inevitably touch education records, grades, advising notes, and possibly disability or financial information, which raises FERPA, confidentiality, and dignity concerns.
 
-* * Privacy‑enhanced design (data minimization, clear data types, secure GenAI environments) is crucial so students are not forced to trade away privacy for access to support.
+* Privacy‑enhanced design (data minimization, clear data types, secure GenAI environments) is crucial so students are not forced to trade away privacy for access to support.
 
-* ** Accountable and transparent**
+** Accountable and transparent**
 
-* * Students and instructors need to know when AI is in the loop, what it does, and who is responsible when it goes wrong; otherwise trust collapses or blame shifts to “the system.
-* * Transparency and human accountability align with UA’s emphasis on clear syllabus language, disclosure of AI use, and treating AI as a tool under human oversight, not an autonomous decision-maker.Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
+* Students and instructors need to know when AI is in the loop, what it does, and who is responsible when it goes wrong; otherwise trust collapses or blame shifts to “the system.
+* Transparency and human accountability align with UA’s emphasis on clear syllabus language, disclosure of AI use, and treating AI as a tool under human oversight, not an autonomous decision-maker.Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
 
 Valid/reliable and safe also matter, but the three above appear to be where student-facing harm would show up fastest.
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 Ways NIST AI RMF could become effectively required for research universities:
 
-* Accreditation and program review
-* * Regional accreditors or specialized bodies (e.g., engineering, business, health) could start asking for **documented AI risk-management practices** consistent with NIST (governance structures, inventories of AI uses, TEVV evidence).
-* * Universities that can’t demonstrate this may face conditions on accreditation or reputational pressure to catch up.
+Accreditation and program review
+* Regional accreditors or specialized bodies (e.g., engineering, business, health) could start asking for **documented AI risk-management practices** consistent with NIST (governance structures, inventories of AI uses, TEVV evidence).
+* Universities that can’t demonstrate this may face conditions on accreditation or reputational pressure to catch up.
 
-* Federal grants and contracts
-* * Agencies (NSF, NIH, DOE, etc.) can add requirements that proposals involving AI include **risk and trustworthiness plans aligned with NIST**, or require RMF-style controls in institutional assurances.
-* * Once major grant programs expect NIST‑style documentation, research universities adopt the framework to remain competitive, even without a statute.
+Federal grants and contracts
+* Agencies (NSF, NIH, DOE, etc.) can add requirements that proposals involving AI include **risk and trustworthiness plans aligned with NIST**, or require RMF-style controls in institutional assurances.
+* Once major grant programs expect NIST‑style documentation, research universities adopt the framework to remain competitive, even without a statute.
 
-* Litigation and insurance
-* * As AI incidents accumulate (bias, privacy breaches, safety failures), courts and insurers will look to NIST RMF as a **reasonable‑care benchmark**.
-* * Universities that can’t show they governed, mapped, measured, and managed risks may face higher liability, settlements, or premiums, creating strong financial incentives to adopt NIST in practice.
+Litigation and insurance
+* As AI incidents accumulate (bias, privacy breaches, safety failures), courts and insurers will look to NIST RMF as a **reasonable‑care benchmark**.
+* Universities that can’t show they governed, mapped, measured, and managed risks may face higher liability, settlements, or premiums, creating strong financial incentives to adopt NIST in practice.
 
-* Peer and rankings pressure
-* * Leading institutions adopting NIST‑aligned governance and publishing model cards/tool inventories can set a **norm**; rankings or public scorecards on AI governance could then reward compliance.
+Peer and rankings pressure
+* Leading institutions adopting NIST‑aligned governance and publishing model cards/tool inventories can set a **norm**; rankings or public scorecards on AI governance could then reward compliance.
 
 
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
@@ -110,6 +110,7 @@ ANSWER:
 NIST’s AI risk framing:
 * Includes **technical, social, and systemic harms** across the AI lifecycle: training data, deployment context, human–AI interaction, affected communities, and long‑term impacts.
 * Explicitly treats AI as **socio‑technical**, with risks like bias, privacy violations, safety/security, environmental impact, and power imbalances.
+
 UA's information:
 * Addressed risk categories (at least):
 * Academic integrity (misrepresentation of authorship, cheating, plagiarism).
@@ -127,11 +128,11 @@ UA is strong on GOVERN for academic integrity and data use, emerging on MANAGE f
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |   |
-| **AI trustworthiness properties** ||
-| **AI actor** |  |
-|**Risk management** | |
-| **Principles=based governance** | |
+| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |**Govern:** set the rules and responsibilities for AI. Includes policies, roles, decision rights, and the overall "how we do AI here" culture.  **MAP:** Find and describe where AI is used and who it affects. Includes listing systems, data, use cases, and identifying possible impacts on people and processes. **MEASURE:** Test and monitor how AI actually behaves. Includes metrics, evaluations, bias and privacy checks, reliability/safety tests, and tracking risks over time. MANAGE: Act on what you learn from MAP and MEASURE. includes decisions to mitigate, restrict, fix, or retire systems, and handling incidents and improvements. |
+| **AI trustworthiness properties** |NIST’s seven properties:** Valid and reliable **– Does what it claims to do, and gives consistent results in the right conditions. **Safe** – Avoids causing harm and can fail in controlled ways instead of dangerously. **Secure and resilient** – Resists attacks and recovers from failures or misuse. **Accountable and transparent **– People can see how it is used, and someone is clearly responsible for outcomes. **Explainable and interpretable** – Outputs and behavior can be understood enough to support informed decisions. **Privacy‑enhanced** – Protects personal data and limits unnecessary collection or exposure. **Fair, with harmful bias managed** – Does not create or worsen unfair treatment of different groups. |
+| **AI actor** | An **AI actor** is any person or organization that plays a role in the AI system’s life. This includes people who design, build, train, test, deploy, operate, use, regulate, or are significantly affected by the system. |
+|**Risk management** | **Risk management** is the process of finding possible problems (risks), evaluating how likely and serious they are, deciding what to do about them, and then watching to see if those actions work over time.  For AI this includes technical failures, social harms (like bias), security/privacy issues, and long-term impacts.|
+| **Principles=based governance** |**Principles‑based governance** means you guide decisions with high‑level values, not just detailed rules. Examples: “protect privacy,” “promote fairness,” “ensure transparency,” even when there isn’t yet a specific policy for every situation. It relies on shared ethical principles to interpret and fill gaps in laws, regulations, or local policies when new AI cases arise.|
 
 ### Reading 2: [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) — Executive Summary (2021)
 

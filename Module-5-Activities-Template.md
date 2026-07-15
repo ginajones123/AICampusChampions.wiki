@@ -223,7 +223,7 @@ What is the most common gap across all three?
 **Policy Evaluation — Six-Dimension Rubric (complete for each institution):** <br>
 |Justification| Response|
 | :-- | :-- |
-|INSTITUTION A (name/type):|University of Michigan – Course Policies & Syllabi Statements|
+|**INSTITUTION A** (name/type):|University of Michigan – Course Policies & Syllabi Statements|
 | Dimension 1 — SCOPE (1–5): _2__  |The guidance is aimed at instructors and student use in courses, with no clear mention of staff or contractors beyond aligning with existing misconduct policies.|
 | Dimension 2 — CLARITY (1–5): _4__  |The document clearly distinguishes allowed, conditionally allowed, and forbidden GenAI uses, with concrete examples that would let an instructor set real course rules.|
 | Dimension 3 — ENFORCEMENT (1–5): _3__ |It points instructors to school-based academic misconduct processes and warns of sanctions, but does not name a central responsible office or detailed reporting pathway.|
@@ -231,17 +231,16 @@ What is the most common gap across all three?
 | Dimension 5 — FACULTY/STAFF RIGHTS (1–5): _4__ |It strongly affirms instructor flexibility and disciplinary expertise, giving faculty wide latitude to allow or forbid GenAI consistent with academic misconduct policy.|
 | Dimension 6 — UPDATE CADENCE (1–5): _3__ |It notes that GenAI is rapidly changing and suggests provisional policies, but does not state a formal review schedule or date.|
 
+|Justification| Response|
+| :-- | :-- |
+|**INSTITUTION B** (name/type):|University of Texas at Austin – Generative AI Teaching and Learning Policies / Responsible Adoption|
+| Dimension 1 — SCOPE (1–5): _4__  |UT’s guidance explicitly addresses students, faculty, and staff in teaching and learning, and links to ISO acceptable-use policies that extend to broader institutional users.|
+| Dimension 2 — CLARITY (1–5): _4__  |The principles and linked resources (acceptable-use, detection guidance, sanctioned tools) give enough detail that a new instructor or staff member can decide which tools and data are appropriate.|
+| Dimension 3 — ENFORCEMENT (1–5): _4__ |The materials name the Office of Academic Technology and Information Security Office, tie use to ISO policies, and indicate that violations fall under existing academic integrity and security procedures, though specific sanctions are not fully spelled out.|
+| Dimension 4 — STUDENT PROTECTIONS (1–5): _3__  |Stewardship and privacy are highlighted, and there is separate guidance on AI detection software, but student-facing procedures for accusations and transparency about AI affecting records are only partially described.|
+| Dimension 5 — FACULTY/STAFF RIGHTS (1–5): _4__ |The framework emphasizes agency, literacy, and academic integrity while preserving instructor discretion about requiring or forbidding AI, supporting pedagogical freedom within guardrails.|
+| Dimension 6 — UPDATE CADENCE (1–5): _5__ |The guidance explicitly states that principles will be revisited annually and notes ongoing updates in light of evolving technology.|
 
-| INSTITUTION B (name/type): [same six dimensions] |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
 
 | INSTITUTION C (name/type): [same six dimensions] |
 | :-- |

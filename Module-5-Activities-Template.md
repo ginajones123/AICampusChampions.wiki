@@ -241,28 +241,21 @@ What is the most common gap across all three?
 | Dimension 5 — FACULTY/STAFF RIGHTS (1–5): _4__ |The framework emphasizes agency, literacy, and academic integrity while preserving instructor discretion about requiring or forbidding AI, supporting pedagogical freedom within guardrails.|
 | Dimension 6 — UPDATE CADENCE (1–5): _5__ |The guidance explicitly states that principles will be revisited annually and notes ongoing updates in light of evolving technology.|
 
+|Justification| Response|
+| :-- | :-- |
+|**INSTITUTION C** (name/type):|University of Wisconsin–Madison – AI Statements for Course Syllabi|
+| Dimension 1 — SCOPE (1–5): _2__  |The page focuses on instructor syllabus language and student use in courses, without explicit coverage of staff or contractors or broader institutional operations.|
+| Dimension 2 — CLARITY (1–5): _4__  |It offers multiple concrete syllabus statement options with specific allowed and prohibited uses and cites the academic misconduct code, giving instructors clear, actionable language.|
+| Dimension 3 — ENFORCEMENT (1–5): _4__ |Several examples directly link violations to UW–Madison’s academic misconduct policy (UWS 14.03(1)(b)) and describe reporting to the Office of Student Conduct, though there is less detail for non-student contexts.|
+| Dimension 4 — STUDENT PROTECTIONS (1–5): _3__  |Some examples mention data privacy, discourage unreliable AI detection, and commit to meeting with students before reporting, but comprehensive procedures and transparency about institutional AI use are not fully laid out.|
+| Dimension 5 — FACULTY/STAFF RIGHTS (1–5): _4__ |The guidance encourages instructors to choose approaches and provides varied models, effectively respecting faculty judgment about how AI fits their learning objectives.|
+| Dimension 6 — UPDATE CADENCE (1–5): _2__ |The page does not clearly state a formal review timeline, and although context notes rapid change, there is no explicit commitment to update within a specific period.|
 
-| INSTITUTION C (name/type): [same six dimensions] |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
 
 | 200-word synthesis — strongest policy and most common gap: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Across the three institutions, the University of Texas at Austin’s guidance is strongest overall because it combines values-based principles with concrete links to sanctioned tools, information security policy, and AI detection guidance, and it explicitly commits to annual review, which is crucial in a fast-moving area. Michigan and Wisconsin offer excellent, practical syllabus-level language that supports instructor clarity and academic integrity, but they focus more narrowly on course contexts and less on institution-wide governance or lifecycle risk management. The most common gap across all three is student protections beyond misconduct: while each institution warns about hallucinations and integrity and mentions privacy or security at least briefly, none fully articulates a clear, student-facing process for AI-related accusations, data use transparency, or redress when AI tools integrated into institutional systems affect records or opportunities. A second shared weakness is scope: policies mainly target teaching and learning rather than staff workflows or vendor-provided AI services, leaving HR, advising platforms, and administrative automation less clearly governed even in these relatively mature R1 environments.|
+
 
 | Guidance Hints |
 | :-- |

@@ -223,15 +223,14 @@ What is the most common gap across all three?
 **Policy Evaluation — Six-Dimension Rubric (complete for each institution):** <br>
 |Justification| Response|
 | :-- | :-- |
-|INSTITUTION A (name/type):||
-| Dimension 1 — SCOPE (1–5): ___  ||
-| Justification: Dimension 2 — CLARITY (1–5): ___  ||
-| Justification: Dimension 3 — ENFORCEMENT (1–5): ___ ||
-| Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___  ||
-| Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___ ||
-| Justification: Dimension 6 — UPDATE CADENCE (1–5): ___ ||
-| Justification: ||
-| <br> |
+|INSTITUTION A (name/type):|University of Michigan – Course Policies & Syllabi Statements|
+| Dimension 1 — SCOPE (1–5): _2__  |The guidance is aimed at instructors and student use in courses, with no clear mention of staff or contractors beyond aligning with existing misconduct policies.|
+| Dimension 2 — CLARITY (1–5): _4__  |The document clearly distinguishes allowed, conditionally allowed, and forbidden GenAI uses, with concrete examples that would let an instructor set real course rules.|
+| Dimension 3 — ENFORCEMENT (1–5): _3__ |It points instructors to school-based academic misconduct processes and warns of sanctions, but does not name a central responsible office or detailed reporting pathway.|
+| Dimension 4 — STUDENT PROTECTIONS (1–5): _2__  |It warns about hallucinations and reliability and discourages surveillance/detection tools, but offers little about data privacy, detection procedures, or transparency about institutional AI use affecting records.|
+| Dimension 5 — FACULTY/STAFF RIGHTS (1–5): _4__ |It strongly affirms instructor flexibility and disciplinary expertise, giving faculty wide latitude to allow or forbid GenAI consistent with academic misconduct policy.|
+| Dimension 6 — UPDATE CADENCE (1–5): _3__ |It notes that GenAI is rapidly changing and suggests provisional policies, but does not state a formal review schedule or date.|
+
 
 | INSTITUTION B (name/type): [same six dimensions] |
 | :-- |

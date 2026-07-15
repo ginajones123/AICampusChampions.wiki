@@ -451,7 +451,7 @@ with your supervisor or committee.</td>
 
 **Best practice: ** Share your draft guideline with one trusted colleague outside the workshop before finalizing. Their first question ('What does this mean for [specific scenario]?') will reveal where your language is insufficiently clear.
 
-<img src="https://github.com/ginajones123/AICampusChampions/blob/1f68fac0792b3d91e1b4e0c59fd34499c711d48b/images/Screenshot%202026-07-15%20124826.png />
+<img src="https://github.com/ginajones123/AICampusChampions/blob/1f68fac0792b3d91e1b4e0c59fd34499c711d48b/images/Screenshot%202026-07-15%20124826.png" />
 
 ***
 

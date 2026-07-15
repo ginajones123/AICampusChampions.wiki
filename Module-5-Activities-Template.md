@@ -48,7 +48,43 @@ your annotations feed directly into the task templates below.
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
+
+ANSWER:  
+**GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.
+**MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).
+**MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.
+**MANAGE:** Decides and executes **risk responses** (mitigate, recalibrate, restrict, or retire systems), plus incident handling, escalation, and continuous improvement.
+
+If an organization only implements GOVERN:
+* Policies exist on paper, but nobody has a **current inventory of AI uses (MAP)** or systematic evidence about system behavior (MEASURE).
+* Risk becomes **performative**: lots of guidelines and “principles,” but decisions about tools, student services, or HR systems rely on vendor claims and anecdotes instead of structured mapping and measurement, so harmful systems can be deployed while technically “complying” with policy.
+
 * **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
+
+ANSWER:
+NIST’s seven properties: valid/reliable, safe, secure/resilient, accountable/transparent, explainable/interpretable, privacy-enhanced, fair with harmful bias managed.
+
+For student-facing services, the three I’d highlight:
+
+* **Fair with harmful bias managed**
+
+* * Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
+
+* * Managing harmful bias is central to avoiding disparate impact on first‑gen students, minoritized groups, disabled students, etc., especially in systems that influence opportunities or interventions.
+
+* **Privacy‑enhanced**
+
+* * These tools inevitably touch education records, grades, advising notes, and possibly disability or financial information, which raises FERPA, confidentiality, and dignity concerns.
+
+* * Privacy‑enhanced design (data minimization, clear data types, secure GenAI environments) is crucial so students are not forced to trade away privacy for access to support.
+
+*** Accountable and transparent**
+
+* * Students and instructors need to know when AI is in the loop, what it does, and who is responsible when it goes wrong; otherwise trust collapses or blame shifts to “the system.
+* * Transparency and human accountability align with UA’s emphasis on clear syllabus language, disclosure of AI use, and treating AI as a tool under human oversight, not an autonomous decision-maker.Student-facing AI (advising, tutoring, flags, resource referrals) can silently reinforce inequities if it treats some groups as more or less “at risk” or “capable” based on biased patterns.
+
+Valid/reliable and safe also matter, but the three above are where student-facing harm tends to show up fastest.
+
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 

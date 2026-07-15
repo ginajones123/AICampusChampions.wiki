@@ -288,12 +288,14 @@ conversations.</td>
 **Principle Application Table — complete 6 rows (3 NIST + 3 UNESCO):** <br>
 | Document | Principle/Provision | Quote (less than 30 words) | Institutional scenario | Operational implication for my role |
 | :-- |  :-- |  :-- |  :-- |  :-- | 
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
+| NIST AI RMF Core | Govern 1.6 (AI system inventory) | Mechanisms are in place to inventory AI systems and are resourced according to organizational risk priorities. | UA units start adopting tools like ChatGPT Edu, Copilot, and Sonnet 4.6 for advising, HR screening, and course design without a central registry. | I would add an “AI system inventory” section to any initiative brief I draft, listing each tool, its data types, and risk level before seeking approval.   |
+| NIST AI RMF Core | Map 1.1 (context established and documented)| Intended purposes, potentially beneficial uses… and prospective settings in which the AI system will be deployed are understood and documented. | The advising center considers using an AI tool to summarize Starfish notes weekly for 800 first‑year students. | I would write a short “context note” for that use case specifying purpose, users, benefits, risks, and affected student groups before recommending any pilot.|
+|NIST AI RMF Core| Measure 2.11 (fairness and bias evaluation) | Fairness and bias… are evaluated and results are documented. | UA uses an AI system to pre‑screen HR applicants with Sonnet‑generated MQ/Relevant Experience summaries.| I would require a documented bias/fairness audit before treating AI‑generated summaries as evidence in hiring and/or promotion workflows. |
+| UNESCO Recommendation on the Ethics of AI (Executive Summary) | Right to privacy and data protection   | Respect, protect and promote privacy and data protection in digital and AI environments as a prerequisite for human dignity and trust. |A department considers uploading full student advising histories, grades, and disability accommodations into a third‑party AI analytics dashboard. | I would insist on a data protection impact assessment and a formal DPA with the vendor before supporting any upload of identifiable student records.|
+| UNESCO Recommendation on the Ethics of AI (Executive Summary)| Transparency and explainability of AI systems | Ensure transparency and, where appropriate, explainability of AI systems to enable informed decisions by affected persons | UA deploys an AI‑assisted advising triage tool that flags “at‑risk” students for extra outreach without telling students how flags are generated. |I would push for student‑facing documentation that explains the tool’s role, criteria, and limits, and ensure advisors can explain AI‑generated flags in plain language. |
+| UNESCO Recommendation on the Ethics of AI (Executive Summary) |Multi‑stakeholder and inclusive governance | Promote inclusive, multi‑stakeholder governance… involving public authorities, private actors, civil society, and affected communities. |UA drafts an AI classroom policy in a small leadership group without consulting students, advisors, or frontline staff who will live under the rules. | I would design at least one listening session or survey including students and staff before finalizing any AI workflow proposal, and explicitly reference their input in the brief. |
+
+**Reflection:** For my role, NIST feels more immediately actionable because its GOVERN–MAP–MEASURE structure translates directly into concrete steps: inventory systems, document context, evaluate fairness and bias, and plan risk responses for specific UA workflows. UNESCO adds essential rights‑based guardrails—privacy, transparency, and inclusive governance that remind me to center student dignity and participation, especially in advising and HR scenarios. In practice, I would use NIST to structure my initiative proposals and checklists, and use UNESCO to test whether those proposals adequately protect student rights and include the people most affected
 
 | Guidance Hints |
 | :-- |

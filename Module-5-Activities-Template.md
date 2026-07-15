@@ -221,15 +221,16 @@ pace of change, a policy without a review date within 12 months is inadequate.
 What is the most common gap across all three?
 
 **Policy Evaluation — Six-Dimension Rubric (complete for each institution):** <br>
-| INSTITUTION A (name/type): ||
-| :-- || :-- |
-| Dimension 1 — SCOPE (1–5): ___ <br> ||
-| Justification: Dimension 2 — CLARITY (1–5): ___ <br> ||
-| Justification: Dimension 3 — ENFORCEMENT (1–5): ___<br> ||
-| Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___ <br> ||
-| Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___<br> ||
-| Justification: Dimension 6 — UPDATE CADENCE (1–5): ___<br> ||
-| Justification:<br> ||
+|Justification| Response|
+| :-- | :-- |
+|INSTITUTION A (name/type):||
+| Dimension 1 — SCOPE (1–5): ___  ||
+| Justification: Dimension 2 — CLARITY (1–5): ___  ||
+| Justification: Dimension 3 — ENFORCEMENT (1–5): ___ ||
+| Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___  ||
+| Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___ ||
+| Justification: Dimension 6 — UPDATE CADENCE (1–5): ___ ||
+| Justification: ||
 | <br> |
 
 | INSTITUTION B (name/type): [same six dimensions] |

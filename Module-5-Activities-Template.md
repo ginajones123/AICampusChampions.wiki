@@ -332,42 +332,37 @@ bodies.</td>
 **Position Paper Structured Outline:** <br>
 | Policy question selected (circle): (A) Student disclosure, (B) AI authorship , (C) Vendor restrictions |
 | :-- |
-| <br> |
+|(C) Vendor restrictions|
 
 | OPENING SENTENCE — your position (falsifiable claim): |
 | :-- |
-| <br> |
-| <br> |
+| Universities **should restrict which AI vendors faculty may use with identifiable student data**, even if this limits some pedagogical innovation, because privacy, fairness, and accountability risks are structurally higher in unconstrained vendor choice.|
+
 
 | EVIDENCE BLOCK 1 — source + specific finding supporting your position: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|NIST’s AI RMF Core emphasizes that governance must cover “legal and regulatory requirements involving AI” and that organizations need mechanisms to inventory AI systems and manage third‑party risks across the lifecycle. In a university, unconstrained vendor use with student data makes it impossible to maintain such an inventory, assess legal compliance (FERPA, data protection), or plan decommissioning, so restricting vendors is a necessary precondition for RMF‑aligned risk management.|
+
 
 | EVIDENCE BLOCK 2 — second source + different type of support: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|Noy & Zhang (2023) show that generative AI (ChatGPT) significantly boosts productivity and output quality in mid‑level professional writing tasks, especially for lower‑ability workers. Their findings suggest universities can preserve most pedagogical benefits by approving a limited set of well‑governed AI tools, rather than allowing any vendor: gains come from having capable AI assistance, not from unlimited vendor choice. |
+
 
 | STRONGEST COUNTERARGUMENT (steel-man the opposing view): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Restricting AI vendors may chill pedagogical innovation, particularly in disciplines where cutting‑edge tools emerge outside central procurement (e.g., niche language learning platforms or research‑grade models). Faculty could reasonably argue that academic freedom includes the right to experiment with new AI systems, and that centrally approved lists will always lag behind the frontier, disadvantaging UA students compared to peers at more permissive institutions. |
+
 
 | REBUTTAL — why your position is more defensible despite the counterargument: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Academic freedom is crucial, but it is not absolute when student privacy and institutional liability are at stake; FERPA‑regulated data and high‑stakes advising records require stronger controls than low‑risk classroom experiments. Vendor restrictions can be scoped: they apply to identifiable student data and consequential systems (admissions, advising, grading), while leaving room for sandboxed or de‑identified experimentation with emerging tools. NIST’s emphasis on governance and third‑party risk, combined with UNESCO’s rights‑based privacy framing, supports a hierarchy of values where protecting students’ data and ensuring accountable AI deployment outweigh marginal gains from unconstrained vendor variety. Universities can still foster innovation by maintaining a regularly updated approved‑vendor list and fast‑track review process, aligning experimentation with enterprise risk management rather than bypassing it. |
+
 
 | CLOSING SENTENCE — restate position in light of your argument: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|Given the structural risks of unmanaged third‑party AI systems and the evidence that pedagogical value does not depend on unlimited vendor choice, universities should restrict AI vendors for identifiable student data, pairing those limits with rapid, well‑governed pathways for innovation. |
+
 
 | Guidance Hints |
 | :-- |

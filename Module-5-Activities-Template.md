@@ -403,50 +403,44 @@ with your supervisor or committee.</td>
 9. Review Date: Set a specific date no more than 12 months from the effective date.
 
 **Unit AI Acceptable Use Guideline Template:** <br> 
-|  UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________ |
+|  UNIT/COURSE/TEAM NAME: Compensaion EFFECTIVE DATE: August 1, 2026 |
 | :-- |
 | <br> |
 
 | PURPOSE (1–2 sentences — why this guideline is needed for this specific unit): |
 | :-- |
-| <br> |
-| <br> |
+|This guideline supports responsible AI use in Compensation by allowing limited efficiency gains while protecting applicant and employee data, pay equity, compliance, and institutional trust. It is a living document and will be reviewed within 12 months.|
 
 
 | SCOPE (who is covered — be specific about roles and activities):|
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Applies to Compensation staff using AI in work involving current or prospective UA staff employees, including position audits, job classification, MQ/relevant experience review support, salary survey and market analysis, pay structure work, compensation communications, and internal documentation.|
+
 
 | KEY DEFINITIONS • AI-generated content: • AI-assisted content: • Approved AI tool (for this unit): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| AI-generated content is content whose main substance was produced by AI with minimal human revision. AI-assisted content is human-authored work supported by AI for limited tasks such as drafting, summarizing, organizing, or formatting. An approved AI tool is an AI system institutionally approved or explicitly authorized for the relevant data classification and Compensation use case.|
+
 
 | PERMITTED USES (3–4 specific acceptable use cases with brief rationale): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| AI-assisted drafting and summarizing of emails, templates, SOPs, market reports, job descriptions, and compensation guidance and running AI supported workflows in approved environments, with all outputs verified by Compensation staff before use.|
+
 
 | RESTRICTED USES (3–4 specific restrictions — reference risk category, not tool brands):|
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Uploading identifiable applicant or employee data to unapproved tools; relying on AI for classification or pay decisions, inferring protected characteristics or subjective “fit,” or sharing unverified AI output as final guidance. |
+
 
 | DISCLOSURE REQUIREMENTS (when, how, to whom — be actionable): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Significant AI use must be documented in unit trackers, workflow records, or major analysis memos, including the tool, purpose, and human review performed.|
 
-| REVIEW DATE: _______________ (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
+
+| REVIEW DATE: July 31, 2027 (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
 | :-- |
-| <br> |
-| <br> |
+| Director of Compensation|
+
 
 | Guidance Hints |
 | :-- |

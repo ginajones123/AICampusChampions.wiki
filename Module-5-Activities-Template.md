@@ -50,10 +50,10 @@ your annotations feed directly into the task templates below.
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
 
 ANSWER:  
-**GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.
-**MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).
-**MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.
-**MANAGE:** Decides and executes **risk responses** (mitigate, recalibrate, restrict, or retire systems), plus incident handling, escalation, and continuous improvement.
+**GOVERN:** Sets **overall AI governance** — roles, policies, risk appetite, accountability, documentation expectations, and culture of responsible AI across the institution.<br>
+**MAP:** Identifies **where and how AI is used**, which systems, data types, affected populations, and context-specific risks and impacts (including social and equity impacts).<br>
+**MEASURE:** Develops and runs **tests and metrics **to evaluate trustworthiness properties (valid/reliable, safe, secure, fair, etc.), and monitors risks over time using TEVV processes.<br>
+**MANAGE:** Decides and executes **risk responses** (mitigate, recalibrate, restrict, or retire systems), plus incident handling, escalation, and continuous improvement.<br>
 
 If an organization only implements GOVERN:
 * Policies exist on paper, but nobody has a **current inventory of AI uses (MAP)** or systematic evidence about system behavior (MEASURE).

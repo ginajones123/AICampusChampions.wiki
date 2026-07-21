@@ -54,7 +54,26 @@ I started with AI as the broadest node and placed Machine Learning and Deep Lear
 
 
 ***
+### Module 4: Critical Thinking About AI
 
+[**Module 4 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Critical-Thinking-About-AI)
 
+**Products:**
+
+* [Tasks: Notes and Answers](./Module-4-Activities-Template)
+* [Reflection on what I learned](./Module-4-Reflection-Journal)
+
+***
+***
+### Module 5: AI Governance
+
+[**Module 5 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-AI-Governance)
+
+**Products:**
+
+* [Tasks: Notes and Answers](./Module-5-Activities-Template)
+* [Reflection on what I learned](./Module-5-Reflection-Journal)
+
+***
 Created: 06/23/2026 (C. Lizárraga) <br>
 Updated: 06/24/2026 (C. Lizárraga)

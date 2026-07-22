@@ -52,8 +52,29 @@ CoP rather than just a network?
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Campus Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements.
+
+* **A1:** 
+_The three structural elements of a community of practice are:_
+_-Domain: A shared area of knowledge or concern (what the group cares about)._
+_-Community: The relationships and interactions that enable people to learn from one another._
+_-Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses._
+
+_AI Campus Champions as a CoP:_
+_-Domain: Responsible, effective use of AI in U of A teaching, student support, and operations._
+_-Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews)._
+_-Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse._
+
+_So the cohort does meet the CoP definition, but it’s still early; domain and practice are strong, while community will need ongoing rhythm and “benches” (ways for peripheral participants to stay connected) once the formal workshop ends._
+
 * **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring
 everyone to become a core member?
+
+* **A2:**
+
+
+
+
+
 * **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
 imposing a mandate?
 * **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?

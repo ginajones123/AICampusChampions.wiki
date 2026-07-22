@@ -115,15 +115,15 @@ For an AI Campus Champion network, structures could include:
 * * Named “knowledge stewards” or rotating note‑takers who keep the repository tidy and highlight useful items for others.
 Those structures are what make the Campus Champions network a true CoP instead of just a series of one‑off workshops.
 
-_**Key terms — write your own definition after reading:** <br>_
-_| Term | Your definition (in your own words) |_
-_| :--| :--|_
-_| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.|_
-_| **Domain (CoP)** |The shared area of knowledge or concern that gives the community its focus and identity—for example, “responsible AI use in university HR and teaching.”|_
-_| **Community (CoP)** |The relationships and interactions among members—meetings, one‑on‑one conversations, online exchanges—that create trust and make learning together possible.|_
-_| **Practice (CoP)** |The shared repertoire of methods, stories, documents, prompts, workflows, and problem‑solving approaches the group develops and uses in its domain.|_
-_| **Knowledge stewardship** |The ongoing work of curating, organizing, and sharing what the community learns—keeping resources, notes, and examples accessible and up to date so others can benefit.|_
-_| **Legitimate peripheral <br> participation** | A way people learn by being on the edges of a practice—observing, doing small low‑risk tasks, and gradually taking on more as they gain skill and confidence, like apprentices who start with simple finishing work before moving into core tasks.|_
+**Key terms — write your own definition after reading:** 
+| Term | Your definition (in your own words) |
+| :--| :--|
+| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.|
+| **Domain (CoP)** |The shared area of knowledge or concern that gives the community its focus and identity—for example, “responsible AI use in university HR and teaching.”|
+| **Community (CoP)** |The relationships and interactions among members—meetings, one‑on‑one conversations, online exchanges—that create trust and make learning together possible.|
+| **Practice (CoP)** |The shared repertoire of methods, stories, documents, prompts, workflows, and problem‑solving approaches the group develops and uses in its domain.|
+| **Knowledge stewardship** |The ongoing work of curating, organizing, and sharing what the community learns—keeping resources, notes, and examples accessible and up to date so others can benefit.|
+| **Legitimate peripheral <br> participation** | A way people learn by being on the edges of a practice—observing, doing small low‑risk tasks, and gradually taking on more as they gain skill and confidence, like apprentices who start with simple finishing work before moving into core tasks.|
 
 _### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)_
 

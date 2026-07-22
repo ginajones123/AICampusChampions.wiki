@@ -249,35 +249,29 @@ Evidence from the workshop’s design:
 | Risk: Over-reliance on AI in high-stakes decisions. |Safeguard: AI output is draft analysis only, never a final decision.|Responsible party: Compensation analysts and manager.|
 | Risk: Scope creep beyond MQ/relevant experience support.| Safeguard: Limit the workflow unless leadership authorizes added use cases.|Responsible party: Compensation Manager|
 
-| SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher barriers | Adjustment: Population 2,  Adjustment: |
+| :-- |:-- |
+| Population 1: Applicants with non-traditional career paths, caregiving histories, disability-related accommodation history, international experience, or atypical job titles.|Adjustment: Offer both workflow versions, written guidance, and hands-on support during the pilot.|
+|Population 2: Analysts with lower confidence using AI or a Streamlit interface. |Adjustment: Offer both workflow versions, written guidance, and hands-on support during the pilot.|
 
-| SECTION 6 — SUCCESS METRICS Metric,  How measured,  Timeline,  Minimum acceptable <br> threshold: |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| SECTION 6 — SUCCESS METRICS Metric | How measured| Timeline |Minimum acceptable threshold: |
+| :-- |:-- |:-- |:-- |
+| Metric 1: Consistency of MQ/relevant experience conclusions.|How measured: Compare analyst-only, U of A GenAI-assisted, and Python/Streamlit-assisted reviews.|Timeline: During pilot, reviewed by Day 30–60.|Minimum acceptable threshold: At least a 10 percentage-point improvement in agreement or clear reduction in unexplained variation.|
+| Metric 2: Documentation quality and verification completeness.|How measured: Review pilot files for complete inputs, AI use notes, and human verification.|Timeline: Throughout pilot.|Minimum acceptable threshold: At least 90% of pilot cases fully documented.|
+| Metric 3: Usefulness and workflow trust.|How measured: Analyst ratings and feedback.| Timeline: End of pilot.|Minimum acceptable threshold: Average usefulness rating of at least 4 out of 5.|
+| Metric 4: Vigilance on tricky cases.|How measured: Seed known-tricky cases and track whether reviewers flag them.|Timeline: Day 30 and Day 60.|Minimum acceptable threshold: At least 80% of planted/tricky cases flagged with substantive comment.|
 
-| SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| SECTION 7 — ROLLOUT: FIRST THREE STEPS | What| Who| Resource needed|By when:|
+| :-- |:-- |:-- |:-- |:-- |
+| Step 1:|Finalize prompt and Streamlit alignment so both versions use the same logic and output structure. |Who: Gina, with one senior Compensation analyst reviewing.|Resource needed: U of A GenAI access, Claude API access, sample resumes, JDXpert job descriptions.|By what date: Within 2 weeks of course completion.|
+|Step 2:|Run a small AI-assisted pilot on resumes and job descriptions, preferably starting with low-risk, de-identified, or synthetic cases if needed.|Who: Gina and participating analysts.|Resource needed: Pilot cases, tracking sheet, guidance notes.|By what date: Weeks 3–5|
+|Step 3:|Prepare a short summary for the Compensation Manager with findings and recommendation.|Who: Gina| Resource needed: Pilot data, analyst feedback, guideline draft.|By what date: By week 6 / within 30–45 days.|
 
 | 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| This pilot tests two AI-assisted workflows—U of A GenAI and a Python/Streamlit interface—to support MQ and relevant experience review on complex resumes. The goal is better consistency, documentation, and fairness, while keeping all final judgments with Compensation analysts and using strong human verification at every step.|
 
+See other two projects: AI-assisted Transactional Tracker Concept and Compensation AI Acceptable Use Guideline 
 
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]

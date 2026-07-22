@@ -118,13 +118,12 @@ Those structures are what make the Campus Champions network a true CoP instead o
 _**Key terms — write your own definition after reading:** <br>_
 _| Term | Your definition (in your own words) |_
 _| :-- | :-- |_
-_| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.| _
+_| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.|_
 _| **Domain (CoP)** |The shared area of knowledge or concern that gives the community its focus and identity—for example, “responsible AI use in university HR and teaching.”|_
 _| **Community (CoP)** |The relationships and interactions among members—meetings, one‑on‑one conversations, online exchanges—that create trust and make learning together possible.|_
 _| **Practice (CoP)** |The shared repertoire of methods, stories, documents, prompts, workflows, and problem‑solving approaches the group develops and uses in its domain.|_
 _| **Knowledge stewardship** |The ongoing work of curating, organizing, and sharing what the community learns—keeping resources, notes, and examples accessible and up to date so others can benefit.|_
 _| **Legitimate peripheral <br> participation** | A way people learn by being on the edges of a practice—observing, doing small low‑risk tasks, and gradually taking on more as they gain skill and confidence, like apprentices who start with simple finishing work before moving into core tasks.|_
-
 
 _### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)_
 
@@ -201,12 +200,12 @@ Evidence from the workshop’s design:
 _**Key terms — write your own definition after reading:** <br>_
 _| Term | Your definition (in yopur own words) |_
 _| :-- | :-- |_
-_| **Cognitive process dimension** |The set of thinking actions learners might perform with content—Remember, Understand, Apply, Analyze, Evaluate, Create—each broken down into more specific processes like recognize, explain, implement, and generate.| _
+_| **Cognitive process dimension** |The set of thinking actions learners might perform with content—Remember, Understand, Apply, Analyze, Evaluate, Create—each broken down into more specific processes like recognize, explain, implement, and generate.|_
 _| **Knowledge dimension** |The types of knowledge learners might have: Factual (terminology, details), Conceptual (principles, models, structures), Procedural (how to do things, methods, criteria), Metacognitive (knowledge about one’s own thinking and strategies).|_
 _| **Learning objective verb** |The action word in a learning objective (e.g., remember, explain, apply, analyze, evaluate, create) that describes what students should be able to do and helps tie objectives to observable tasks and assessments.|_
 _| **Metacognitive knowledge** | Knowledge about thinking itself: knowing your own strategies, typical mistakes, and how to monitor and adjust how you think and work in different contexts. |_
 _| **Bloom's Revised Taxonomy** |The updated two‑dimensional framework (Anderson & Krathwohl, 2001) that classifies learning objectives by cognitive process (Remember–Create) and knowledge type (Factual, Conceptual, Procedural, Metacognitive), and uses verbs to make objectives more measurable. |_
-_| **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”).  |_
+_| **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”). |_
 
 _***_
 

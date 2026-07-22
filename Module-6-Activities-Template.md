@@ -207,63 +207,47 @@ Evidence from the workshop’s design:
 | **Bloom's Revised Taxonomy** |The updated two‑dimensional framework (Anderson & Krathwohl, 2001) that classifies learning objectives by cognitive process (Remember–Create) and knowledge type (Factual, Conceptual, Procedural, Metacognitive), and uses verbs to make objectives more measurable. |
 | **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”). |
 
-_***_
+***
 
-_## Self-Paced Tasks_
+## Self-Paced Tasks
 
-_### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]_
+### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]
 
-_**Step-by-step instructions:** <br>_
-_1. Review your Module 3 Workflow Canvas (Task 4) and your Module 5 Unit_
-_Guideline Draft (Task 4). Both are inputs to this canvas._
-_2. Complete all seven sections of the canvas below. Write in sequence — Section 2_
-_(Target Audience) before all others, since you cannot design for people you have not_
-_described._
-_3. **SECTION 1 — Problem Statement** (50 words max): What specific gap,_
-_inefficiency, or opportunity is this initiative addressing? For whom? At what scale?_
-_4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5),_
-_what they need from this initiative, and one concern they are likely to have._
-_5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify:_
-_tool name, modality, rationale, data sensitivity classification, and institutional approval_
-_status._
-_6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the_
-_safeguard mechanism, and who is responsible for implementing it._
-_7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face_
-_higher barriers? Name at least two specific populations and one adjustment per_
-_population._
-_8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured,_
-_how it is measured, the measurement timeline, and the minimum acceptable threshold._
-_9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens,_
-_who does it, what resource is needed, and by what date._
-_10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a_
-_version you could say in 30 seconds to a provost in an elevator._
+**Step-by-step instructions:**
+1. Review your Module 3 Workflow Canvas (Task 4) and your Module 5 Unit Guideline Draft (Task 4). Both are inputs to this canvas.
+2. Complete all seven sections of the canvas below. Write in sequence — Section 2 (Target Audience) before all others, since you cannot design for people you have not described.
+3. **SECTION 1 — Problem Statement** (50 words max): What specific gap, inefficiency, or opportunity is this initiative addressing? For whom? At what scale? 
+4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5), what they need from this initiative, and one concern they are likely to have.
+5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify: tool name, modality, rationale, data sensitivity classification, and institutional approval status.
+6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the safeguard mechanism, and who is responsible for implementing it.
+7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face higher barriers? Name at least two specific populations and one adjustment per population.
+8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured, how it is measured, the measurement timeline, and the minimum acceptable threshold.
+9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens, who does it, what resource is needed, and by what date.
+10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a version you could say in 30 seconds to a provost in an elevator.
 
-_**AI Adoption Initiative Design Canvas — complete all seven sections:**_
-_| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |_
-_| :-- |_
-_| <br> |_
-_| <br> |_
-| <br> |
-
-| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
+**AI Adoption Initiative Design Canvas — complete all seven sections: AI-assisted MQ and Relevant Experience Pilot **
+| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the population, and the scale): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| MQ and relevant experience reviews can vary by analyst, especially for complex resumes, with inconsistent documentation and limited bias checks. This creates uneven outcomes and makes decisions harder to explain. A small AI-assisted pilot could improve consistency, documentation, and fairness while keeping final decisions with a human. |
 
-| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
+| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern they have: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+|Name/roles: Compensation staff, especially Compensation Analysts and the Compensation Manager. |
+|Current AI fluency (1–5): 1–2|
+|What they need: A practical, structured workflow that helps with complex MQ and relevant experience review while fitting existing resume review work|
+|Likely concern: That AI will be unreliable, create extra work, or feel risky in a high-stakes HR setting.|
 
-| SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
+| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, Institutionally approved? Y/N/Pending: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Tool 1:** U of A GenAI with Claude Sonnet 4.6 through Open WebUI. **Modality:** Text-based AI.  **Rationale:** Institutionally governed environment for structured resume-to-job-description review. **Data sensitivity:** Resume data high; job descriptions low; prompt medium. **Institutional approval:** Yes for the platform environment.|
+| **Tool 2: **Python/Streamlit application calling Claude Sonnet 4.6 through an API. **Modality:** Code plus text AI. **Rationale:** Structured interface, side-by-side comparison with U of A GenAI, and alignment with Python-based workflow development. Data sensitivity: High for resume data. **Institutional approval:** Pilot/authorized setting only until broader approval is established. |
+
+| SECTION 4 — ETHICAL SAFEGUARDS Risk| Safeguard mechanism |  Responsible party: |
+| :-- |:-- |:-- |
+| Risk: Exposure of sensitive applicant or employee data.|Safeguard: Controlled pilot conditions, use of governed environments, and final records kept in HR systems rather than AI tools.|Responsible party: Compensation Manager, participating analysts, HR/IT reviewers as needed.|
+|Risk: Algorithmic bias in MQ or relevant experience analysis.|Safeguard: Human review of every output, fairness checks on sample cases, and documentation of overrides.|Responsible party: Participating analysts and manager.|
+| Risk: Over-reliance on AI in high-stakes decisions. |Safeguard: AI output is draft analysis only, never a final decision.|Responsible party: Compensation analysts and manager.|
+| Risk: Scope creep beyond MQ/relevant experience support.| Safeguard: Limit the workflow unless leadership authorizes added use cases.|Responsible party: Compensation Manager|
 
 | SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
 | :-- |
@@ -293,6 +277,7 @@ _| <br> |_
 | <br> |
 | <br> |
 | <br> |
+
 
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]

@@ -117,7 +117,7 @@ Those structures are what make the Campus Champions network a true CoP instead o
 
 _**Key terms — write your own definition after reading:** <br>_
 _| Term | Your definition (in your own words) |_
-_| :-- | :-- |_
+_| :--| :--|_
 _| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.|_
 _| **Domain (CoP)** |The shared area of knowledge or concern that gives the community its focus and identity—for example, “responsible AI use in university HR and teaching.”|_
 _| **Community (CoP)** |The relationships and interactions among members—meetings, one‑on‑one conversations, online exchanges—that create trust and make learning together possible.|_

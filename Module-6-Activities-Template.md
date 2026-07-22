@@ -60,7 +60,7 @@ _The three structural elements of a community of practice are:_
 * _ Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses._
 
 _AI Campus Champions as a CoP:_
-* _ omain: Responsible, effective use of AI in U of A teaching, student support, and operations._
+* _ Domain: Responsible, effective use of AI in U of A teaching, student support, and operations._
 * _ Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews)._
 * _ Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse._
 
@@ -69,97 +69,133 @@ _So the cohort does meet the CoP definition, but it’s still early; domain and 
 * **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring
 everyone to become a core member?
 
-* **A2:**
+**A2:**
+_From the excerpt:_
+_* Core members: Small group (roughly 10–15%) who drive topics, projects, and debates; they provide much of the leadership._
+_* Active members: Attend regularly, participate sometimes, but not as intensely as the core (about 15–20%)._
+_* Peripheral members: Attend, listen, and learn, but rarely speak; they still gain value and can later step in more actively (legitimate peripheral participation)._
 
+_For an AI Campus Champion initiative, that implies:_
+_Do not require everyone to be core._
+_Create:_
+__* Visible “fires in the center” (interesting demos, tricky cases, shared problems) for core/active members.__
+__* “Benches” and low‑stakes ways to participate for peripheral members (short show‑and‑tell slots, drop‑in office hours, simple shared docs, quiet Slack/Teams channels).__
+__* Occasional small leadership roles (hosting a short session, sharing a workflow) so active members can step in without a huge time commitment.__
 
+_You’re designing a space where observing, lurking, and trying one small experiment all count as participation._
 
+* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than imposing a mandate?
 
+**A3:**
+_The excerpt emphasizes that communities are voluntary and must be cultivated, not imposed: design conditions that let “aliveness” emerge._
 
-* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
-imposing a mandate?
+_For proposing AI literacy or Champions work to leadership:_
+_* Avoid “We will require all units to…” or “Everyone must attend monthly AI sessions.”_
+_* Use language like:_
+_* * “Create a voluntary AI peer‑learning circle for interested staff in related units.”_
+_* * “Offer a space where related units can bring real tasks and experiment with AI workflows together, with human verification and equity checks.”_
+_* * “Cultivate a community of practice by seeding regular, optional sessions, shared resources, and coordination support, then letting participation levels self‑organize.”_
+
+_That phrasing invites cultivation: leadership supports time, recognition, and light coordination instead of mandating attendance or prescribing outputs._
+
 * **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
 
-**Key terms — write your own definition after reading:** <br>
-| Term | Your definition (in your own words) |
-| :-- | :-- |
-| **Community of practice** | | 
-| **Domain (CoP)** |  |
-| **Community (CoP)** |   |
-| **Practice (CoP)** |  |
-| **Knowledge stewardship** | |
-| **Legitimate peripheral <br> participation** |  |
+**A4:**
+Wenger et al. highlight knowledge stewarding: curating and sharing what the community knows (not just holding meetings).
+
+For an AI Campus Champion network, structures could include:
+* Shared resources:
+**  Central repository (Teams/SharePoint/GitHub wiki) with prompts, workflows, guidelines, case studies, and decision logs.
+* * Tagging or simple categories (e.g., “Compensation,” “Advising,” “Teaching,” “Governance”).
+* Meeting rhythm:
+**  Predictable cadence (e.g., monthly cross‑unit sessions, plus occasional focused clinics).
+* * Mix of familiar formats (show‑and‑tell, tricky‑case clinics) and occasional “exciting” events (guest speakers, cross‑campus demos).
+* Documentation practices:
+* * Short notes after each session capturing “what we tried,” “what worked,” “what didn’t,” and links to artifacts.
+* * Named “knowledge stewards” or rotating note‑takers who keep the repository tidy and highlight useful items for others.
+Those structures are what make the Campus Champions network a true CoP instead of just a series of one‑off workshops.
+
+_**Key terms — write your own definition after reading:** <br>_
+_| Term | Your definition (in your own words) |_
+_| :-- | :-- |_
+_| **Community of practice** |A group of people who care about the same domain, interact regularly, and build shared ways of doing that work together (tools, stories, examples), so that participation leads to ongoing learning and better practice.| _
+_| **Domain (CoP)** |The shared area of knowledge or concern that gives the community its focus and identity—for example, “responsible AI use in university HR and teaching.”|_
+_| **Community (CoP)** |The relationships and interactions among members—meetings, one‑on‑one conversations, online exchanges—that create trust and make learning together possible.|_
+_| **Practice (CoP)** |The shared repertoire of methods, stories, documents, prompts, workflows, and problem‑solving approaches the group develops and uses in its domain.|_
+_| **Knowledge stewardship** |The ongoing work of curating, organizing, and sharing what the community learns—keeping resources, notes, and examples accessible and up to date so others can benefit.|_
+_| **Legitimate peripheral <br> participation** | A way people learn by being on the edges of a practice—observing, doing small low‑risk tasks, and gradually taking on more as they gain skill and confidence, like apprentices who start with simple finishing work before moving into core tasks.|_
 
 
-### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)
+_### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)_
 
-<details>
+_<details>_
 
-<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering_the_2D_Learning_Matrix.png" width=1000>
+_<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>_
+_<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering_the_2D_Learning_Matrix.png" width=1000>_
 
-</details>
-
-
-**What to look for as you read:** <br>
-* The cognitive process dimension (Remember, Understand, Apply, Analyze, Evaluate, Create) and the knowledge dimension (Factual, Conceptual, Procedural, Metacognitive). Both dimensions apply to learning objective design.
-* The specific cognitive process verbs associated with each level — these are the verbs used to write the learning objectives for each module of this workshop.
-* The distinction between 'Apply' (use in familiar situations) and 'Analyze' (break into constituent parts and examine relationships) — this distinction explains why Module 2 (Apply) must precede Module 4 (Analyze).
-* Metacognitive knowledge as the highest knowledge dimension: 'knowledge of one's own cognition and about oneself in relation to various subject matters.' Your Module 6 concept map revision is explicitly a metacognitive task.
-
-**Guided reading questions — annotate answers as you go:** <br>
-*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
-* **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
-* **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge.
-* **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
-
-**Key terms — write your own definition after reading:** <br>
-| Term | Your definition (in yopur own words) |
-| :-- | :-- |
-| **Cognitive process dimension** | | 
-| **Knowledge dimension** | |
-| **Learning objective verb** | |
-| **Metacognitive knowledge** |  |
-| **Bloom's Revised Taxonomy** | |
-| **Measurable learning objective** |  |
+_</details>_
 
 
+_**What to look for as you read:** <br>_
+_* The cognitive process dimension (Remember, Understand, Apply, Analyze, Evaluate, Create) and the knowledge dimension (Factual, Conceptual, Procedural, Metacognitive). Both dimensions apply to learning objective design._
+_* The specific cognitive process verbs associated with each level — these are the verbs used to write the learning objectives for each module of this workshop._
+_* The distinction between 'Apply' (use in familiar situations) and 'Analyze' (break into constituent parts and examine relationships) — this distinction explains why Module 2 (Apply) must precede Module 4 (Analyze)._
+_* Metacognitive knowledge as the highest knowledge dimension: 'knowledge of one's own cognition and about oneself in relation to various subject matters.' Your Module 6 concept map revision is explicitly a metacognitive task._
 
-***
+_**Guided reading questions — annotate answers as you go:** <br>_
+_*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs._
+_* **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?_
+_* **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge._
+_* **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?_
 
-## Self-Paced Tasks
+_**Key terms — write your own definition after reading:** <br>_
+_| Term | Your definition (in yopur own words) |_
+_| :-- | :-- |_
+_| **Cognitive process dimension** | | _
+_| **Knowledge dimension** | |_
+_| **Learning objective verb** | |_
+_| **Metacognitive knowledge** |  |_
+_| **Bloom's Revised Taxonomy** | |_
+_| **Measurable learning objective** |  |_
 
-### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]
 
-**Step-by-step instructions:** <br>
-1. Review your Module 3 Workflow Canvas (Task 4) and your Module 5 Unit
-Guideline Draft (Task 4). Both are inputs to this canvas.
-2. Complete all seven sections of the canvas below. Write in sequence — Section 2
-(Target Audience) before all others, since you cannot design for people you have not
-described.
-3. **SECTION 1 — Problem Statement** (50 words max): What specific gap,
-inefficiency, or opportunity is this initiative addressing? For whom? At what scale?
-4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5),
-what they need from this initiative, and one concern they are likely to have.
-5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify:
-tool name, modality, rationale, data sensitivity classification, and institutional approval
-status.
-6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the
-safeguard mechanism, and who is responsible for implementing it.
-7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face
-higher barriers? Name at least two specific populations and one adjustment per
-population.
-8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured,
-how it is measured, the measurement timeline, and the minimum acceptable threshold.
-9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens,
-who does it, what resource is needed, and by what date.
-10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a
-version you could say in 30 seconds to a provost in an elevator.
 
-**AI Adoption Initiative Design Canvas — complete all seven sections:**
-| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |
-| :-- |
-| <br> |
-| <br> |
+_***_
+
+_## Self-Paced Tasks_
+
+_### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]_
+
+_**Step-by-step instructions:** <br>_
+_1. Review your Module 3 Workflow Canvas (Task 4) and your Module 5 Unit_
+_Guideline Draft (Task 4). Both are inputs to this canvas._
+_2. Complete all seven sections of the canvas below. Write in sequence — Section 2_
+_(Target Audience) before all others, since you cannot design for people you have not_
+_described._
+_3. **SECTION 1 — Problem Statement** (50 words max): What specific gap,_
+_inefficiency, or opportunity is this initiative addressing? For whom? At what scale?_
+_4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5),_
+_what they need from this initiative, and one concern they are likely to have._
+_5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify:_
+_tool name, modality, rationale, data sensitivity classification, and institutional approval_
+_status._
+_6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the_
+_safeguard mechanism, and who is responsible for implementing it._
+_7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face_
+_higher barriers? Name at least two specific populations and one adjustment per_
+_population._
+_8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured,_
+_how it is measured, the measurement timeline, and the minimum acceptable threshold._
+_9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens,_
+_who does it, what resource is needed, and by what date._
+_10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a_
+_version you could say in 30 seconds to a provost in an elevator._
+
+_**AI Adoption Initiative Design Canvas — complete all seven sections:**_
+_| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |_
+_| :-- |_
+_| <br> |_
+_| <br> |_
 | <br> |
 
 | SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |

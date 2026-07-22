@@ -197,15 +197,15 @@ Evidence from the workshop’s design:
 * That sequence shows that effective AI literacy isn’t just vocabulary; it’s about applying tools, analyzing risks, evaluating policies, and eventually creating initiatives. You can cite this six‑module progression to justify starting colleagues at “Understand/Apply with concrete workflows,” while planning later sessions that reach Analyze/Evaluate/Create as they gain confidence.
 
 
-_**Key terms — write your own definition after reading:** <br>_
-_| Term | Your definition (in yopur own words) |_
-_| :-- | :-- |_
-_| **Cognitive process dimension** |The set of thinking actions learners might perform with content—Remember, Understand, Apply, Analyze, Evaluate, Create—each broken down into more specific processes like recognize, explain, implement, and generate.|_
-_| **Knowledge dimension** |The types of knowledge learners might have: Factual (terminology, details), Conceptual (principles, models, structures), Procedural (how to do things, methods, criteria), Metacognitive (knowledge about one’s own thinking and strategies).|_
-_| **Learning objective verb** |The action word in a learning objective (e.g., remember, explain, apply, analyze, evaluate, create) that describes what students should be able to do and helps tie objectives to observable tasks and assessments.|_
-_| **Metacognitive knowledge** | Knowledge about thinking itself: knowing your own strategies, typical mistakes, and how to monitor and adjust how you think and work in different contexts. |_
-_| **Bloom's Revised Taxonomy** |The updated two‑dimensional framework (Anderson & Krathwohl, 2001) that classifies learning objectives by cognitive process (Remember–Create) and knowledge type (Factual, Conceptual, Procedural, Metacognitive), and uses verbs to make objectives more measurable. |_
-_| **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”). |_
+**Key terms — write your own definition after reading:**
+| Term | Your definition (in yopur own words) |
+| :-- | :-- |
+| **Cognitive process dimension** |The set of thinking actions learners might perform with content—Remember, Understand, Apply, Analyze, Evaluate, Create—each broken down into more specific processes like recognize, explain, implement, and generate.|
+| **Knowledge dimension** |The types of knowledge learners might have: Factual (terminology, details), Conceptual (principles, models, structures), Procedural (how to do things, methods, criteria), Metacognitive (knowledge about one’s own thinking and strategies).|
+| **Learning objective verb** |The action word in a learning objective (e.g., remember, explain, apply, analyze, evaluate, create) that describes what students should be able to do and helps tie objectives to observable tasks and assessments.|
+| **Metacognitive knowledge** | Knowledge about thinking itself: knowing your own strategies, typical mistakes, and how to monitor and adjust how you think and work in different contexts. |
+| **Bloom's Revised Taxonomy** |The updated two‑dimensional framework (Anderson & Krathwohl, 2001) that classifies learning objectives by cognitive process (Remember–Create) and knowledge type (Factual, Conceptual, Procedural, Metacognitive), and uses verbs to make objectives more measurable. |
+| **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”). |
 
 _***_
 

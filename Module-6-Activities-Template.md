@@ -144,21 +144,69 @@ _* Metacognitive knowledge as the highest knowledge dimension: 'knowledge of one
 
 _**Guided reading questions — annotate answers as you go:** <br>_
 _*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs._
+
+**A1:**
+Using the workshop’s own framing plus the article’s cognitive process verbs: Remember, Understand, Apply, Analyze, Evaluate, Create.
+
+* Module 1 – AI Foundations
+* * Level: Remember / Understand.
+* * Example verb: “Define” or “describe” core AI terms (AI, ML, DL, LLM, foundation model).
+
+* Module 2 – Capabilities & Prompting
+* * Level: Understand / Apply (using prompting strategies in familiar chat tools).
+* * Example verb: “Implement” or “use” prompt patterns to compare tools and detect hallucinations.
+
+* Module 3 – Productivity & Integration
+**  Level: Apply (integrate AI into your own workflows).
+* * Example verb: “Integrate” or “carry out” an AI-assisted workflow with verification and disclosure.
+
+* Module 4 – Bias & Fairness
+**  Level: Analyze (break decisions and outputs into parts, examine relationships and harms).
+* * Example verb: “Analyze” or “differentiate” bias sources using fairness frameworks and a 10‑prompt audit.
+
+* Module 5 – Governance & Policy
+* * Level: Evaluate (judge policies and positions against criteria and standards).
+* * Example verb: “Evaluate” or “critique” AI policies and “formulate” a unit acceptable-use guideline.
+
+* Module 6 – Capstone / Communities & Initiatives
+* * Level: Create (design a new initiative, canvas, and concept map).
+* * Example verb: “Design,” “generate,” or “produce” an AI initiative and revised concept map that synthesizes prior modules.
+
 _* **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?_
+
+The original taxonomy used nouns (“Knowledge, Comprehension, Application”), which describe categories but not what learners actually do, so objectives were vague (“students will have knowledge of AI”).
+
+Anderson & Krathwohl shifted to verbs (“Remember, Understand, Apply, Analyze, Evaluate, Create”) because verbs can be tied directly to observable actions and assessment tasks (“identify five types of AI,” “compare two tools,” “evaluate a policy against NIST criteria”), making objectives more measurable and easier to align with activities and tests.
+
 _* **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge._
+
+From the excerpt, metacognitive knowledge is:
+“Knowledge of cognition in general as well as awareness and knowledge of one’s own cognition” (strategic knowledge, knowledge about cognitive tasks, self‑knowledge).
+
+In Compensation, a metacognitive learning outcome could be:
+Compensation analysts can identify and explain their own blind spots when using AI for MQ/relevant experience review (for example, which resume patterns they over‑trust, which non‑traditional paths they tend to under‑value, and how they adjust their review process to counter those tendencies).
+
+My Week 6 concept map revision and reflections on where MQ Helper sits on the jagged frontier are metacognitive tasks: I'm mapping how you think about AI in my own work.
+
 _* **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?_
+
+For Compensation colleagues, I will likely start at Understand / Apply, not at Remember alone.
+* They already hold a lot of factual context about jobs and pay; the real need is understanding what AI can and cannot do (jagged frontier) and applying safe workflows to real tasks like MQ review or drafting guidance.
+
+Evidence from the workshop’s design:
+* It moved quickly from Remember (Module 1) to Apply (Modules 2–3), then to Analyze and Evaluate (Modules 4–5), and finally to Create (Module 6).
+* That sequence shows that effective AI literacy isn’t just vocabulary; it’s about applying tools, analyzing risks, evaluating policies, and eventually creating initiatives. You can cite this six‑module progression to justify starting colleagues at “Understand/Apply with concrete workflows,” while planning later sessions that reach Analyze/Evaluate/Create as they gain confidence.
+
 
 _**Key terms — write your own definition after reading:** <br>_
 _| Term | Your definition (in yopur own words) |_
 _| :-- | :-- |_
-_| **Cognitive process dimension** | | _
-_| **Knowledge dimension** | |_
-_| **Learning objective verb** | |_
-_| **Metacognitive knowledge** |  |_
-_| **Bloom's Revised Taxonomy** | |_
-_| **Measurable learning objective** |  |_
-
-
+_| **Cognitive process dimension** |The set of thinking actions learners might perform with content—Remember, Understand, Apply, Analyze, Evaluate, Create—each broken down into more specific processes like recognize, explain, implement, and generate.| _
+_| **Knowledge dimension** |The types of knowledge learners might have: Factual (terminology, details), Conceptual (principles, models, structures), Procedural (how to do things, methods, criteria), Metacognitive (knowledge about one’s own thinking and strategies).|_
+_| **Learning objective verb** |The action word in a learning objective (e.g., remember, explain, apply, analyze, evaluate, create) that describes what students should be able to do and helps tie objectives to observable tasks and assessments.|_
+_| **Metacognitive knowledge** | Knowledge about thinking itself: knowing your own strategies, typical mistakes, and how to monitor and adjust how you think and work in different contexts. |_
+_| **Bloom's Revised Taxonomy** |The updated two‑dimensional framework (Anderson & Krathwohl, 2001) that classifies learning objectives by cognitive process (Remember–Create) and knowledge type (Factual, Conceptual, Procedural, Metacognitive), and uses verbs to make objectives more measurable. |_
+_| **Measurable learning objective** |A learning goal written so that you can clearly see and assess whether it was achieved—for example, stating a verb and content (“analyze bias in a sample AI output using Barocas et al.’s fairness framework”) rather than a vague aspiration (“understand AI bias”).  |_
 
 _***_
 

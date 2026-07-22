@@ -55,14 +55,14 @@ CoP rather than just a network?
 
 * **A1:** 
 _The three structural elements of a community of practice are:_
-_- Domain: A shared area of knowledge or concern (what the group cares about)._
-_- Community: The relationships and interactions that enable people to learn from one another._
-_- Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses._
+_* Domain: A shared area of knowledge or concern (what the group cares about)._
+_* Community: The relationships and interactions that enable people to learn from one another._
+_* Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses._
 
 _AI Campus Champions as a CoP:_
-_- Domain: Responsible, effective use of AI in U of A teaching, student support, and operations._
-_- Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews)._
-_- Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse._
+_* Domain: Responsible, effective use of AI in U of A teaching, student support, and operations._
+_* Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews)._
+_* Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse._
 
 _So the cohort does meet the CoP definition, but it’s still early; domain and practice are strong, while community will need ongoing rhythm and “benches” (ways for peripheral participants to stay connected) once the formal workshop ends._
 

@@ -391,32 +391,31 @@ See other two projects: [AI-assisted Transactional Tracker Concept](https://gith
 **90-Day AI Campus Champion Action Plan:** <br>
 | DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+|Action 1: Finalize three project packets (MQ/RE Pilot, Transactional Tracker Concept, Compensation AI Guideline), each with a one-page overview and fuller supporting document.|
+|Action 2: Finish practical materials you control directly (MQ prompt notes, Streamlit workflow notes, transactional concept notes, manager-ready guideline version).|
+|Collaborator: None required (independent work).|
+|Resource needed: U of A GenAI access, existing Python/Streamlit code, existing drafts of all three initiatives.|
+|Barrier + Response: Barrier: Limited time/energy to finalize documents. Response: Schedule two focused 90-minute blocks and limit each packet to one page plus supporting doc.|
 
 | DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Action 1: Ask Leah to review the Compensation AI Guideline as the lowest-risk, most governance-ready project. |
+| Action 2: Ask Wendy to lightly test the MQ/RE Pilot on a few low-risk, complex or synthetic/de-identified cases; share the transactional tracker concept with Dylan using a short synthetic example focused on feedback, not adoption.|
+|Collaborator: Leah Rodriquez, Wendy Moore, Dylan Lane.|
+|Resource needed: One-page overviews, clean guideline draft, sample MQ pilot cases, synthetic tracker example, simple tracking templates.|
+|Barrier + Response: Barrier: Collaborators are busy and may see this as extra work. Response: Frame each request as a 10–15 minute reaction to a one-page overview or small demo, not a commitment to adopt anything.|
 
 | DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+|Action 1: Compile separate summaries for all three projects (MQ pilot, transactional concept, AI guideline) using tracking sheets and notes.|
+|Action 2: Write a short recommendation memo that clearly distinguishes “ready for limited pilot,” “ready for leadership review,” and “concept only / revisit later,” then share with Leah and Wendy (optional input from Dylan).|
+|Collaborator: Leah Rodriquez, Wendy Moore, Dylan Lane (for informal input).|
+|Resource needed: Completed tracking templates, one-page summaries, memo draft.|
+|Barrier + Response: Barrier: Leadership may not want another meeting or may see the memo as low priority. Response: Write the memo as a stand-alone document that can be read asynchronously, with very clear, low-stakes options.|
 
 | ONE SENTENCE describing what you will have created, changed, or established by Day 90: |
 | :-- |
-| <br> |
-| <br> |
+|By Day 90, Compensation will have three clearly documented AI artifacts at different levels of readiness.  A draft AI guideline for leadership review, a small MQ/relevant experience pilot proposal with supporting materials, and a high-sensitivity transactional tracker concept with a masked-data pathway for future consideration.|
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
 | :-- |

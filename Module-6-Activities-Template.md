@@ -287,50 +287,43 @@ See other two projects: [AI-assisted Transactional Tracker Concept](https://gith
 
 
 **Communication Structure Template:** <br>
-| FORMAT: [ ] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
+| FORMAT: [ ] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): |
 | :-- |
-| <br> |
+| Email: Leah Rodriquez, Assistant Director, Compensation and cc'd to Wendy Moore, Lead Compensation Analyst |
 
 | HOOK — the problem my audience already feels (1–2 sentences, NO mention of AI yet): |
 | :-- |
-| <br> |
-| <br> |
+| You’ve probably felt how much extra work it takes to explain complex MQ decisions, clean up messy transaction trackers, and keep up with vendor tools that suddenly “do AI.” We don’t yet have an easy way to make those pieces more consistent without adding even more work on your plate.|
  
 | INITIATIVE DESCRIPTION (3 sentences maximum — what, for whom, why now): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| I’m drafting three small, related initiatives:<br> |
+| *A Compensation AI Acceptable Use Guideline that gives us plain-language guardrails for AI use within Compensation.|
+| *A tiny MQ/relevant experience pilot that uses AI to draft structured summaries for complex resumes, with analysts still making all final decisions.|
+| *A transactional tracker clean‑up concept, using synthetic data, to see whether an AI‑assisted helper could reduce the manual cleanup before creating dashboards.|
  
 
 | ANTICIPATED OBJECTION (the concern my audience is most likely to have): MY RESPONSE <br> (honest, not dismissive): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| The main concern I expect is time and risk: it may feel like “one more thing” in an already busy environment, and anything touching HR data is sensitive. I’m treating all three as very low‑stakes tests: the guideline is a draft you can edit or reject; the MQ/RE pilot is small and heavily verified; the tracker is only a concept and would only use masked/synthetic data until secure options and approval are in place.|
 
 | CALL TO ACTION (specific, low-stakes, takes < 15 minutes for the recipient): |
 | :-- |
-| <br> |
-| <br> |
+|Would you have 15 minutes sometime next month to look at one‑page overviews for these three ideas and tell me which, if any, feel worth a small next step in Compensation?|
 
 | FULL COMMUNICATION DRAFT (word count at end: ___ / 200–250): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Hi Leah & Wendy,|
+|You've probably experienced how much time it can take to explain complex minimum qualification decisions, clean up transaction trackers, and keep up with vendor tools that are increasingly incorporating AI. I've been thinking about a few small ways we might make some of these tasks a little more consistent without adding more work to the team's plate.|
+|I've been working on three related ideas:
+•	Compensation AI Acceptable Use Guideline – a plain-language draft with guardrails for appropriate AI use within Compensation.
+•	Minimum Qualifications/Relevant Experience pilot – a small proof of concept using AI to draft structured summaries for complex resumes, with analysts making all final decisions.
+•	Transaction tracker cleanup concept – an exploration, using synthetic data, of whether an AI-assisted helper could reduce manual cleanup before dashboard creation.|
+|I know anything involving AI or HR data naturally raises questions about time, effort, and risk. My intent is to keep each of these very small and low risk. The guideline is simply a draft for discussion, the MQ/RE pilot is limited in scope and fully reviewed by analysts, and the tracker concept would only use masked or synthetic data unless secure tools and appropriate approvals were in place.|
+|If you have 15 minutes sometime next month, I'd appreciate the opportunity to share a one-page overview of each idea and get your thoughts on whether any of them seem worth exploring further for Compensation.|
+|Thank you for considering it!|
+|Gina|
+|word count: 239|
 
 
 

@@ -269,7 +269,7 @@ Evidence from the workshop’s design:
 | :-- |
 | This pilot tests two AI-assisted workflows—U of A GenAI and a Python/Streamlit interface—to support MQ and relevant experience review on complex resumes. The goal is better consistency, documentation, and fairness, while keeping all final judgments with Compensation analysts and using strong human verification at every step.|
 
-See other two projects: [AI-assisted Transactional Tracker Concept](https://github.com/ginajones123/AICampusChampions/blob/83b9398632650d0fb8213888055e141a9cac70c9/docs/AI-assisted%20Transactional%20Tracker%20Concept%20Canvas.pdf) and Compensation AI Acceptable Use Guideline 
+See other two projects: [AI-assisted Transactional Tracker Concept](https://github.com/ginajones123/AICampusChampions/blob/83b9398632650d0fb8213888055e141a9cac70c9/docs/AI-assisted%20Transactional%20Tracker%20Concept%20Canvas.pdf) and [Compensation AI Acceptable Use Guideline](https://github.com/ginajones123/AICampusChampions/blob/83b9398632650d0fb8213888055e141a9cac70c9/docs/Compensation%20AI%20Acceptable%20Use%20Guideline%20Canvas.pdf) 
 
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]

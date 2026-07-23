@@ -341,42 +341,35 @@ See other two projects: [AI-assisted Transactional Tracker Concept](https://gith
 9. Post your feedback before the synchronous session. Your peer will bring your feedback to the design studio.
 
 **Peer Review Form — Reviewer name: ___ Initiative reviewed (title): ___** <br>
+[Peer Review by Jeff Bishop](https://github.com/ginajones123/AICampusChampions/blob/df681291126a80192ec073f8c4fcaf0e1fa2acdc/docs/Peer%20Review%20by%20Jeff%20Bishop.pdf)
 | DIMENSION 1 — PROBLEM CLARITY Score (1–5): ___.  Evidence from the canvas (specific <br> quote or reference): Concrete suggestion for improvement: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| Problem clarity:  High - Jeff sees both initiatives as addressing real, bounded HR problems my audience recognizes (complex MQ and RE decisions, messy trackers, governance gaps.|
+| He said my MQ / Relevant Experience pilot is “strong, thoughtful” and “strong in exactly the way our Module 6 rubric is looking for, not just ‘well‑organized on the surface’,” and that my rollout plan is “genuinely doable, not just aspirational.”|
+|For the tracker concept, he noted that I “applied Module 5’s governance lesson before anyone graded you on it” and that you “refuse to touch real compensation data until masked or synthetic data and leadership authorization exist,” treating “not yet” as an acceptable outcome.|
 
 | DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5): ___. Evidence from the canvas: <br> Concrete suggestion (which workshop reading or finding could strengthen this section): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Evidence-Design Alignment Score: High - he repeatedly links my design choices to Modules 2, 4, and 5 and offers one strengthening suggestion (planted tricky cases).|
+| For equity in MQ, he explicitly connects my paragraph to Module 4: naming career breaks, caregiving, international experience, unusual titles, and “equivalent experience” as the missing consideration “is exactly the move Module 4 kept pushing all of us toward.”|
+| For safeguards, he ties your tracker concept to Module 5 governance: you “build in a forced reason to slow down and wait for controls,” and treat “the honest answer might be not yet” as success, not failure.|
+| He suggests one enhancement aligned with Module 2: seed known‑tricky cases to check whether human reviewers keep catching errors as vigilance decays, echoing “don’t trust fluency as accuracy.”|
 
 | DIMENSION 3 — EQUITY TREATMENT Score (1–5): ___.  Evidence from the canvas: Concrete <br> suggestion (which population or equity dimension is under-addressed): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Equity Treatment Score:  Very high - strong explicit naming of populations and adjustments, with a small gap to close around disability history.|
+| He calls my MQ equity paragraph “the best in either document, and maybe one of the best I’ve read in this cohort,” highlighting how I name specific groups and instruct the workflow to look for equivalent experience instead of just promising fairness.|
+| He offers one gentle suggestion: explicitly mention disability‑related accommodation history in the equity language, not assume “non‑traditional career path” covers it.|
 
 | DIMENSION 4 — FEASIBILITY Score (1–5): ___.  Evidence from the canvas (specific step you <br> are evaluating): Concrete suggestion (what resource or dependency is missing): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Feasibility Score:  High - timelines and resources are realistic and anchored in current constraints.|
+| He notes that your MQ rollout plan is “honest about what you already have,” with “two weeks, six weeks, your own review, tools you’re already cleared to use,” and that “nothing in Steps 1–3 is waiting on some hypothetical future approval.”|
+| For the tracker concept, he emphasizes that starting with masked/synthetic data and leadership authorization makes it “the one with the shortest, safest distance between what the canvas promises and what’s actually okay to do this month.”|
 
 | OPEN QUESTION for your peer (something you genuinely do not understand or a risk you <br> perceive): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| Jeff’s open question: How will you ensure human reviewers remain vigilant and don’t drift into rubber‑stamping AI drafts over time, especially once early agreement rates are high? |
 
 
 ### Task 4: 90-Day AI Campus Champion Action Plan + Concept Map Revision [30 min]

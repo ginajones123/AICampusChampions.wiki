@@ -225,7 +225,7 @@ Evidence from the workshop’s design:
 9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens, who does it, what resource is needed, and by what date.
 10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a version you could say in 30 seconds to a provost in an elevator.
 
-**AI Adoption Initiative Design Canvas — complete all seven sections: AI-assisted MQ and Relevant Experience Pilot**
+**AI Adoption Initiative Design Canvas — complete all seven sections: [AI-assisted MQ and Relevant Experience Pilot](docs/AI-assisted MQ and Relevant Experience Pilot Canvas.pdf)**
 
 | SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about gap, population, scale) |
 | :-- |

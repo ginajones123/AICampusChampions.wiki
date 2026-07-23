@@ -55,14 +55,14 @@ CoP rather than just a network?
 
 **A1:** 
 _The three structural elements of a community of practice are:_
-* _ Domain: A shared area of knowledge or concern (what the group cares about)._
-* _ Community: The relationships and interactions that enable people to learn from one another._
-* _ Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses._
+* Domain: A shared area of knowledge or concern (what the group cares about).
+* Community: The relationships and interactions that enable people to learn from one another.
+* Practice: The shared repertoire of tools, stories, problem‑solving approaches, and examples the group builds and uses.
 
 _AI Campus Champions as a CoP:_
-* _ Domain: Responsible, effective use of AI in U of A teaching, student support, and operations._
-* _ Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews)._
-* _ Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse._
+* Domain: Responsible, effective use of AI in U of A teaching, student support, and operations.
+* Community: We have recurring sessions, peer exchanges, and informal feedback (Zoom, forums, peer reviews).
+* Practice: We are building shared artifacts (prompts, workflows, guidelines, concept maps, action plans) that people can reuse.
 
 _So the cohort does meet the CoP definition, but it’s still early; domain and practice are strong, while community will need ongoing rhythm and “benches” (ways for peripheral participants to stay connected) once the formal workshop ends._
 
@@ -71,18 +71,18 @@ everyone to become a core member?
 
 **A2:**
 _From the excerpt:_
-_* Core members: Small group (roughly 10–15%) who drive topics, projects, and debates; they provide much of the leadership._
-_* Active members: Attend regularly, participate sometimes, but not as intensely as the core (about 15–20%)._
-_* Peripheral members: Attend, listen, and learn, but rarely speak; they still gain value and can later step in more actively (legitimate peripheral participation)._
+* Core members: Small group (roughly 10–15%) who drive topics, projects, and debates; they provide much of the leadership.
+* Active members: Attend regularly, participate sometimes, but not as intensely as the core (about 15–20%).
+* Peripheral members: Attend, listen, and learn, but rarely speak; they still gain value and can later step in more actively (legitimate peripheral participation).
 
 _For an AI Campus Champion initiative, that implies:_
 _Do not require everyone to be core._
 _Create:_
-__* Visible “fires in the center” (interesting demos, tricky cases, shared problems) for core/active members.__
-__* “Benches” and low‑stakes ways to participate for peripheral members (short show‑and‑tell slots, drop‑in office hours, simple shared docs, quiet Slack/Teams channels).__
-__* Occasional small leadership roles (hosting a short session, sharing a workflow) so active members can step in without a huge time commitment.__
+* Visible “fires in the center” (interesting demos, tricky cases, shared problems) for core/active members.
+* “Benches” and low‑stakes ways to participate for peripheral members (short show‑and‑tell slots, drop‑in office hours, simple shared docs, quiet Slack/Teams channels).
+* Occasional small leadership roles (hosting a short session, sharing a workflow) so active members can step in without a huge time commitment.
 
-_You’re designing a space where observing, lurking, and trying one small experiment all count as participation._
+_Design a space where observing, lurking, and trying one small experiment all count as participation._
 
 * **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than imposing a mandate?
 
@@ -90,11 +90,11 @@ _You’re designing a space where observing, lurking, and trying one small exper
 _The excerpt emphasizes that communities are voluntary and must be cultivated, not imposed: design conditions that let “aliveness” emerge._
 
 _For proposing AI literacy or Champions work to leadership:_
-_* Avoid “We will require all units to…” or “Everyone must attend monthly AI sessions.”_
-_* Use language like:_
-_* * “Create a voluntary AI peer‑learning circle for interested staff in related units.”_
-_* * “Offer a space where related units can bring real tasks and experiment with AI workflows together, with human verification and equity checks.”_
-_* * “Cultivate a community of practice by seeding regular, optional sessions, shared resources, and coordination support, then letting participation levels self‑organize.”_
+* Avoid “We will require all units to…” or “Everyone must attend monthly AI sessions.”
+* Use language like:
+* * “Create a voluntary AI peer‑learning circle for interested staff in related units.”
+* * “Offer a space where related units can bring real tasks and experiment with AI workflows together, with human verification and equity checks.”
+* * “Cultivate a community of practice by seeding regular, optional sessions, shared resources, and coordination support, then letting participation levels self‑organize.”
 
 _That phrasing invites cultivation: leadership supports time, recognition, and light coordination instead of mandating attendance or prescribing outputs._
 
@@ -135,14 +135,14 @@ _<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering
 _</details>_
 
 
-_**What to look for as you read:** <br>_
-_* The cognitive process dimension (Remember, Understand, Apply, Analyze, Evaluate, Create) and the knowledge dimension (Factual, Conceptual, Procedural, Metacognitive). Both dimensions apply to learning objective design._
-_* The specific cognitive process verbs associated with each level — these are the verbs used to write the learning objectives for each module of this workshop._
-_* The distinction between 'Apply' (use in familiar situations) and 'Analyze' (break into constituent parts and examine relationships) — this distinction explains why Module 2 (Apply) must precede Module 4 (Analyze)._
-_* Metacognitive knowledge as the highest knowledge dimension: 'knowledge of one's own cognition and about oneself in relation to various subject matters.' Your Module 6 concept map revision is explicitly a metacognitive task._
+_**What to look for as you read:** _
+* The cognitive process dimension (Remember, Understand, Apply, Analyze, Evaluate, Create) and the knowledge dimension (Factual, Conceptual, Procedural, Metacognitive). Both dimensions apply to learning objective design.
+* The specific cognitive process verbs associated with each level — these are the verbs used to write the learning objectives for each module of this workshop.
+* The distinction between 'Apply' (use in familiar situations) and 'Analyze' (break into constituent parts and examine relationships) — this distinction explains why Module 2 (Apply) must precede Module 4 (Analyze).
+* Metacognitive knowledge as the highest knowledge dimension: 'knowledge of one's own cognition and about oneself in relation to various subject matters.' Your Module 6 concept map revision is explicitly a metacognitive task.
 
-_**Guided reading questions — annotate answers as you go:** <br>_
-_*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs._
+_**Guided reading questions — annotate answers as you go:** _
+*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
 
 **A1:**
 Using the workshop’s own framing plus the article’s cognitive process verbs: Remember, Understand, Apply, Analyze, Evaluate, Create.
@@ -185,7 +185,7 @@ From the excerpt, metacognitive knowledge is:
 In Compensation, a metacognitive learning outcome could be:
 Compensation analysts can identify and explain their own blind spots when using AI for MQ/relevant experience review (for example, which resume patterns they over‑trust, which non‑traditional paths they tend to under‑value, and how they adjust their review process to counter those tendencies).
 
-My Week 6 concept map revision and reflections on where MQ Helper sits on the jagged frontier are metacognitive tasks: I'm mapping how you think about AI in my own work.
+My Week 6 concept map revision and reflections on where MQ Helper sits on the jagged frontier are metacognitive tasks: I'm mapping how I think about AI in my own work.
 
 _* **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?_
 
@@ -225,47 +225,45 @@ Evidence from the workshop’s design:
 9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens, who does it, what resource is needed, and by what date.
 10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a version you could say in 30 seconds to a provost in an elevator.
 
-**AI Adoption Initiative Design Canvas — complete all seven sections: AI-assisted MQ and Relevant Experience Pilot **
-| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the population, and the scale): |
+**AI Adoption Initiative Design Canvas — complete all seven sections: AI-assisted MQ and Relevant Experience Pilot**
+
+| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about gap, population, scale) |
 | :-- |
 | MQ and relevant experience reviews can vary by analyst, especially for complex resumes, with inconsistent documentation and limited bias checks. This creates uneven outcomes and makes decisions harder to explain. A small AI-assisted pilot could improve consistency, documentation, and fairness while keeping final decisions with a human. |
 
-| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern they have: |
-| :-- |
-|Name/roles: Compensation staff, especially Compensation Analysts and the Compensation Manager. |
-|Current AI fluency (1–5): 1–2|
-|What they need: A practical, structured workflow that helps with complex MQ and relevant experience review while fitting existing resume review work|
-|Likely concern: That AI will be unreliable, create extra work, or feel risky in a high-stakes HR setting.|
+| Role(s) | AI fluency (1–5) | What they need | Key concern they have |
+| :-- | :-- | :-- | :-- |
+| Compensation staff, especially Compensation Analysts and Compensation Manager | 1–2 | Practical, structured workflow that helps with complex MQ and relevant experience review while fitting existing resume review work | AI will be unreliable, create extra work, or feel risky in high-stakes HR setting |
 
-| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, Institutionally approved? Y/N/Pending: |
-| :-- |
-| **Tool 1:** U of A GenAI with Claude Sonnet 4.6 through Open WebUI. **Modality:** Text-based AI.  **Rationale:** Institutionally governed environment for structured resume-to-job-description review. **Data sensitivity:** Resume data high; job descriptions low; prompt medium. **Institutional approval:** Yes for the platform environment.|
-| **Tool 2: **Python/Streamlit application calling Claude Sonnet 4.6 through an API. **Modality:** Code plus text AI. **Rationale:** Structured interface, side-by-side comparison with U of A GenAI, and alignment with Python-based workflow development. Data sensitivity: High for resume data. **Institutional approval:** Pilot/authorized setting only until broader approval is established. |
+| Tool | Modality | Rationale | Data sensitivity | Institutionally approved? |
+| :-- | :-- | :-- | :-- | :-- |
+| U of A GenAI with Claude Sonnet 4.6 through Open WebUI | Text-based AI | Institutionally governed environment for structured resume-to-job-description review | Resume data high; job descriptions low; prompt medium | Yes for platform environment |
+| Python/Streamlit application calling Claude Sonnet 4.6 through API | Code plus text AI | Structured interface, side-by-side comparison with U of A GenAI, and alignment with Python-based workflow development | High for resume data | Pilot/authorized setting only until broader approval established |
 
-| SECTION 4 — ETHICAL SAFEGUARDS Risk| Safeguard mechanism |  Responsible party: |
-| :-- |:-- |:-- |
-| Risk: Exposure of sensitive applicant or employee data.|Safeguard: Controlled pilot conditions, use of governed environments, and final records kept in HR systems rather than AI tools.|Responsible party: Compensation Manager, participating analysts, HR/IT reviewers as needed.|
-|Risk: Algorithmic bias in MQ or relevant experience analysis.|Safeguard: Human review of every output, fairness checks on sample cases, and documentation of overrides.|Responsible party: Participating analysts and manager.|
-| Risk: Over-reliance on AI in high-stakes decisions. |Safeguard: AI output is draft analysis only, never a final decision.|Responsible party: Compensation analysts and manager.|
-| Risk: Scope creep beyond MQ/relevant experience support.| Safeguard: Limit the workflow unless leadership authorizes added use cases.|Responsible party: Compensation Manager|
+| Risk | Safeguard mechanism | Responsible party |
+| :-- | :-- | :-- |
+| Exposure of sensitive applicant or employee data | Controlled pilot conditions, use of governed environments, and final records kept in HR systems rather than AI tools | Compensation Manager, participating analysts, HR/IT reviewers as needed |
+| Algorithmic bias in MQ or relevant experience analysis | Human review of every output, fairness checks on sample cases, and documentation of overrides | Participating analysts and manager |
+| Over-reliance on AI in high-stakes decisions | AI output is draft analysis only, never final decision | Compensation analysts and manager |
+| Scope creep beyond MQ/relevant experience support | Limit workflow unless leadership authorizes added use cases | Compensation Manager |
 
-| SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher barriers | Adjustment: Population 2,  Adjustment: |
-| :-- |:-- |
-| Population 1: Applicants with non-traditional career paths, caregiving histories, disability-related accommodation history, international experience, or atypical job titles.|Adjustment: Offer both workflow versions, written guidance, and hands-on support during the pilot.|
-|Population 2: Analysts with lower confidence using AI or a Streamlit interface. |Adjustment: Offer both workflow versions, written guidance, and hands-on support during the pilot.|
+| Population | Adjustment |
+| :-- | :-- |
+| Applicants with non-traditional career paths, caregiving histories, disability-related accommodation history, international experience, or atypical job titles | Offer both workflow versions, written guidance, and hands-on support during pilot |
+| Analysts with lower confidence using AI or Streamlit interface | Offer both workflow versions, written guidance, and hands-on support during pilot |
 
-| SECTION 6 — SUCCESS METRICS Metric | How measured| Timeline |Minimum acceptable threshold: |
-| :-- |:-- |:-- |:-- |
-| Metric 1: Consistency of MQ/relevant experience conclusions.|How measured: Compare analyst-only, U of A GenAI-assisted, and Python/Streamlit-assisted reviews.|Timeline: During pilot, reviewed by Day 30–60.|Minimum acceptable threshold: At least a 10 percentage-point improvement in agreement or clear reduction in unexplained variation.|
-| Metric 2: Documentation quality and verification completeness.|How measured: Review pilot files for complete inputs, AI use notes, and human verification.|Timeline: Throughout pilot.|Minimum acceptable threshold: At least 90% of pilot cases fully documented.|
-| Metric 3: Usefulness and workflow trust.|How measured: Analyst ratings and feedback.| Timeline: End of pilot.|Minimum acceptable threshold: Average usefulness rating of at least 4 out of 5.|
-| Metric 4: Vigilance on tricky cases.|How measured: Seed known-tricky cases and track whether reviewers flag them.|Timeline: Day 30 and Day 60.|Minimum acceptable threshold: At least 80% of planted/tricky cases flagged with substantive comment.|
+| Metric | How measured | Timeline | Minimum acceptable threshold |
+| :-- | :-- | :-- | :-- |
+| Consistency of MQ/relevant experience conclusions | Compare analyst-only, U of A GenAI-assisted, and Python/Streamlit-assisted reviews | During pilot, reviewed by Day 30–60 | At least 10 percentage-point improvement in agreement or clear reduction in unexplained variation |
+| Documentation quality and verification completeness | Review pilot files for complete inputs, AI use notes, and human verification | Throughout pilot | At least 90% of pilot cases fully documented |
+| Usefulness and workflow trust | Analyst ratings and feedback | End of pilot | Average usefulness rating of at least 4 out of 5 |
+| Vigilance on tricky cases | Seed known-tricky cases and track whether reviewers flag them | Day 30 and Day 60 | At least 80% of planted/tricky cases flagged with substantive comment |
 
-| SECTION 7 — ROLLOUT: FIRST THREE STEPS | What| Who| Resource needed|By when:|
-| :-- |:-- |:-- |:-- |:-- |
-| Step 1:|Finalize prompt and Streamlit alignment so both versions use the same logic and output structure. |Who: Gina, with one senior Compensation analyst reviewing.|Resource needed: U of A GenAI access, Claude API access, sample resumes, JDXpert job descriptions.|By what date: Within 2 weeks of course completion.|
-|Step 2:|Run a small AI-assisted pilot on resumes and job descriptions, preferably starting with low-risk, de-identified, or synthetic cases if needed.|Who: Gina and participating analysts.|Resource needed: Pilot cases, tracking sheet, guidance notes.|By what date: Weeks 3–5|
-|Step 3:|Prepare a short summary for the Compensation Manager with findings and recommendation.|Who: Gina| Resource needed: Pilot data, analyst feedback, guideline draft.|By what date: By week 6 / within 30–45 days.|
+| Step | What | Who | Resource needed | By when |
+| :-- | :-- | :-- | :-- | :-- |
+| 1 | Finalize prompt and Streamlit alignment so both versions use same logic and output structure | Gina, with one senior Compensation Analyst reviewing | U of A GenAI access, Claude API access, sample resumes, JDXpert job descriptions | Within 2 weeks of course completion |
+| 2 | Run small AI-assisted pilot on resumes and job descriptions, preferably starting with low-risk, de-identified, or synthetic cases if needed | Gina and participating analysts | Pilot cases, tracking sheet, guidance notes | Weeks 3–5 |
+| 3 | Prepare short summary for Compensation Manager with findings and recommendation | Gina | Pilot data, analyst feedback, guideline draft | By week 6 / within 30–45 days |
 
 | 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
 | :-- |

@@ -419,25 +419,8 @@ See other two projects: [AI-assisted Transactional Tracker Concept](https://gith
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
 | :-- |
-| New nodes added (Modules 2–6):
-
-Jagged frontier (technical limits across tasks).
-Centaur / cyborg patterns (human–AI workflow roles).
-Hallucinations & human verification.
-Fairness & bias in AI.
-NIST AI RMF.
-Compensation AI acceptable use guideline.
-Sensitive HR data (PII, pay, histories).
-MQ & relevant experience pilot (primary initiative).
-Transactional tracker reporting concept (secondary initiative).
-Community of practice / AI Campus Champions.|
-| Annotated connections (with reading evidence):
-
-LLMs → Hallucinations & human verification: LLMs can produce fluent but incorrect outputs; HR work needs checklist‑based human verification before using AI for high‑stakes decisions.
-LLMs → Fairness & bias in AI: Even “neutral” models trained on real‑world data can encode and amplify social biases, as shown in healthcare risk algorithms and gender‑classification work; HR must actively audit outputs, not assume neutrality.
-Foundation models → NIST AI RMF: Foundation models are centrally reusable and must be governed with risk-based controls (data, model, context) for high‑impact settings like HR, consistent with NIST AI RMF’s socio‑technical focus.
-Jagged frontier → AI acceptable use guideline: Knowing where AI is strong vs weak in HR tasks (e.g., drafting vs judgment) shapes practical unit guidelines that allow frontier‑inside tasks while protecting frontier‑outside decisions.
-Centaur / cyborg patterns → MQ pilot: The MQ pilot uses a centaur pattern: AI drafts structured resume–JD comparisons; Compensation analysts retain responsibility for verification, equity judgment, and final MQ decisions.
-Sensitive HR data → NIST AI RMF: High‑risk HR data (names, IDs, pay, accommodation history) sits at the highest NIST sensitivity; any AI use requires strict controls, documentation, and human oversight.
-Community of practice / AI Campus Champions → MQ pilot / tracker concept: The Campus Champions CoP is the learning community where these HR initiatives are shared, critiqued, and iteratively improved, aligning with Wenger’s domain–community–practice model.|
+| New nodes added (Modules 2–6):|
+|Jagged frontier (technical limits across tasks). Centaur/cyborg patterns (human–AI workflow roles). Hallucinations & human verification. Fairness & bias in AI. NIST AI RMF. Compensation AI acceptable use guideline. Sensitive HR data (PII, pay, histories). MQ & relevant experience pilot (primary initiative). Transactional tracker reporting concept (secondary initiative). Community of practice / AI Campus Champions.|
+| Annotated connections (with reading evidence):|
+|**LLMs → Hallucinations & human verification:** LLMs can produce fluent but incorrect outputs; HR work needs checklist‑based human verification before using AI for high‑stakes decisions. **LLMs → Fairness & bias in AI:** Even “neutral” models trained on real‑world data can encode and amplify social biases, as shown in healthcare risk algorithms and gender‑classification work; HR must actively audit outputs, not assume neutrality. **Foundation models → NIST AI RMF:** Foundation models are centrally reusable and must be governed with risk-based controls (data, model, context) for high‑impact settings like HR, consistent with NIST AI RMF’s socio‑technical focus. **Jagged frontier → AI acceptable use guideline:** Knowing where AI is strong vs weak in HR tasks (e.g., drafting vs judgment) shapes practical unit guidelines that allow frontier‑inside tasks while protecting frontier‑outside decisions. **Centaur / cyborg patterns → MQ pilot:** The MQ pilot uses a centaur pattern: AI drafts structured resume–JD comparisons; Compensation analysts retain responsibility for verification, equity judgment, and final MQ decisions. **Sensitive HR data → NIST AI RMF:** High‑risk HR data (names, IDs, pay, accommodation history) sits at the highest NIST sensitivity; any AI use requires strict controls, documentation, and human oversight. **Community of practice / AI Campus Champions → MQ pilot / tracker concept:** The Campus Champions CoP is the learning community where these HR initiatives are shared, critiqued, and iteratively improved, aligning with Wenger’s domain–community–practice model.|
 

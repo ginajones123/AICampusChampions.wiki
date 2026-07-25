@@ -4,7 +4,7 @@ A small proof of concept using AI to draft structured summaries of how well comp
 ## Artifacts:
 * Module 6 Task 1: AI Adoption Initiative Design Canvas for the [AI-assisted Minimum Qualifications (MQ) and Relevant Experience Pilot](https://github.com/ginajones123/AICampusChampions/blob/11522223f03d51be56dae5f8a6ae680382a88f85/docs/MQ%20%26%20RE%20Pilot%20-%20%20Canvas.pdf)
 * [MQ-RE system prompt-cleaned](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/mq-helper-system-prompt-cleaned.md)
-* U of A GenAI interface and input prompt
+* [U of A GenAI interface](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/U%20of%20A%20GenAI%20screenshot.png) and input prompt
 * Streamlit-Python interface
 * Sample output
 

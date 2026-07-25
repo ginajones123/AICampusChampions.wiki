@@ -18,5 +18,5 @@ A proof-of-concept exploration using synthetic data to assess whether an AI-assi
 A plain-language draft that establishes practical guardrails for using AI responsibly in Compensation, including approved use cases, human oversight, and data protection expectations.
 
 ## Artifacts:
-* Module 6 Task 1: AI Adoption Initiative Design Canvas for Compensation AI Acceptable Use Guidelines Draft
+* Module 6 Task 1: AI Adoption Initiative Design Canvas for [Compensation AI Acceptable Use Guidelines Draft](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/Compensation%20AI%20Acceptable%20Use%20Guideline%20Canvas.pdf)
 * Compensation AI Acceptable Use Guideline Draft

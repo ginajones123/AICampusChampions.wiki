@@ -75,5 +75,16 @@ I started with AI as the broadest node and placed Machine Learning and Deep Lear
 * [Reflection on what I learned](./Module-5-Reflection-Journal)
 
 ***
+### Module 6: Becoming an AI Campus Champion
+
+[**Module 6 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion)
+
+**Products:**
+
+* [Tasks: Notes and Answers](./Module-6-Activities-Template)
+* [Reflection on what I learned](./Module-6-Reflection-Journal)
+* [Three Capstone Projects](./Three-Capstone-Projects)
+
+***
 Created: 06/23/2026 (C. Lizárraga) <br>
 Updated: 06/24/2026 (C. Lizárraga)

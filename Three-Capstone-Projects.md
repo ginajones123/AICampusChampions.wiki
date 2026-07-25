@@ -1,4 +1,4 @@
-# AI-Assisted Minimum Qualifications and Relevant Experience Pilot 
+# AI-Assisted Minimum Qualifications and Relevant Experience Pilot <br>
 ![AI-Assisted MQ and Relevant Experience Pilot](https://github.com/ginajones123/AICampusChampions/blob/abcd59aad8ed04b3c5b7337f02baee18628edb55/images/Streamlit-Python%20Interface.png)
 A small proof of concept using AI to draft structured summaries of how well complex resumes align with the target position for hiring or promotion, with analysts making all final decisions to improve consistency, quality, and efficiency.
 

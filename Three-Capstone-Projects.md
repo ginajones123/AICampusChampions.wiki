@@ -1,4 +1,4 @@
-# AI-Assisted Minimum Qualifications and Relevant Experience Pilot <br>
+# #1: AI-Assisted Minimum Qualifications and Relevant Experience Pilot <br>
 ![AI-Assisted MQ and Relevant Experience Pilot](https://github.com/ginajones123/AICampusChampions/blob/abcd59aad8ed04b3c5b7337f02baee18628edb55/images/Streamlit-Python%20Interface.png)
 A small proof of concept using AI to draft structured summaries of how well complex resumes align with the target position for hiring or promotion, with analysts making all final decisions to improve consistency, quality, and efficiency.
 
@@ -9,13 +9,13 @@ A small proof of concept using AI to draft structured summaries of how well comp
 * [Streamlit-Python interface](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/Streamlit-Python%20Interface.png)
 * [Sample output](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/chat-%F0%9F%8E%93%20HR%20Resume%20MQ%20Analysis-1.pdf)
 
-# AI-assisted Transactional Tracker Clean-Up and Dashboard Concept
+# #2: AI-assisted Transactional Tracker Clean-Up and Dashboard Concept
 A proof-of-concept exploration using synthetic data to assess whether an AI-assisted helper could reduce manual data cleanup before dashboard creation.
 
 ## Artifact:
 * Module 6 Task 1: [AI Adoption Initiative Design Canvas for the AI-assisted Transactional Tracker Concept](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/AI-assisted%20Transactional%20Tracker%20Concept%20Canvas.pdf)
 
-# Compensation AI Acceptable Use Guideline (Draft)
+# #3: Compensation AI Acceptable Use Guideline (Draft)
 A plain-language draft that establishes practical guardrails for using AI responsibly in Compensation, including approved use cases, human oversight, and data protection expectations.
 
 ## Artifacts:

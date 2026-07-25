@@ -6,7 +6,7 @@ A small proof of concept using AI to draft structured summaries of how well comp
 * [MQ-RE system prompt-cleaned](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/mq-helper-system-prompt-cleaned.md)
 * [U of A GenAI interface](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/U%20of%20A%20GenAI%20screenshot.png) and [input prompt](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/U%20of%20A%20GenAI%20-%20run%20analysis.png)
 * [Streamlit-Python interface](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/Streamlit-Python%20Interface.png)
-* Sample output
+* [Sample output](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/chat-%F0%9F%8E%93%20HR%20Resume%20MQ%20Analysis-1.pdf)
 
 # AI-assisted Transactional Tracker Clean-Up and Dashboard Concept
 A proof-of-concept exploration using synthetic data to assess whether an AI-assisted helper could reduce manual data cleanup before dashboard creation.

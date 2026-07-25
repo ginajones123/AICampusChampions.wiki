@@ -12,7 +12,7 @@ A small proof of concept using AI to draft structured summaries of how well comp
 A proof-of-concept exploration using synthetic data to assess whether an AI-assisted helper could reduce manual data cleanup before dashboard creation.
 
 ## Artifact:
-* Module 6 Task 1: AI Adoption Initiative Design Canvas for the AI-assisted Transactional Tracker Concept
+* Module 6 Task 1: AI Adoption Initiative Design Canvas for the [AI-assisted Transactional Tracker Concept](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/AI-assisted%20Transactional%20Tracker%20Concept%20Canvas.pdf)
 
 # Compensation AI Acceptable Use Guideline (Draft)
 A plain-language draft that establishes practical guardrails for using AI responsibly in Compensation, including approved use cases, human oversight, and data protection expectations.

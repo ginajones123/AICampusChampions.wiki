@@ -1,4 +1,4 @@
-# AI-Assisted MQ and Relevant Experience Pilot
+# ![AI-Assisted MQ and Relevant Experience Pilot](url)
 A small proof of concept using AI to draft structured summaries of how well complex resumes align with the target position for hiring or promotion, with analysts making all final decisions to improve consistency, quality, and efficiency.
 
 ## Artifacts:

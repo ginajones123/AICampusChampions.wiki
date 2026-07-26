@@ -9,6 +9,8 @@ A small proof of concept using AI to draft structured summaries of how well comp
 * [Streamlit-Python interface](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/images/Streamlit-Python%20Interface.png)
 * [Sample output](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/chat-%F0%9F%8E%93%20HR%20Resume%20MQ%20Analysis-1.pdf)
 
+I created a [dedicated repository](https://github.com/ginajones123/UA-MQ-RE-Helper/tree/main) for this project so the Streamlit app, AI-Verde integration code, and redacted examples could be shared and maintained separately from these course materials, without exposing any restricted HR data.
+
 # #2: AI-assisted Transactional Tracker Clean-Up and Dashboard Concept
 A proof-of-concept exploration using synthetic data to assess whether an AI-assisted helper could reduce manual data cleanup before dashboard creation.
 

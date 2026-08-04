@@ -1,1 +1,23 @@
-I have continued to work on my capstone projects and was able to demo my 
+# #1: Updated AI-Assisted Minimum Qualifications, Relevant Experience and Preliminary Salary Range Helper <br>
+![AI-Assisted MQ, Relevant Experience and Preliminary Salary Range Helper](.images/Screenshot 2026-08-03 132358.png)
+A working Streamlit app, hosted locally, that uses AI to draft structured summaries of complex resumes and compare them to an AI-structured summary of our University job description and produces a summary indicating how well the resume aligns with the job description for hiring or promotion.  Then Python is used to take that information and compute the Preliminary Salary Range using our University compensation formula.  AI also produces a list of flags for the reviewer and a reminder that the preliminary salary range needs to be assessed against internal equity and departmental budget and that final compensation decisions rest with the analyst.
+
+## Artifacts:
+* [Redacted Resume](./images/MF_resume_Redacted.pdf)
+* [University Job Description](./images/Researcher_Scientist III.pdf)
+* [AI-VERDE:Claude Sonnet 4.6 with Python Result](./images/U of A HR MQ, Relevant Experience & Preliminary Salary Range Helper.pdf)
+
+The Python code contains internal governance items on how Minimum Qualifications, Relevant Experience, and Preliminary Salary Range are determined by Compensation, so I'm not currently sharing the code, but would be happy to do a demo for this course completion.
+
+# #2: AI-assisted Transactional Tracker Clean-Up and Dashboard Concept
+A proof-of-concept exploration using synthetic data to assess whether an AI-assisted helper could reduce manual data cleanup before dashboard creation.
+
+## Artifact:
+* Module 6 Task 1: [AI Adoption Initiative Design Canvas for the AI-assisted Transactional Tracker Concept](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/AI-assisted%20Transactional%20Tracker%20Concept%20Canvas.pdf)
+
+# #3: Compensation AI Acceptable Use Guideline (Draft)
+A plain-language draft that establishes practical guardrails for using AI responsibly in Compensation, including approved use cases, human oversight, and data protection expectations.
+
+## Artifacts:
+* Module 6 Task 1: [AI Adoption Initiative Design Canvas for Compensation AI Acceptable Use Guidelines Draft](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/Compensation%20AI%20Acceptable%20Use%20Guideline%20Canvas.pdf)
+* [Compensation AI Acceptable Use Guideline Draft](https://github.com/ginajones123/AICampusChampions/blob/e6175382203a82ea52041164e86e21849f8146fe/docs/Compensation%20AI%20Acceptable%20Use%20Guidelines%20(Draft).pdf)

@@ -2,6 +2,8 @@
 ![AI-Assisted MQ, Relevant Experience and Preliminary Salary Range Helper](https://github.com/ginajones123/AICampusChampions/blob/faf9b8d19b1b23b8e19a6f82f69350e04decb685/images/Screenshot_2026-08-03_132358.png)
 A working Streamlit app, hosted locally, that uses AI to draft structured summaries of complex resumes and compare them to an AI-structured summary of our University job description and produces a summary indicating how well the resume aligns with the job description for hiring or promotion.  Then Python is used to take that information and compute the Preliminary Salary Range using our University compensation formula.  AI also produces a list of flags for the reviewer and a reminder that the preliminary salary range needs to be assessed against internal equity and departmental budget and that final compensation decisions rest with the analyst.
 
+I provided a demo of this project to my manager, Leah Rodriquez (Assistant Director of Compensation) and my supervisor, Wendy Moore (Senior Compensation Analyst) on August 4, 2026 and they were both impressed and very excited about sharing this with higher-level HR personnel. 
+
 ## Artifacts:
 * [Redacted Resume](https://github.com/ginajones123/AICampusChampions/blob/faf9b8d19b1b23b8e19a6f82f69350e04decb685/images/MF_resume_Redacted.pdf)
 * [University Job Description](https://github.com/ginajones123/AICampusChampions/blob/faf9b8d19b1b23b8e19a6f82f69350e04decb685/images/Researcher_Scientist_III.pdf)

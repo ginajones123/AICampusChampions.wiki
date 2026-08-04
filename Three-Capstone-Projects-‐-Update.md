@@ -1,11 +1,11 @@
 # #1: Updated AI-Assisted Minimum Qualifications, Relevant Experience and Preliminary Salary Range Helper <br>
-![AI-Assisted MQ, Relevant Experience and Preliminary Salary Range Helper](.images/Screenshot 2026-08-03 132358.png)
+![AI-Assisted MQ, Relevant Experience and Preliminary Salary Range Helper](./images/Screenshot_2026-08-03_132358.png)
 A working Streamlit app, hosted locally, that uses AI to draft structured summaries of complex resumes and compare them to an AI-structured summary of our University job description and produces a summary indicating how well the resume aligns with the job description for hiring or promotion.  Then Python is used to take that information and compute the Preliminary Salary Range using our University compensation formula.  AI also produces a list of flags for the reviewer and a reminder that the preliminary salary range needs to be assessed against internal equity and departmental budget and that final compensation decisions rest with the analyst.
 
 ## Artifacts:
 * [Redacted Resume](./images/MF_resume_Redacted.pdf)
-* [University Job Description](./images/Researcher_Scientist III.pdf)
-* [AI-VERDE:Claude Sonnet 4.6 with Python Result](./images/U of A HR MQ, Relevant Experience & Preliminary Salary Range Helper.pdf)
+* [University Job Description](./images/Researcher_Scientist_III.pdf)
+* [AI-VERDE:Claude Sonnet 4.6 with Python Result](./images/U_of_A_HR_MQ_RE_PSR.pdf)
 
 The Python code contains internal governance items on how Minimum Qualifications, Relevant Experience, and Preliminary Salary Range are determined by Compensation, so I'm not currently sharing the code, but would be happy to do a demo for this course completion.
 
